@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-11-28T10:26:30.756Z",
+  "updatedAt": "2026-11-28T18:30:08.365Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "QvY7C672Z1MUkQF_a3OyDrKy3fQ",
+    "etag": "xFS1j71KqYfExiRdlm-4d96CCZI",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,10 +43,10 @@
       }
     },
     "statistics": {
-      "viewCount": "67769",
+      "viewCount": "67772",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
-      "videoCount": "207"
+      "videoCount": "208"
     },
     "brandingSettings": {
       "channel": {
@@ -64,7 +64,81 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "9euLhFWBXgAKWyA0sRKZXP3myQ4",
+      "etag": "1aDOnbT5oIc0IodHBb7IXX6TCvM",
+      "id": "MY-5TLy6y38",
+      "snippet": {
+        "publishedAt": "2026-11-28T17:36:41Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
+        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "fnaf",
+          "fivenightsatfreddys2"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
+          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT10M34S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "2",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-11-28T05:19:15Z",
+        "actualEndTime": "2026-11-28T05:29:51Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "_3FbTz42HmkdanCSW8V9WQJ6xi4",
       "id": "3NmDr6lSf2c",
       "snippet": {
         "publishedAt": "2026-11-22T13:59:33Z",
@@ -130,84 +204,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1218",
+        "viewCount": "1219",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "_PcrKbgY4j2NqUrDfZkoZLtWyTs",
-      "id": "MY-5TLy6y38",
-      "snippet": {
-        "publishedAt": "2026-11-19T08:30:47Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
-        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/default.jpg?v=6afeb3b7",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg?v=6afeb3b7",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/hqdefault.jpg?v=6afeb3b7",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/sddefault.jpg?v=6afeb3b7",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
-          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
-      },
-      "contentDetails": {
-        "duration": "PT10M36S",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-28T05:19:15Z",
-        "actualEndTime": "2026-11-28T05:29:51Z"
       }
     },
     {
@@ -504,31 +504,31 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "_PcrKbgY4j2NqUrDfZkoZLtWyTs",
+      "etag": "1aDOnbT5oIc0IodHBb7IXX6TCvM",
       "id": "MY-5TLy6y38",
       "snippet": {
-        "publishedAt": "2026-11-19T08:30:47Z",
+        "publishedAt": "2026-11-28T17:36:41Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
         "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
         "description": "Twitch stream here https://www.twitch.tv/bonakvt",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/default.jpg?v=6afeb3b7",
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg?v=6afeb3b7",
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/hqdefault.jpg?v=6afeb3b7",
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/sddefault.jpg?v=6afeb3b7",
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -549,16 +549,16 @@
         "defaultAudioLanguage": "en"
       },
       "contentDetails": {
-        "duration": "PT10M36S",
+        "duration": "PT10M34S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -946,6 +946,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "MY-5TLy6y38",
+      "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
+      "label": "YouTube",
+      "publishedAt": "2026-11-28T17:36:41Z",
+      "startedAt": "2026-11-28T05:19:15Z",
+      "endedAt": "2026-11-28T05:29:51Z",
+      "scheduledAt": null,
+      "duration": "PT10M34S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=MY-5TLy6y38",
+      "views": "2",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "3NmDr6lSf2c",
       "title": "my first game with voice chat..  #vtuber #leagueoflegends #fyp",
       "label": "YouTube",
@@ -958,26 +975,9 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/3NmDr6lSf2c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3NmDr6lSf2c",
-      "views": "1218",
+      "views": "1219",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "MY-5TLy6y38",
-      "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
-      "label": "YouTube",
-      "publishedAt": "2026-11-19T08:30:47Z",
-      "startedAt": "2026-11-28T05:19:15Z",
-      "endedAt": "2026-11-28T05:29:51Z",
-      "scheduledAt": null,
-      "duration": "PT10M36S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg?v=6afeb3b7",
-      "url": "https://www.youtube.com/watch?v=MY-5TLy6y38",
-      "views": "2",
-      "live": false,
-      "wasLive": true
     },
     {
       "id": "P8cpT20NmI8",
@@ -1053,14 +1053,14 @@
       "id": "MY-5TLy6y38",
       "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
       "label": "Livestream",
-      "publishedAt": "2026-11-19T08:30:47Z",
+      "publishedAt": "2026-11-28T17:36:41Z",
       "startedAt": "2026-11-28T05:19:15Z",
       "endedAt": "2026-11-28T05:29:51Z",
       "scheduledAt": null,
-      "duration": "PT10M36S",
+      "duration": "PT10M34S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg?v=6afeb3b7",
+      "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MY-5TLy6y38",
       "views": "2",
       "live": false,
@@ -1157,14 +1157,14 @@
       "id": "MY-5TLy6y38",
       "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
       "label": "Replay",
-      "publishedAt": "2026-11-19T08:30:47Z",
+      "publishedAt": "2026-11-28T17:36:41Z",
       "startedAt": "2026-11-28T05:19:15Z",
       "endedAt": "2026-11-28T05:29:51Z",
       "scheduledAt": null,
-      "duration": "PT10M36S",
+      "duration": "PT10M34S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg?v=6afeb3b7",
+      "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MY-5TLy6y38",
       "views": "2",
       "live": false,
@@ -1259,8 +1259,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-11-28T10:26:30.756Z",
-    "expiresAt": "2026-11-28T11:11:30.756Z",
+    "checkedAt": "2026-11-28T18:30:08.365Z",
+    "expiresAt": "2026-11-28T19:15:08.365Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1271,7 +1271,81 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "9euLhFWBXgAKWyA0sRKZXP3myQ4",
+      "etag": "1aDOnbT5oIc0IodHBb7IXX6TCvM",
+      "id": "MY-5TLy6y38",
+      "snippet": {
+        "publishedAt": "2026-11-28T17:36:41Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
+        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "fnaf",
+          "fivenightsatfreddys2"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
+          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT10M34S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "2",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-11-28T05:19:15Z",
+        "actualEndTime": "2026-11-28T05:29:51Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "_3FbTz42HmkdanCSW8V9WQJ6xi4",
       "id": "3NmDr6lSf2c",
       "snippet": {
         "publishedAt": "2026-11-22T13:59:33Z",
@@ -1337,84 +1411,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1218",
+        "viewCount": "1219",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "_PcrKbgY4j2NqUrDfZkoZLtWyTs",
-      "id": "MY-5TLy6y38",
-      "snippet": {
-        "publishedAt": "2026-11-19T08:30:47Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
-        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/default.jpg?v=6afeb3b7",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg?v=6afeb3b7",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/hqdefault.jpg?v=6afeb3b7",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/sddefault.jpg?v=6afeb3b7",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
-          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
-      },
-      "contentDetails": {
-        "duration": "PT10M36S",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-28T05:19:15Z",
-        "actualEndTime": "2026-11-28T05:29:51Z"
       }
     },
     {
@@ -8566,21 +8566,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-11-28T10:26:30.756Z"
+      "updatedAt": "2026-11-28T18:30:08.365Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-11-28T10:26:30.756Z"
+      "updatedAt": "2026-11-28T18:30:08.365Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-11-28T10:26:30.756Z"
+      "updatedAt": "2026-11-28T18:30:08.365Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-11-28T10:26:30.756Z",
-    "evaluatedAt": "2026-11-28T10:26:31.489Z"
+    "observedAt": "2026-11-28T18:30:08.365Z",
+    "evaluatedAt": "2026-11-28T18:30:09.433Z"
   }
 }

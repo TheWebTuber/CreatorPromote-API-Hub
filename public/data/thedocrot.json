@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-11-28T18:30:01.169Z",
+  "updatedAt": "2026-11-29T00:02:24.041Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "bTm6ZBqH545-DZYMUD2ub2gqjTI",
+    "etag": "dU8zuXIaFkTh5Bx4ilK79jfcDws",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1221101",
+      "viewCount": "1221379",
       "subscriberCount": "738",
       "hiddenSubscriberCount": false,
-      "videoCount": "3064"
+      "videoCount": "3065"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,97 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "NNrNN9C6M4VIjLW3aG3Fctymt2E",
+      "etag": "OKsafhLIq5Otup714ZnAgD1TBbo",
+      "id": "KY7RsUFq8ts",
+      "snippet": {
+        "publishedAt": "2026-11-28T22:47:28Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "PlayStation 5",
+          "Sony Interactive Entertainment",
+          "eFootball™"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H23M6S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "118",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-11-28T19:00:23Z",
+        "actualEndTime": "2026-11-28T22:24:14Z",
+        "scheduledStartTime": "2026-11-28T19:00:11Z",
+        "scheduledEndTime": "2026-11-28T22:02:18Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "MUpnPRVSCE0ElFSHSK24D9nzLuU",
       "id": "h9oPhonI-24",
       "snippet": {
         "publishedAt": "2026-11-28T10:16:51Z",
@@ -123,7 +213,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "123",
+        "viewCount": "153",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -131,7 +221,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "k-8JgCkAprPk5GFtg56s2CT8YBY",
+      "etag": "TJANwdpfm1P_89tYGGB_81X2elg",
       "id": "gMESutv_gQc",
       "snippet": {
         "publishedAt": "2026-11-28T10:13:52Z",
@@ -193,7 +283,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "14",
+        "viewCount": "25",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -201,7 +291,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pb5bY30b2txqxH975z51oad3h1s",
+      "etag": "ngvHUNltbUIetkGeprWIK-SEkF0",
       "id": "skOsWafUFdY",
       "snippet": {
         "publishedAt": "2026-11-27T23:13:36Z",
@@ -277,7 +367,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "66",
+        "viewCount": "67",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -291,7 +381,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kKEVzFtu82UUeucbPeiPXqYtGnQ",
+      "etag": "3cB6F6k6QjKlq2mpoKEuO60Z44Y",
       "id": "3qXKXiEaHgs",
       "snippet": {
         "publishedAt": "2026-11-27T10:13:01Z",
@@ -353,7 +443,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "87",
+        "viewCount": "101",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -361,7 +451,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hSXj-JvO10w-g9u4J0WtqfE-CeA",
+      "etag": "3zio9TM4D0LV9gxLNKZTjV5Dud0",
       "id": "D5mHeWrLySc",
       "snippet": {
         "publishedAt": "2026-11-27T09:43:45Z",
@@ -423,7 +513,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "256",
+        "viewCount": "278",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -431,7 +521,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7IuNTLPxQRKPiBF3xK3SDeoFlh8",
+      "etag": "spy3w6EAw_vhyNd93OgRGjjzZ3g",
       "id": "q6PXt7FT3lE",
       "snippet": {
         "publishedAt": "2026-11-27T09:41:30Z",
@@ -493,7 +583,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "230",
+        "viewCount": "247",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -501,7 +591,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iJkYHiCl2QuJj6GJuK9FdsUJPj0",
+      "etag": "4mhsfEXNN_j-vgVroq1SQJjjD44",
       "id": "WPOGMb9rgrM",
       "snippet": {
         "publishedAt": "2026-11-26T22:26:27Z",
@@ -577,7 +667,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "80",
+        "viewCount": "83",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -591,7 +681,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zPD_S701che0nd9oiaF0Z_L2o54",
+      "etag": "YUAR-uqgSDxwFS2vLF04Re-Sxms",
       "id": "Qx3z_wezuvk",
       "snippet": {
         "publishedAt": "2026-11-26T10:27:31Z",
@@ -632,8 +722,7 @@
         "localized": {
           "title": "IT'S FRIDAY 13TH!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
           "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\n@AnthonykingFoam Channel: www.youtube.com/@AnthonykingFoam\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT21M56S",
@@ -653,7 +742,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "21",
+        "viewCount": "25",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -661,7 +750,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9bLQTOSWxi4da-u4nWR82oNt9o8",
+      "etag": "VwdwhkXSAIdchs92xJu3p9DewGM",
       "id": "IA6JZ6xE6Ys",
       "snippet": {
         "publishedAt": "2026-11-26T09:45:22Z",
@@ -702,8 +791,7 @@
         "localized": {
           "title": "I THOUGHT HE WOULD SAVE IT!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
           "description": "I shouldn't trust the goalkeepers..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT19S",
@@ -731,7 +819,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "G9MlajCdX7-5eDk6B_U_TayLj3k",
+      "etag": "Wtzklc_GH1aG4O6UQbHODEmH9Wo",
       "id": "vdjPr6heYwc",
       "snippet": {
         "publishedAt": "2026-11-26T09:42:14Z",
@@ -772,8 +860,7 @@
         "localized": {
           "title": "GET OVER HERE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "I'm not good enough to be doing all that..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT33S",
@@ -1030,7 +1117,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3zQLg20XpZRcATFQAm7dzV156aY",
+      "etag": "amEIqVicgkmJJINhmlhpNtJzwL8",
       "id": "TNR1YWAbLsw",
       "snippet": {
         "publishedAt": "2026-11-25T09:39:20Z",
@@ -1071,7 +1158,8 @@
         "localized": {
           "title": "THE ZOMBIES ARE SNEAKY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
           "description": "They always find a way!"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT30S",
@@ -1188,7 +1276,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "o3yxy72nzhn6EjbbIMwJScfYy2g",
+      "etag": "d9a4zqPgvCqUho7aBOUa7K0-okA",
       "id": "BjrqECOX8TM",
       "snippet": {
         "publishedAt": "2026-11-24T10:09:51Z",
@@ -1554,7 +1642,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "F4vqA5kYRrtn_IcXXxnDPD8E9XA",
+      "etag": "UwJL8tTa2rnQVxJxDE0DymsDJcA",
       "id": "cipkwqAlXwU",
       "snippet": {
         "publishedAt": "2026-11-22T10:12:51Z",
@@ -1595,8 +1683,7 @@
         "localized": {
           "title": "SOME GOOD DEFENDING...-ISH!?! #fc27 #foryou #gaming #shorts #reels #football #soccer #entertainment",
           "description": "It started off pretty good!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT51S",
@@ -1624,7 +1711,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5YPIjtXE_XNlt48B2itihsB8xwE",
+      "etag": "pES-6mnrdd1FfdFhuvx4kWS0Eh8",
       "id": "zSlwU2I0Kpc",
       "snippet": {
         "publishedAt": "2026-11-22T10:09:00Z",
@@ -1665,8 +1752,7 @@
         "localized": {
           "title": "HOW CONVENIENT!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "Not for me..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT58S",
@@ -1921,7 +2007,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GXb2HO_FOe83o2k0hvz1qUn8NQw",
+      "etag": "ZlLJ28QRSGWJMnRZFYhGqC3lnEg",
       "id": "OnZMuz_IfzU",
       "snippet": {
         "publishedAt": "2026-11-21T00:50:50Z",
@@ -1998,7 +2084,7 @@
       },
       "statistics": {
         "viewCount": "124",
-        "likeCount": "6",
+        "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -4493,39 +4579,41 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
+    }
+  ],
+  "replays": [
     {
       "kind": "youtube#video",
-      "etag": "B6rLLZl2J9oWLkVx7OiwrOROkBY",
-      "id": "5M18LGIUcOU",
+      "etag": "OKsafhLIq5Otup714ZnAgD1TBbo",
+      "id": "KY7RsUFq8ts",
       "snippet": {
-        "publishedAt": "2026-11-11T22:44:09Z",
+        "publishedAt": "2026-11-28T22:47:28Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "I'M STILL BAD AT THIS GAME!?! | Dead By Daylight",
+        "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/5M18LGIUcOU/default.jpg",
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/5M18LGIUcOU/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/5M18LGIUcOU/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/5M18LGIUcOU/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/5M18LGIUcOU/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -4541,21 +4629,21 @@
           "#HORROR",
           "#PS5Live",
           "#SCARY",
-          "Dead by Daylight",
           "PlayStation 5",
-          "Sony Interactive Entertainment"
+          "Sony Interactive Entertainment",
+          "eFootball™"
         ],
         "categoryId": "20",
         "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
-          "title": "I'M STILL BAD AT THIS GAME!?! | Dead By Daylight",
+          "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
           "description": "GOOD VIBES!!! :)"
         },
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT4H1M52S",
+        "duration": "PT3H23M6S",
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
@@ -4572,23 +4660,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "154",
-        "likeCount": "8",
+        "viewCount": "118",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
-        "actualStartTime": "2026-11-11T18:00:31Z",
-        "actualEndTime": "2026-11-11T22:02:23Z",
-        "scheduledStartTime": "2026-11-11T18:00:16Z",
-        "scheduledEndTime": "2026-11-11T22:22:24Z"
+        "actualStartTime": "2026-11-28T19:00:23Z",
+        "actualEndTime": "2026-11-28T22:24:14Z",
+        "scheduledStartTime": "2026-11-28T19:00:11Z",
+        "scheduledEndTime": "2026-11-28T22:02:18Z"
       }
-    }
-  ],
-  "replays": [
+    },
     {
       "kind": "youtube#video",
-      "etag": "pb5bY30b2txqxH975z51oad3h1s",
+      "etag": "ngvHUNltbUIetkGeprWIK-SEkF0",
       "id": "skOsWafUFdY",
       "snippet": {
         "publishedAt": "2026-11-27T23:13:36Z",
@@ -4664,7 +4750,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "66",
+        "viewCount": "67",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4678,7 +4764,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iJkYHiCl2QuJj6GJuK9FdsUJPj0",
+      "etag": "4mhsfEXNN_j-vgVroq1SQJjjD44",
       "id": "WPOGMb9rgrM",
       "snippet": {
         "publishedAt": "2026-11-26T22:26:27Z",
@@ -4754,7 +4840,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "80",
+        "viewCount": "83",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5034,100 +5120,28 @@
         "scheduledStartTime": "2026-11-22T17:30:04Z",
         "scheduledEndTime": "2026-11-22T22:52:12Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "VA654tpXLcrJ3oN0bcxnT_Lk3a8",
-      "id": "UQwlBiLApTI",
-      "snippet": {
-        "publishedAt": "2026-11-21T22:28:34Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "ENJOYING SOME MORE EFOOTBALL!?! | eFootball",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/UQwlBiLApTI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/UQwlBiLApTI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/UQwlBiLApTI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/UQwlBiLApTI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/UQwlBiLApTI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#EFOOTBALL",
-          "#ENTERTAINMENT",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "PlayStation 5",
-          "Sony Interactive Entertainment",
-          "eFootball™"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "ENJOYING SOME MORE EFOOTBALL!?! | eFootball",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT3H11M24S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "97",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-21T19:01:23Z",
-        "actualEndTime": "2026-11-21T22:13:02Z",
-        "scheduledStartTime": "2026-11-21T19:01:09Z",
-        "scheduledEndTime": "2026-11-21T22:03:17Z"
-      }
     }
   ],
   "live": null,
   "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "KY7RsUFq8ts",
+      "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
+      "label": "YouTube",
+      "publishedAt": "2026-11-28T22:47:28Z",
+      "startedAt": "2026-11-28T19:00:23Z",
+      "endedAt": "2026-11-28T22:24:14Z",
+      "scheduledAt": "2026-11-28T19:00:11Z",
+      "duration": "PT3H23M6S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/KY7RsUFq8ts/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KY7RsUFq8ts",
+      "views": "118",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "h9oPhonI-24",
       "title": "MY AI BODYBLOCKED HIM!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
@@ -5141,7 +5155,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/h9oPhonI-24/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=h9oPhonI-24",
-      "views": "123",
+      "views": "153",
       "live": false,
       "wasLive": false
     },
@@ -5158,7 +5172,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/gMESutv_gQc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMESutv_gQc",
-      "views": "14",
+      "views": "25",
       "live": false,
       "wasLive": false
     },
@@ -5175,7 +5189,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/skOsWafUFdY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=skOsWafUFdY",
-      "views": "66",
+      "views": "67",
       "live": false,
       "wasLive": true
     },
@@ -5192,7 +5206,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/3qXKXiEaHgs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3qXKXiEaHgs",
-      "views": "87",
+      "views": "101",
       "live": false,
       "wasLive": false
     },
@@ -5209,7 +5223,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/D5mHeWrLySc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=D5mHeWrLySc",
-      "views": "256",
+      "views": "278",
       "live": false,
       "wasLive": false
     },
@@ -5226,7 +5240,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/q6PXt7FT3lE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=q6PXt7FT3lE",
-      "views": "230",
+      "views": "247",
       "live": false,
       "wasLive": false
     },
@@ -5243,7 +5257,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/WPOGMb9rgrM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WPOGMb9rgrM",
-      "views": "80",
+      "views": "83",
       "live": false,
       "wasLive": true
     },
@@ -5260,7 +5274,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/Qx3z_wezuvk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Qx3z_wezuvk",
-      "views": "21",
+      "views": "25",
       "live": false,
       "wasLive": false
     },
@@ -6130,26 +6144,26 @@
       "views": "728",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "5M18LGIUcOU",
-      "title": "I'M STILL BAD AT THIS GAME!?! | Dead By Daylight",
-      "label": "YouTube",
-      "publishedAt": "2026-11-11T22:44:09Z",
-      "startedAt": "2026-11-11T18:00:31Z",
-      "endedAt": "2026-11-11T22:02:23Z",
-      "scheduledAt": "2026-11-11T18:00:16Z",
-      "duration": "PT4H1M52S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/5M18LGIUcOU/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=5M18LGIUcOU",
-      "views": "154",
-      "live": false,
-      "wasLive": true
     }
   ],
   "latestLivestreams": [
+    {
+      "id": "KY7RsUFq8ts",
+      "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
+      "label": "Livestream",
+      "publishedAt": "2026-11-28T22:47:28Z",
+      "startedAt": "2026-11-28T19:00:23Z",
+      "endedAt": "2026-11-28T22:24:14Z",
+      "scheduledAt": "2026-11-28T19:00:11Z",
+      "duration": "PT3H23M6S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/KY7RsUFq8ts/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KY7RsUFq8ts",
+      "views": "118",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "skOsWafUFdY",
       "title": "SHOULD I SLOW DOWN WITH THE ADEPTS!?! | Dead By Daylight",
@@ -6163,7 +6177,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/skOsWafUFdY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=skOsWafUFdY",
-      "views": "66",
+      "views": "67",
       "live": false,
       "wasLive": true
     },
@@ -6180,7 +6194,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/WPOGMb9rgrM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WPOGMb9rgrM",
-      "views": "80",
+      "views": "83",
       "live": false,
       "wasLive": true
     },
@@ -6232,29 +6246,29 @@
       "thumbnail": "https://i.ytimg.com/vi/qusqoeafpig/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qusqoeafpig",
       "views": "76",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "UQwlBiLApTI",
-      "title": "ENJOYING SOME MORE EFOOTBALL!?! | eFootball",
-      "label": "Livestream",
-      "publishedAt": "2026-11-21T22:28:34Z",
-      "startedAt": "2026-11-21T19:01:23Z",
-      "endedAt": "2026-11-21T22:13:02Z",
-      "scheduledAt": "2026-11-21T19:01:09Z",
-      "duration": "PT3H11M24S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/UQwlBiLApTI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=UQwlBiLApTI",
-      "views": "97",
       "live": false,
       "wasLive": true
     }
   ],
   "latestReplays": [
     {
+      "id": "KY7RsUFq8ts",
+      "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
+      "label": "Replay",
+      "publishedAt": "2026-11-28T22:47:28Z",
+      "startedAt": "2026-11-28T19:00:23Z",
+      "endedAt": "2026-11-28T22:24:14Z",
+      "scheduledAt": "2026-11-28T19:00:11Z",
+      "duration": "PT3H23M6S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/KY7RsUFq8ts/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KY7RsUFq8ts",
+      "views": "118",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "skOsWafUFdY",
       "title": "SHOULD I SLOW DOWN WITH THE ADEPTS!?! | Dead By Daylight",
       "label": "Replay",
@@ -6267,7 +6281,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/skOsWafUFdY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=skOsWafUFdY",
-      "views": "66",
+      "views": "67",
       "live": false,
       "wasLive": true
     },
@@ -6284,7 +6298,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/WPOGMb9rgrM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WPOGMb9rgrM",
-      "views": "80",
+      "views": "83",
       "live": false,
       "wasLive": true
     },
@@ -6336,23 +6350,6 @@
       "thumbnail": "https://i.ytimg.com/vi/qusqoeafpig/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qusqoeafpig",
       "views": "76",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "UQwlBiLApTI",
-      "title": "ENJOYING SOME MORE EFOOTBALL!?! | eFootball",
-      "label": "Replay",
-      "publishedAt": "2026-11-21T22:28:34Z",
-      "startedAt": "2026-11-21T19:01:23Z",
-      "endedAt": "2026-11-21T22:13:02Z",
-      "scheduledAt": "2026-11-21T19:01:09Z",
-      "duration": "PT3H11M24S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/UQwlBiLApTI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=UQwlBiLApTI",
-      "views": "97",
       "live": false,
       "wasLive": true
     }
@@ -6360,8 +6357,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-11-28T18:30:01.169Z",
-    "expiresAt": "2026-11-28T19:15:01.169Z",
+    "checkedAt": "2026-11-29T00:02:24.041Z",
+    "expiresAt": "2026-11-29T00:47:24.041Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6372,7 +6369,97 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "NNrNN9C6M4VIjLW3aG3Fctymt2E",
+      "etag": "OKsafhLIq5Otup714ZnAgD1TBbo",
+      "id": "KY7RsUFq8ts",
+      "snippet": {
+        "publishedAt": "2026-11-28T22:47:28Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/KY7RsUFq8ts/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "PlayStation 5",
+          "Sony Interactive Entertainment",
+          "eFootball™"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H23M6S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "118",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-11-28T19:00:23Z",
+        "actualEndTime": "2026-11-28T22:24:14Z",
+        "scheduledStartTime": "2026-11-28T19:00:11Z",
+        "scheduledEndTime": "2026-11-28T22:02:18Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "MUpnPRVSCE0ElFSHSK24D9nzLuU",
       "id": "h9oPhonI-24",
       "snippet": {
         "publishedAt": "2026-11-28T10:16:51Z",
@@ -6434,7 +6521,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "123",
+        "viewCount": "153",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6442,7 +6529,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "k-8JgCkAprPk5GFtg56s2CT8YBY",
+      "etag": "TJANwdpfm1P_89tYGGB_81X2elg",
       "id": "gMESutv_gQc",
       "snippet": {
         "publishedAt": "2026-11-28T10:13:52Z",
@@ -6504,7 +6591,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "14",
+        "viewCount": "25",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6512,7 +6599,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pb5bY30b2txqxH975z51oad3h1s",
+      "etag": "ngvHUNltbUIetkGeprWIK-SEkF0",
       "id": "skOsWafUFdY",
       "snippet": {
         "publishedAt": "2026-11-27T23:13:36Z",
@@ -6588,7 +6675,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "66",
+        "viewCount": "67",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6602,7 +6689,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kKEVzFtu82UUeucbPeiPXqYtGnQ",
+      "etag": "3cB6F6k6QjKlq2mpoKEuO60Z44Y",
       "id": "3qXKXiEaHgs",
       "snippet": {
         "publishedAt": "2026-11-27T10:13:01Z",
@@ -6664,7 +6751,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "87",
+        "viewCount": "101",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -6672,7 +6759,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hSXj-JvO10w-g9u4J0WtqfE-CeA",
+      "etag": "3zio9TM4D0LV9gxLNKZTjV5Dud0",
       "id": "D5mHeWrLySc",
       "snippet": {
         "publishedAt": "2026-11-27T09:43:45Z",
@@ -6734,7 +6821,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "256",
+        "viewCount": "278",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6742,7 +6829,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7IuNTLPxQRKPiBF3xK3SDeoFlh8",
+      "etag": "spy3w6EAw_vhyNd93OgRGjjzZ3g",
       "id": "q6PXt7FT3lE",
       "snippet": {
         "publishedAt": "2026-11-27T09:41:30Z",
@@ -6804,7 +6891,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "230",
+        "viewCount": "247",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6812,7 +6899,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iJkYHiCl2QuJj6GJuK9FdsUJPj0",
+      "etag": "4mhsfEXNN_j-vgVroq1SQJjjD44",
       "id": "WPOGMb9rgrM",
       "snippet": {
         "publishedAt": "2026-11-26T22:26:27Z",
@@ -6888,7 +6975,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "80",
+        "viewCount": "83",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6902,7 +6989,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zPD_S701che0nd9oiaF0Z_L2o54",
+      "etag": "YUAR-uqgSDxwFS2vLF04Re-Sxms",
       "id": "Qx3z_wezuvk",
       "snippet": {
         "publishedAt": "2026-11-26T10:27:31Z",
@@ -6943,8 +7030,7 @@
         "localized": {
           "title": "IT'S FRIDAY 13TH!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
           "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\n@AnthonykingFoam Channel: www.youtube.com/@AnthonykingFoam\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT21M56S",
@@ -6964,7 +7050,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "21",
+        "viewCount": "25",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -6972,7 +7058,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9bLQTOSWxi4da-u4nWR82oNt9o8",
+      "etag": "VwdwhkXSAIdchs92xJu3p9DewGM",
       "id": "IA6JZ6xE6Ys",
       "snippet": {
         "publishedAt": "2026-11-26T09:45:22Z",
@@ -7013,8 +7099,7 @@
         "localized": {
           "title": "I THOUGHT HE WOULD SAVE IT!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
           "description": "I shouldn't trust the goalkeepers..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT19S",
@@ -7042,7 +7127,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "G9MlajCdX7-5eDk6B_U_TayLj3k",
+      "etag": "Wtzklc_GH1aG4O6UQbHODEmH9Wo",
       "id": "vdjPr6heYwc",
       "snippet": {
         "publishedAt": "2026-11-26T09:42:14Z",
@@ -7083,8 +7168,7 @@
         "localized": {
           "title": "GET OVER HERE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "I'm not good enough to be doing all that..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT33S",
@@ -7341,7 +7425,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3zQLg20XpZRcATFQAm7dzV156aY",
+      "etag": "amEIqVicgkmJJINhmlhpNtJzwL8",
       "id": "TNR1YWAbLsw",
       "snippet": {
         "publishedAt": "2026-11-25T09:39:20Z",
@@ -7382,7 +7466,8 @@
         "localized": {
           "title": "THE ZOMBIES ARE SNEAKY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
           "description": "They always find a way!"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT30S",
@@ -7499,7 +7584,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "o3yxy72nzhn6EjbbIMwJScfYy2g",
+      "etag": "d9a4zqPgvCqUho7aBOUa7K0-okA",
       "id": "BjrqECOX8TM",
       "snippet": {
         "publishedAt": "2026-11-24T10:09:51Z",
@@ -7865,7 +7950,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "F4vqA5kYRrtn_IcXXxnDPD8E9XA",
+      "etag": "UwJL8tTa2rnQVxJxDE0DymsDJcA",
       "id": "cipkwqAlXwU",
       "snippet": {
         "publishedAt": "2026-11-22T10:12:51Z",
@@ -7906,8 +7991,7 @@
         "localized": {
           "title": "SOME GOOD DEFENDING...-ISH!?! #fc27 #foryou #gaming #shorts #reels #football #soccer #entertainment",
           "description": "It started off pretty good!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT51S",
@@ -7935,7 +8019,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5YPIjtXE_XNlt48B2itihsB8xwE",
+      "etag": "pES-6mnrdd1FfdFhuvx4kWS0Eh8",
       "id": "zSlwU2I0Kpc",
       "snippet": {
         "publishedAt": "2026-11-22T10:09:00Z",
@@ -7976,8 +8060,7 @@
         "localized": {
           "title": "HOW CONVENIENT!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "Not for me..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT58S",
@@ -8232,7 +8315,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GXb2HO_FOe83o2k0hvz1qUn8NQw",
+      "etag": "ZlLJ28QRSGWJMnRZFYhGqC3lnEg",
       "id": "OnZMuz_IfzU",
       "snippet": {
         "publishedAt": "2026-11-21T00:50:50Z",
@@ -8309,7 +8392,7 @@
       },
       "statistics": {
         "viewCount": "124",
-        "likeCount": "6",
+        "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -14861,7 +14944,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kZka_az6gv4AMgH-Adhvc3TiHgo",
+      "etag": "lLzrjQKTgADAHhCqzux6HmhsgcE",
       "id": "e8iXbUDOwS4",
       "snippet": {
         "publishedAt": "2026-10-28T10:31:51Z",
@@ -14930,7 +15013,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "tvj5MhhakMBE5cfpxBdpiUOOgnE",
+      "etag": "ycMxoWHK2tWj2if6vb6SuULhZwc",
       "id": "Y8TiVxczH5Y",
       "snippet": {
         "publishedAt": "2026-10-28T10:26:18Z",
@@ -17641,96 +17724,6 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "E_7lMiypp6MqcJ7G6EpITo9oFAM",
-      "id": "ASw3vSfAUfo",
-      "snippet": {
-        "publishedAt": "2026-10-17T21:23:37Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "ARE TOTTENHAM IN TROUBLE!?! | FC27",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/ASw3vSfAUfo/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/ASw3vSfAUfo/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/ASw3vSfAUfo/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/ASw3vSfAUfo/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/ASw3vSfAUfo/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#ENTERTAINMENT",
-          "#FC",
-          "#FC27",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "EA SPORTS FC 27",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "ARE TOTTENHAM IN TROUBLE!?! | FC27",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT3H14M42S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "106",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-10-17T18:01:15Z",
-        "actualEndTime": "2026-10-17T21:16:01Z",
-        "scheduledStartTime": "2026-10-17T18:01:00Z",
-        "scheduledEndTime": "2026-10-17T20:03:07Z"
-      }
     }
   ],
   "playlists": [],
@@ -17739,21 +17732,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-11-28T18:30:01.169Z"
+      "updatedAt": "2026-11-29T00:02:24.041Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-11-28T18:30:01.169Z"
+      "updatedAt": "2026-11-29T00:02:24.041Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-11-28T18:30:01.169Z"
+      "updatedAt": "2026-11-29T00:02:24.041Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-11-28T18:30:01.169Z",
-    "evaluatedAt": "2026-11-28T18:30:03.300Z"
+    "observedAt": "2026-11-29T00:02:24.041Z",
+    "evaluatedAt": "2026-11-29T00:02:26.657Z"
   }
 }

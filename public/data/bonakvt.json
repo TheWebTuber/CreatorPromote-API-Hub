@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-11-29T16:31:29.208Z",
+  "updatedAt": "2026-11-29T22:54:14.940Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "k8mlVJcB7lHe4tdo-fQuoxPFs-I",
+    "etag": "OspLBB9EsFfh2IlmQBn-NZks6fk",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,10 +43,10 @@
       }
     },
     "statistics": {
-      "viewCount": "67777",
+      "viewCount": "67782",
       "subscriberCount": "101",
       "hiddenSubscriberCount": false,
-      "videoCount": "208"
+      "videoCount": "209"
     },
     "brandingSettings": {
       "channel": {
@@ -64,31 +64,31 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "PTX2r_Cprz-0NOZhYITyjMZHc3M",
+      "etag": "sOgX0LoqvlD6UeCGQedxejYnCdw",
       "id": "4A60nzhdmuE",
       "snippet": {
-        "publishedAt": "2026-11-29T08:45:24Z",
+        "publishedAt": "2026-11-29T22:46:55Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
         "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
         "description": "Twitch stream here https://www.twitch.tv/bonakvt",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/default.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/hqdefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/sddefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -109,16 +109,16 @@
         "defaultAudioLanguage": "en"
       },
       "contentDetails": {
-        "duration": "PT1H34M26S",
+        "duration": "PT1H34M25S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -138,7 +138,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "heKlWQB_aTbN9yEoDKO5WlhB8Vg",
+      "etag": "-AFwJ5HO4hORWFZCffX3Z2NPQQQ",
       "id": "MY-5TLy6y38",
       "snippet": {
         "publishedAt": "2026-11-28T17:36:41Z",
@@ -200,7 +200,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -509,31 +509,31 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "PTX2r_Cprz-0NOZhYITyjMZHc3M",
+      "etag": "sOgX0LoqvlD6UeCGQedxejYnCdw",
       "id": "4A60nzhdmuE",
       "snippet": {
-        "publishedAt": "2026-11-29T08:45:24Z",
+        "publishedAt": "2026-11-29T22:46:55Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
         "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
         "description": "Twitch stream here https://www.twitch.tv/bonakvt",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/default.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/hqdefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/sddefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -554,16 +554,16 @@
         "defaultAudioLanguage": "en"
       },
       "contentDetails": {
-        "duration": "PT1H34M26S",
+        "duration": "PT1H34M25S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -583,7 +583,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "heKlWQB_aTbN9yEoDKO5WlhB8Vg",
+      "etag": "-AFwJ5HO4hORWFZCffX3Z2NPQQQ",
       "id": "MY-5TLy6y38",
       "snippet": {
         "publishedAt": "2026-11-28T17:36:41Z",
@@ -645,7 +645,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -955,14 +955,14 @@
       "id": "4A60nzhdmuE",
       "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
       "label": "YouTube",
-      "publishedAt": "2026-11-29T08:45:24Z",
+      "publishedAt": "2026-11-29T22:46:55Z",
       "startedAt": "2026-11-29T09:04:33Z",
       "endedAt": "2026-11-29T10:39:00Z",
       "scheduledAt": null,
-      "duration": "PT1H34M26S",
+      "duration": "PT1H34M25S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg?v=6b0be624",
+      "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
       "views": "13",
       "live": false,
@@ -981,7 +981,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MY-5TLy6y38",
-      "views": "5",
+      "views": "7",
       "live": false,
       "wasLive": true
     },
@@ -1059,14 +1059,14 @@
       "id": "4A60nzhdmuE",
       "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
       "label": "Livestream",
-      "publishedAt": "2026-11-29T08:45:24Z",
+      "publishedAt": "2026-11-29T22:46:55Z",
       "startedAt": "2026-11-29T09:04:33Z",
       "endedAt": "2026-11-29T10:39:00Z",
       "scheduledAt": null,
-      "duration": "PT1H34M26S",
+      "duration": "PT1H34M25S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg?v=6b0be624",
+      "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
       "views": "13",
       "live": false,
@@ -1085,7 +1085,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MY-5TLy6y38",
-      "views": "5",
+      "views": "7",
       "live": false,
       "wasLive": true
     },
@@ -1163,14 +1163,14 @@
       "id": "4A60nzhdmuE",
       "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
       "label": "Replay",
-      "publishedAt": "2026-11-29T08:45:24Z",
+      "publishedAt": "2026-11-29T22:46:55Z",
       "startedAt": "2026-11-29T09:04:33Z",
       "endedAt": "2026-11-29T10:39:00Z",
       "scheduledAt": null,
-      "duration": "PT1H34M26S",
+      "duration": "PT1H34M25S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg?v=6b0be624",
+      "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
       "views": "13",
       "live": false,
@@ -1189,7 +1189,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MY-5TLy6y38",
-      "views": "5",
+      "views": "7",
       "live": false,
       "wasLive": true
     },
@@ -1265,8 +1265,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-11-29T16:31:29.208Z",
-    "expiresAt": "2026-11-29T17:16:29.208Z",
+    "checkedAt": "2026-11-29T22:54:14.940Z",
+    "expiresAt": "2026-11-29T23:39:14.940Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1277,31 +1277,31 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "PTX2r_Cprz-0NOZhYITyjMZHc3M",
+      "etag": "sOgX0LoqvlD6UeCGQedxejYnCdw",
       "id": "4A60nzhdmuE",
       "snippet": {
-        "publishedAt": "2026-11-29T08:45:24Z",
+        "publishedAt": "2026-11-29T22:46:55Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
         "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
         "description": "Twitch stream here https://www.twitch.tv/bonakvt",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/default.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/hqdefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/sddefault.jpg?v=6b0be624",
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -1322,16 +1322,16 @@
         "defaultAudioLanguage": "en"
       },
       "contentDetails": {
-        "duration": "PT1H34M26S",
+        "duration": "PT1H34M25S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -1351,7 +1351,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "heKlWQB_aTbN9yEoDKO5WlhB8Vg",
+      "etag": "-AFwJ5HO4hORWFZCffX3Z2NPQQQ",
       "id": "MY-5TLy6y38",
       "snippet": {
         "publishedAt": "2026-11-28T17:36:41Z",
@@ -1413,7 +1413,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4139,7 +4139,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "bt0GekSxxASbA7epc4ijOJMZwIE",
+      "etag": "cXHRkYpVnKO8SJliDBEyS2_4XkM",
       "id": "rmAX6quDS80",
       "snippet": {
         "publishedAt": "2026-09-28T13:42:23Z",
@@ -4180,7 +4180,8 @@
         "localized": {
           "title": "i better get paid double time for this - playing shift at midnight #vtuber #shiftatmidnight",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H1M14S",
@@ -8573,21 +8574,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T16:31:29.208Z"
+      "updatedAt": "2026-11-29T22:54:14.940Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T16:31:29.208Z"
+      "updatedAt": "2026-11-29T22:54:14.940Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T16:31:29.208Z"
+      "updatedAt": "2026-11-29T22:54:14.940Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-11-29T16:31:29.208Z",
-    "evaluatedAt": "2026-11-29T16:31:30.326Z"
+    "observedAt": "2026-11-29T22:54:14.940Z",
+    "evaluatedAt": "2026-11-29T22:54:15.994Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-11-29T16:31:21.100Z",
+  "updatedAt": "2026-11-29T22:54:08.622Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "0XbKPQBoR1UmiefG_LUPN3Rnqoo",
+    "etag": "RTMTk-BxvnU87YUomcYFhj3tnTE",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1221899",
+      "viewCount": "1222027",
       "subscriberCount": "738",
       "hiddenSubscriberCount": false,
-      "videoCount": "3067"
+      "videoCount": "3068"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,97 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "smlC6QiqcP5Yid17JqwvKMOzX5o",
+      "etag": "OXHwn4unHQPDrfBogRuulJnLXwI",
+      "id": "oqm-rLWbOwc",
+      "snippet": {
+        "publishedAt": "2026-11-29T22:41:56Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT4H29M34S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "44",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-11-29T17:36:32Z",
+        "actualEndTime": "2026-11-29T22:06:10Z",
+        "scheduledStartTime": "2026-11-29T17:36:18Z",
+        "scheduledEndTime": "2026-11-29T20:38:25Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "OF9RoCnxFHLda88yDOLy-vhRLhY",
       "id": "3TiQ_EKpxAA",
       "snippet": {
         "publishedAt": "2026-11-29T10:35:20Z",
@@ -123,15 +213,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "76",
-        "likeCount": "0",
+        "viewCount": "77",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "6KThDqPuGOJ2z_cm4GhoaEO9FE8",
+      "etag": "BvVfKPMS-Vnp0Lpv5VawOG5AdP0",
       "id": "mi2mWO8qZ-Q",
       "snippet": {
         "publishedAt": "2026-11-29T10:27:59Z",
@@ -193,8 +283,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "28",
-        "likeCount": "1",
+        "viewCount": "31",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       }
@@ -291,7 +381,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "CZViwZWxFyId-VmktT0xQ42t9ec",
+      "etag": "ngf8pSlrJVQTNFsVvwLZ__nEOYM",
       "id": "h9oPhonI-24",
       "snippet": {
         "publishedAt": "2026-11-28T10:16:51Z",
@@ -353,7 +443,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "199",
+        "viewCount": "213",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -361,7 +451,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Rob8pRxHUWPaoOcRpMdKwfbPDjQ",
+      "etag": "31Da7EuHSu9Xk_b2X7t0Wj6yEvY",
       "id": "gMESutv_gQc",
       "snippet": {
         "publishedAt": "2026-11-28T10:13:52Z",
@@ -423,7 +513,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "84",
+        "viewCount": "109",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -431,7 +521,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "02-VTpuebTyKMuTat6KrZ1kjMPQ",
+      "etag": "aeiXX3lEqUKQHWvh4uJ7Zzp60mM",
       "id": "skOsWafUFdY",
       "snippet": {
         "publishedAt": "2026-11-27T23:13:36Z",
@@ -507,7 +597,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "75",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -521,7 +611,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-oVqHxFl9zRXkJqGX1lgtCJDl60",
+      "etag": "paLwthtYyGxO8AlGXu4chbnxf68",
       "id": "3qXKXiEaHgs",
       "snippet": {
         "publishedAt": "2026-11-27T10:13:01Z",
@@ -583,7 +673,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "105",
+        "viewCount": "113",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -731,7 +821,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "STZ_80L114MLGw_OpmwyP4cqJr4",
+      "etag": "rTCBaSJ-zj6LYb-BpvqdAZGmcF4",
       "id": "WPOGMb9rgrM",
       "snippet": {
         "publishedAt": "2026-11-26T22:26:27Z",
@@ -807,7 +897,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "86",
+        "viewCount": "87",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1118,7 +1208,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7u6k0_IankcwJYr-mlYymuurk_U",
+      "etag": "CY262rmLyqtSLP3lZyKxTJNvkBM",
       "id": "1aXIlNqJQLg",
       "snippet": {
         "publishedAt": "2026-11-25T10:06:37Z",
@@ -1179,7 +1269,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "10",
+        "viewCount": "11",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1623,7 +1713,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "q9M3zWC2wxCgo2qyhta0R7tPe8Y",
+      "etag": "k1-oB3zq3JGCsuVvsRB2xf8U3mc",
       "id": "e9c9-agpYD4",
       "snippet": {
         "publishedAt": "2026-11-23T09:40:35Z",
@@ -1684,7 +1774,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "596",
+        "viewCount": "600",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -4512,54 +4602,71 @@
         "scheduledStartTime": "2026-11-12T17:53:56Z",
         "scheduledEndTime": "2026-11-12T20:56:04Z"
       }
-    },
+    }
+  ],
+  "replays": [
     {
       "kind": "youtube#video",
-      "etag": "EY9g6d07JsCiW0AS-lWhrsqwcvo",
-      "id": "QcwN-Y1N8-Y",
+      "etag": "OXHwn4unHQPDrfBogRuulJnLXwI",
+      "id": "oqm-rLWbOwc",
       "snippet": {
-        "publishedAt": "2026-11-12T10:10:51Z",
+        "publishedAt": "2026-11-29T22:41:56Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "HOPEFULLY THIS WILL GO WELL!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-        "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights",
+        "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/QcwN-Y1N8-Y/default.jpg",
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/QcwN-Y1N8-Y/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/QcwN-Y1N8-Y/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/QcwN-Y1N8-Y/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/QcwN-Y1N8-Y/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
         },
         "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
         "categoryId": "20",
         "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
+        "defaultLanguage": "en-GB",
         "localized": {
-          "title": "HOPEFULLY THIS WILL GO WELL!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-          "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        }
+          "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT14M58S",
+        "duration": "PT4H29M34S",
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
@@ -4576,14 +4683,18 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "8",
-        "likeCount": "0",
+        "viewCount": "44",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-11-29T17:36:32Z",
+        "actualEndTime": "2026-11-29T22:06:10Z",
+        "scheduledStartTime": "2026-11-29T17:36:18Z",
+        "scheduledEndTime": "2026-11-29T20:38:25Z"
       }
-    }
-  ],
-  "replays": [
+    },
     {
       "kind": "youtube#video",
       "etag": "25uFHp0H0WljcM8S_DVZQdaIrpQ",
@@ -4676,7 +4787,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "02-VTpuebTyKMuTat6KrZ1kjMPQ",
+      "etag": "aeiXX3lEqUKQHWvh4uJ7Zzp60mM",
       "id": "skOsWafUFdY",
       "snippet": {
         "publishedAt": "2026-11-27T23:13:36Z",
@@ -4752,7 +4863,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "75",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4766,7 +4877,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "STZ_80L114MLGw_OpmwyP4cqJr4",
+      "etag": "rTCBaSJ-zj6LYb-BpvqdAZGmcF4",
       "id": "WPOGMb9rgrM",
       "snippet": {
         "publishedAt": "2026-11-26T22:26:27Z",
@@ -4842,7 +4953,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "86",
+        "viewCount": "87",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5032,101 +5143,28 @@
         "scheduledStartTime": "2026-11-24T18:55:33Z",
         "scheduledEndTime": "2026-11-24T22:17:41Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "ZVXo9jNny34mUtzwJXLAGb_0lIs",
-      "id": "qusqoeafpig",
-      "snippet": {
-        "publishedAt": "2026-11-23T00:05:03Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "WHO'S UP NEXT TO ADEPT!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/qusqoeafpig/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/qusqoeafpig/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/qusqoeafpig/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/qusqoeafpig/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/qusqoeafpig/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "WHO'S UP NEXT TO ADEPT!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT5H2M12S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "77",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-22T17:30:18Z",
-        "actualEndTime": "2026-11-22T22:32:29Z",
-        "scheduledStartTime": "2026-11-22T17:30:04Z",
-        "scheduledEndTime": "2026-11-22T22:52:12Z"
-      }
     }
   ],
   "live": null,
   "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "oqm-rLWbOwc",
+      "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+      "label": "YouTube",
+      "publishedAt": "2026-11-29T22:41:56Z",
+      "startedAt": "2026-11-29T17:36:32Z",
+      "endedAt": "2026-11-29T22:06:10Z",
+      "scheduledAt": "2026-11-29T17:36:18Z",
+      "duration": "PT4H29M34S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/oqm-rLWbOwc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oqm-rLWbOwc",
+      "views": "44",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "3TiQ_EKpxAA",
       "title": "WHAT WAS THEIR GK DOING!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
@@ -5140,7 +5178,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/3TiQ_EKpxAA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3TiQ_EKpxAA",
-      "views": "76",
+      "views": "77",
       "live": false,
       "wasLive": false
     },
@@ -5157,7 +5195,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/mi2mWO8qZ-Q/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=mi2mWO8qZ-Q",
-      "views": "28",
+      "views": "31",
       "live": false,
       "wasLive": false
     },
@@ -5191,7 +5229,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/h9oPhonI-24/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=h9oPhonI-24",
-      "views": "199",
+      "views": "213",
       "live": false,
       "wasLive": false
     },
@@ -5208,7 +5246,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/gMESutv_gQc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gMESutv_gQc",
-      "views": "84",
+      "views": "109",
       "live": false,
       "wasLive": false
     },
@@ -5225,7 +5263,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/skOsWafUFdY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=skOsWafUFdY",
-      "views": "75",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -5242,7 +5280,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/3qXKXiEaHgs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3qXKXiEaHgs",
-      "views": "105",
+      "views": "113",
       "live": false,
       "wasLive": false
     },
@@ -5293,7 +5331,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/WPOGMb9rgrM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WPOGMb9rgrM",
-      "views": "86",
+      "views": "87",
       "live": false,
       "wasLive": true
     },
@@ -5378,7 +5416,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/1aXIlNqJQLg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=1aXIlNqJQLg",
-      "views": "10",
+      "views": "11",
       "live": false,
       "wasLive": false
     },
@@ -5497,7 +5535,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/e9c9-agpYD4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=e9c9-agpYD4",
-      "views": "596",
+      "views": "600",
       "live": false,
       "wasLive": false
     },
@@ -6129,26 +6167,26 @@
       "views": "159",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "QcwN-Y1N8-Y",
-      "title": "HOPEFULLY THIS WILL GO WELL!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-      "label": "YouTube",
-      "publishedAt": "2026-11-12T10:10:51Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT14M58S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/QcwN-Y1N8-Y/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=QcwN-Y1N8-Y",
-      "views": "8",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
+    {
+      "id": "oqm-rLWbOwc",
+      "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+      "label": "Livestream",
+      "publishedAt": "2026-11-29T22:41:56Z",
+      "startedAt": "2026-11-29T17:36:32Z",
+      "endedAt": "2026-11-29T22:06:10Z",
+      "scheduledAt": "2026-11-29T17:36:18Z",
+      "duration": "PT4H29M34S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/oqm-rLWbOwc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oqm-rLWbOwc",
+      "views": "44",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "KY7RsUFq8ts",
       "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
@@ -6179,7 +6217,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/skOsWafUFdY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=skOsWafUFdY",
-      "views": "75",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -6196,7 +6234,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/WPOGMb9rgrM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WPOGMb9rgrM",
-      "views": "86",
+      "views": "87",
       "live": false,
       "wasLive": true
     },
@@ -6231,29 +6269,29 @@
       "thumbnail": "https://i.ytimg.com/vi/HF4EqZ8jwEs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=HF4EqZ8jwEs",
       "views": "87",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "qusqoeafpig",
-      "title": "WHO'S UP NEXT TO ADEPT!?! | Dead By Daylight",
-      "label": "Livestream",
-      "publishedAt": "2026-11-23T00:05:03Z",
-      "startedAt": "2026-11-22T17:30:18Z",
-      "endedAt": "2026-11-22T22:32:29Z",
-      "scheduledAt": "2026-11-22T17:30:04Z",
-      "duration": "PT5H2M12S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/qusqoeafpig/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qusqoeafpig",
-      "views": "77",
       "live": false,
       "wasLive": true
     }
   ],
   "latestReplays": [
     {
+      "id": "oqm-rLWbOwc",
+      "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+      "label": "Replay",
+      "publishedAt": "2026-11-29T22:41:56Z",
+      "startedAt": "2026-11-29T17:36:32Z",
+      "endedAt": "2026-11-29T22:06:10Z",
+      "scheduledAt": "2026-11-29T17:36:18Z",
+      "duration": "PT4H29M34S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/oqm-rLWbOwc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oqm-rLWbOwc",
+      "views": "44",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "KY7RsUFq8ts",
       "title": "TIME TO RELAX ON EFOOTBALL!?! | eFootball",
       "label": "Replay",
@@ -6283,7 +6321,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/skOsWafUFdY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=skOsWafUFdY",
-      "views": "75",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -6300,7 +6338,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/WPOGMb9rgrM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WPOGMb9rgrM",
-      "views": "86",
+      "views": "87",
       "live": false,
       "wasLive": true
     },
@@ -6335,23 +6373,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HF4EqZ8jwEs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=HF4EqZ8jwEs",
       "views": "87",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "qusqoeafpig",
-      "title": "WHO'S UP NEXT TO ADEPT!?! | Dead By Daylight",
-      "label": "Replay",
-      "publishedAt": "2026-11-23T00:05:03Z",
-      "startedAt": "2026-11-22T17:30:18Z",
-      "endedAt": "2026-11-22T22:32:29Z",
-      "scheduledAt": "2026-11-22T17:30:04Z",
-      "duration": "PT5H2M12S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/qusqoeafpig/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qusqoeafpig",
-      "views": "77",
       "live": false,
       "wasLive": true
     }
@@ -6359,8 +6380,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-11-29T16:31:21.100Z",
-    "expiresAt": "2026-11-29T17:16:21.100Z",
+    "checkedAt": "2026-11-29T22:54:08.622Z",
+    "expiresAt": "2026-11-29T23:39:08.622Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6371,7 +6392,97 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "smlC6QiqcP5Yid17JqwvKMOzX5o",
+      "etag": "OXHwn4unHQPDrfBogRuulJnLXwI",
+      "id": "oqm-rLWbOwc",
+      "snippet": {
+        "publishedAt": "2026-11-29T22:41:56Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oqm-rLWbOwc/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "HOW GOOD IS ART THE CLOWN!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT4H29M34S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "44",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-11-29T17:36:32Z",
+        "actualEndTime": "2026-11-29T22:06:10Z",
+        "scheduledStartTime": "2026-11-29T17:36:18Z",
+        "scheduledEndTime": "2026-11-29T20:38:25Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "OF9RoCnxFHLda88yDOLy-vhRLhY",
       "id": "3TiQ_EKpxAA",
       "snippet": {
         "publishedAt": "2026-11-29T10:35:20Z",
@@ -6433,15 +6544,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "76",
-        "likeCount": "0",
+        "viewCount": "77",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "6KThDqPuGOJ2z_cm4GhoaEO9FE8",
+      "etag": "BvVfKPMS-Vnp0Lpv5VawOG5AdP0",
       "id": "mi2mWO8qZ-Q",
       "snippet": {
         "publishedAt": "2026-11-29T10:27:59Z",
@@ -6503,8 +6614,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "28",
-        "likeCount": "1",
+        "viewCount": "31",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       }
@@ -6601,7 +6712,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "CZViwZWxFyId-VmktT0xQ42t9ec",
+      "etag": "ngf8pSlrJVQTNFsVvwLZ__nEOYM",
       "id": "h9oPhonI-24",
       "snippet": {
         "publishedAt": "2026-11-28T10:16:51Z",
@@ -6663,7 +6774,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "199",
+        "viewCount": "213",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6671,7 +6782,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Rob8pRxHUWPaoOcRpMdKwfbPDjQ",
+      "etag": "31Da7EuHSu9Xk_b2X7t0Wj6yEvY",
       "id": "gMESutv_gQc",
       "snippet": {
         "publishedAt": "2026-11-28T10:13:52Z",
@@ -6733,7 +6844,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "84",
+        "viewCount": "109",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6741,7 +6852,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "02-VTpuebTyKMuTat6KrZ1kjMPQ",
+      "etag": "aeiXX3lEqUKQHWvh4uJ7Zzp60mM",
       "id": "skOsWafUFdY",
       "snippet": {
         "publishedAt": "2026-11-27T23:13:36Z",
@@ -6817,7 +6928,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "75",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6831,7 +6942,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-oVqHxFl9zRXkJqGX1lgtCJDl60",
+      "etag": "paLwthtYyGxO8AlGXu4chbnxf68",
       "id": "3qXKXiEaHgs",
       "snippet": {
         "publishedAt": "2026-11-27T10:13:01Z",
@@ -6893,7 +7004,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "105",
+        "viewCount": "113",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -7041,7 +7152,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "STZ_80L114MLGw_OpmwyP4cqJr4",
+      "etag": "rTCBaSJ-zj6LYb-BpvqdAZGmcF4",
       "id": "WPOGMb9rgrM",
       "snippet": {
         "publishedAt": "2026-11-26T22:26:27Z",
@@ -7117,7 +7228,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "86",
+        "viewCount": "87",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7428,7 +7539,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7u6k0_IankcwJYr-mlYymuurk_U",
+      "etag": "CY262rmLyqtSLP3lZyKxTJNvkBM",
       "id": "1aXIlNqJQLg",
       "snippet": {
         "publishedAt": "2026-11-25T10:06:37Z",
@@ -7489,7 +7600,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "10",
+        "viewCount": "11",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7933,7 +8044,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "q9M3zWC2wxCgo2qyhta0R7tPe8Y",
+      "etag": "k1-oB3zq3JGCsuVvsRB2xf8U3mc",
       "id": "e9c9-agpYD4",
       "snippet": {
         "publishedAt": "2026-11-23T09:40:35Z",
@@ -7994,7 +8105,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "596",
+        "viewCount": "600",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -17639,96 +17750,6 @@
         "scheduledStartTime": "2026-10-18T19:04:57Z",
         "scheduledEndTime": "2026-10-18T21:27:05Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "xAwHaQM-K-ftgYysBisxrI9UtUY",
-      "id": "fXun6rUbiNM",
-      "snippet": {
-        "publishedAt": "2026-10-18T19:10:54Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "IS HAUNTED BY DAYLIGHT ENJOYABLE!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/fXun6rUbiNM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/fXun6rUbiNM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/fXun6rUbiNM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/fXun6rUbiNM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/fXun6rUbiNM/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "IS HAUNTED BY DAYLIGHT ENJOYABLE!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT3H44S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "83",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-10-18T15:59:47Z",
-        "actualEndTime": "2026-10-18T19:00:30Z",
-        "scheduledStartTime": "2026-10-18T15:59:31Z",
-        "scheduledEndTime": "2026-10-18T19:21:39Z"
-      }
     }
   ],
   "playlists": [],
@@ -17737,21 +17758,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T16:31:21.100Z"
+      "updatedAt": "2026-11-29T22:54:08.622Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T16:31:21.100Z"
+      "updatedAt": "2026-11-29T22:54:08.622Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T16:31:21.100Z"
+      "updatedAt": "2026-11-29T22:54:08.622Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-11-29T16:31:21.100Z",
-    "evaluatedAt": "2026-11-29T16:31:23.556Z"
+    "observedAt": "2026-11-29T22:54:08.622Z",
+    "evaluatedAt": "2026-11-29T22:54:10.620Z"
   }
 }

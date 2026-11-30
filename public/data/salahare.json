@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-11-30T04:14:34.969Z",
+  "updatedAt": "2026-11-30T15:30:58.505Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "_HcWqrTsJ3srY-VoRPyUApHtL7g",
+    "etag": "V0PCYmzg3rixeqHS0OSkKD9a3HQ",
     "id": "UCW2g_zIWdsZkbsFc0AUR-ag",
     "snippet": {
       "title": "Salahare - Dream Drops Crew Vtuber",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "29229",
+      "viewCount": "29230",
       "subscriberCount": "181",
       "hiddenSubscriberCount": false,
       "videoCount": "59"
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-11-30T04:14:34.969Z",
-    "expiresAt": "2026-11-30T04:59:34.969Z",
+    "checkedAt": "2026-11-30T15:30:58.505Z",
+    "expiresAt": "2026-11-30T16:15:58.505Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6432,21 +6432,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-11-30T04:14:34.969Z"
+      "updatedAt": "2026-11-30T15:30:58.505Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-11-30T04:14:34.969Z"
+      "updatedAt": "2026-11-30T15:30:58.505Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-11-30T04:14:34.969Z"
+      "updatedAt": "2026-11-30T15:30:58.505Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-11-30T04:14:34.969Z",
-    "evaluatedAt": "2026-11-30T04:14:35.657Z"
+    "observedAt": "2026-11-30T15:30:58.505Z",
+    "evaluatedAt": "2026-11-30T15:30:59.270Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-11-30T04:14:29.456Z",
+  "updatedAt": "2026-11-30T15:30:52.166Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "hhES3PxqYDqt76TS9MImuI_0UKM",
+    "etag": "PeGdIspMFFvQjvl3fJtV7F29qbM",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,10 +43,10 @@
       }
     },
     "statistics": {
-      "viewCount": "67782",
+      "viewCount": "67802",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
-      "videoCount": "209"
+      "videoCount": "210"
     },
     "brandingSettings": {
       "channel": {
@@ -64,7 +64,82 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "AbTJiHwo1TzuJ0-DkrlBVpCMFUE",
+      "etag": "m_5aAGMePzkkMFo9nfwaJATofDo",
+      "id": "9oAcC6Wu1Io",
+      "snippet": {
+        "publishedAt": "2026-11-30T07:01:37Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
+        "description": "sorry my fat head's in the way",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
+          "description": "sorry my fat head's in the way"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "425",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "kRlwzr6QGaYuwRGD5k6ZnXxpVXA",
       "id": "4A60nzhdmuE",
       "snippet": {
         "publishedAt": "2026-11-29T22:46:55Z",
@@ -126,7 +201,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "24",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -429,86 +504,12 @@
         "actualStartTime": "2026-11-17T10:03:11Z",
         "actualEndTime": "2026-11-17T11:49:14Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "YLKI7qxE7MUsdYO-C1cvqRBmjXg",
-      "id": "iwXIeP9x8WM",
-      "snippet": {
-        "publishedAt": "2026-11-17T14:47:56Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "maybe I shouldn't facecheck bushes  #vtuber #leagueoflegends #fyp",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/iwXIeP9x8WM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/iwXIeP9x8WM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/iwXIeP9x8WM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/iwXIeP9x8WM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/iwXIeP9x8WM/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "leagueoflegends",
-          "twitch"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "maybe I shouldn't facecheck bushes  #vtuber #leagueoflegends #fyp",
-          "description": ""
-        }
-      },
-      "contentDetails": {
-        "duration": "PT16S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "1178",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "AbTJiHwo1TzuJ0-DkrlBVpCMFUE",
+      "etag": "kRlwzr6QGaYuwRGD5k6ZnXxpVXA",
       "id": "4A60nzhdmuE",
       "snippet": {
         "publishedAt": "2026-11-29T22:46:55Z",
@@ -570,7 +571,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "24",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -950,6 +951,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "9oAcC6Wu1Io",
+      "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
+      "label": "YouTube",
+      "publishedAt": "2026-11-30T07:01:37Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT21S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/9oAcC6Wu1Io/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=9oAcC6Wu1Io",
+      "views": "425",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "4A60nzhdmuE",
       "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
       "label": "YouTube",
@@ -962,7 +980,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
-      "views": "19",
+      "views": "24",
       "live": false,
       "wasLive": true
     },
@@ -1033,23 +1051,6 @@
       "views": "21",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "iwXIeP9x8WM",
-      "title": "maybe I shouldn't facecheck bushes  #vtuber #leagueoflegends #fyp",
-      "label": "YouTube",
-      "publishedAt": "2026-11-17T14:47:56Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT16S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/iwXIeP9x8WM/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=iwXIeP9x8WM",
-      "views": "1178",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -1066,7 +1067,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
-      "views": "19",
+      "views": "24",
       "live": false,
       "wasLive": true
     },
@@ -1170,7 +1171,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
-      "views": "19",
+      "views": "24",
       "live": false,
       "wasLive": true
     },
@@ -1263,8 +1264,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-11-30T04:14:29.456Z",
-    "expiresAt": "2026-11-30T04:59:29.456Z",
+    "checkedAt": "2026-11-30T15:30:52.166Z",
+    "expiresAt": "2026-11-30T16:15:52.166Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1275,7 +1276,82 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "AbTJiHwo1TzuJ0-DkrlBVpCMFUE",
+      "etag": "m_5aAGMePzkkMFo9nfwaJATofDo",
+      "id": "9oAcC6Wu1Io",
+      "snippet": {
+        "publishedAt": "2026-11-30T07:01:37Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
+        "description": "sorry my fat head's in the way",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
+          "description": "sorry my fat head's in the way"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "425",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "kRlwzr6QGaYuwRGD5k6ZnXxpVXA",
       "id": "4A60nzhdmuE",
       "snippet": {
         "publishedAt": "2026-11-29T22:46:55Z",
@@ -1337,7 +1413,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "24",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7871,7 +7947,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ybjCXlxGcIqpyKv_sfFqgkLfEKk",
+      "etag": "0olTTcTvE-bMPu0GdcUvO6dvg8U",
       "id": "uzA4BlG4znQ",
       "snippet": {
         "publishedAt": "2026-07-19T09:43:00Z",
@@ -7932,7 +8008,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1508",
+        "viewCount": "1509",
         "likeCount": "16",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -8490,79 +8566,6 @@
         "favoriteCount": "0",
         "commentCount": "2"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "W4EEzF3s7Q5KEKHkb0AZZjFOPls",
-      "id": "rT1ncTdLW5w",
-      "snippet": {
-        "publishedAt": "2026-07-12T07:53:37Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "100% totally master gameplay #vtuber#leagueoflegends",
-        "description": "fox plays league",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/rT1ncTdLW5w/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/rT1ncTdLW5w/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/rT1ncTdLW5w/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/rT1ncTdLW5w/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "100% totally master gameplay #vtuber#leagueoflegends",
-          "description": "fox plays league"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT2H27M11S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "11",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-07-12T05:18:28Z",
-        "actualEndTime": "2026-07-12T07:45:39Z"
-      }
     }
   ],
   "playlists": [],
@@ -8571,21 +8574,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-11-30T04:14:29.456Z"
+      "updatedAt": "2026-11-30T15:30:52.166Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-11-30T04:14:29.456Z"
+      "updatedAt": "2026-11-30T15:30:52.166Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-11-30T04:14:29.456Z"
+      "updatedAt": "2026-11-30T15:30:52.166Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-11-30T04:14:29.456Z",
-    "evaluatedAt": "2026-11-30T04:14:30.908Z"
+    "observedAt": "2026-11-30T15:30:52.166Z",
+    "evaluatedAt": "2026-11-30T15:30:53.128Z"
   }
 }

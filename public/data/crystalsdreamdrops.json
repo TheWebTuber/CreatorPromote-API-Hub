@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "crystalsdreamdrops",
   "label": "Crystalsdreamdrops",
-  "updatedAt": "2026-11-29T22:54:19.857Z",
+  "updatedAt": "2026-11-30T04:14:34.617Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1295,8 +1295,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-11-29T22:54:19.857Z",
-    "expiresAt": "2026-11-29T23:39:19.857Z",
+    "checkedAt": "2026-11-30T04:14:34.617Z",
+    "expiresAt": "2026-11-30T04:59:34.617Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2579,7 +2579,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "e93cttTHjUixAnsCLFRWlyGTVOA",
+      "etag": "3FProq2SaU-avvZJJk0T-62JppA",
       "id": "SbqvpQLEq4I",
       "snippet": {
         "publishedAt": "2024-09-04T17:46:00Z",
@@ -2786,7 +2786,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FaDFthb2KDJmWOOr6jBTv5bzVvo",
+      "etag": "8JjJnnNJKcvYVESxWD46H-v5TVw",
       "id": "Pd5F6B1Kv3Y",
       "snippet": {
         "publishedAt": "2024-08-13T18:55:22Z",
@@ -2855,7 +2855,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ypVgRgeyAS0EKDANXf1lK_Vm7Fo",
+      "etag": "VH1PDnadk59FzMnRFfXfYpqiSio",
       "id": "J5aQ7JzyLVQ",
       "snippet": {
         "publishedAt": "2024-08-13T17:58:01Z",
@@ -2924,7 +2924,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Q8j2dZqV96RDPv2QIauVnP0y1Aw",
+      "etag": "9DC0K4Cmx16uLA1MrENnkdkIOgg",
       "id": "QY_FGh7jaaI",
       "snippet": {
         "publishedAt": "2024-08-12T19:01:17Z",
@@ -3211,21 +3211,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T22:54:19.857Z"
+      "updatedAt": "2026-11-30T04:14:34.617Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T22:54:19.857Z"
+      "updatedAt": "2026-11-30T04:14:34.617Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T22:54:19.857Z"
+      "updatedAt": "2026-11-30T04:14:34.617Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-11-29T22:54:19.857Z",
-    "evaluatedAt": "2026-11-29T22:54:20.215Z"
+    "observedAt": "2026-11-30T04:14:34.617Z",
+    "evaluatedAt": "2026-11-30T04:14:34.967Z"
   }
 }

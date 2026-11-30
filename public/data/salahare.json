@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-11-29T22:54:20.217Z",
+  "updatedAt": "2026-11-30T04:14:34.969Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-11-29T22:54:20.217Z",
-    "expiresAt": "2026-11-29T23:39:20.217Z",
+    "checkedAt": "2026-11-30T04:14:34.969Z",
+    "expiresAt": "2026-11-30T04:59:34.969Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -3061,7 +3061,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hBMD1C-fL7Q36_qowTgcPiZikvU",
+      "etag": "FOHfYVieR39j3jf2XCHw2nUVNEo",
       "id": "BugcPETDn20",
       "snippet": {
         "publishedAt": "2024-03-29T02:01:57Z",
@@ -5752,7 +5752,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6pXqOb0we4ot2x3fg_Lja1lKQtg",
+      "etag": "UiTjkMsOEFlwmvpfiy1YHe_mUgw",
       "id": "42OgjFRDFak",
       "snippet": {
         "publishedAt": "2012-07-24T01:37:49Z",
@@ -6132,7 +6132,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6tkAd_q9zesdBx2hDpFR3ZK9TXU",
+      "etag": "vBI03qcMe6q6JCeIZobCeQVgWcc",
       "id": "7m9rKVrw7CI",
       "snippet": {
         "publishedAt": "2011-01-25T05:47:57Z",
@@ -6432,21 +6432,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T22:54:20.217Z"
+      "updatedAt": "2026-11-30T04:14:34.969Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T22:54:20.217Z"
+      "updatedAt": "2026-11-30T04:14:34.969Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-11-29T22:54:20.217Z"
+      "updatedAt": "2026-11-30T04:14:34.969Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-11-29T22:54:20.217Z",
-    "evaluatedAt": "2026-11-29T22:54:20.777Z"
+    "observedAt": "2026-11-30T04:14:34.969Z",
+    "evaluatedAt": "2026-11-30T04:14:35.657Z"
   }
 }

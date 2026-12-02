@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-01T06:08:41.389Z",
+  "updatedAt": "2026-12-02T02:27:14.277Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-01T06:08:41.389Z",
-    "expiresAt": "2026-12-01T06:53:41.389Z",
+    "checkedAt": "2026-12-02T02:27:14.277Z",
+    "expiresAt": "2026-12-02T03:12:14.277Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -4147,7 +4147,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Plu6N9AmJbMybrrU_4j-ZvrcGjY",
+      "etag": "0lpd09gm1wXYJIU9Po_E1HH9FsI",
       "id": "YtsPS8I5M-c",
       "snippet": {
         "publishedAt": "2024-01-07T02:40:16Z",
@@ -5262,7 +5262,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "E4uJRdKMweMVWEDUgwG7WzejnaA",
+      "etag": "9nib4YpmkTR_3YjSr5wtLORGwGo",
       "id": "Yxd9SnG4378",
       "snippet": {
         "publishedAt": "2013-06-29T10:10:23Z",
@@ -6432,21 +6432,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-01T06:08:41.389Z"
+      "updatedAt": "2026-12-02T02:27:14.277Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-01T06:08:41.389Z"
+      "updatedAt": "2026-12-02T02:27:14.277Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-01T06:08:41.389Z"
+      "updatedAt": "2026-12-02T02:27:14.277Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-01T06:08:41.389Z",
-    "evaluatedAt": "2026-12-01T06:08:42.014Z"
+    "observedAt": "2026-12-02T02:27:14.277Z",
+    "evaluatedAt": "2026-12-02T02:27:15.093Z"
   }
 }

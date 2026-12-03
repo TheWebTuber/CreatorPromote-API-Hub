@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-02T02:27:14.277Z",
+  "updatedAt": "2026-12-03T01:06:37.147Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-02T02:27:14.277Z",
-    "expiresAt": "2026-12-02T03:12:14.277Z",
+    "checkedAt": "2026-12-03T01:06:37.147Z",
+    "expiresAt": "2026-12-03T01:51:37.147Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -3136,7 +3136,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-_WV1okbaLqJCjidB1KlqeWzRSc",
+      "etag": "9vOeSxISyBUqGkyLI2K_FI2Ijng",
       "id": "u6MV1tAAvcQ",
       "snippet": {
         "publishedAt": "2024-03-29T01:58:37Z",
@@ -4523,7 +4523,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UyUhIg5o5mbxmnQNUNDhNvRXHIQ",
+      "etag": "Zo83hOdkZ9U-S0mRVgS1nThyxV8",
       "id": "3YT1Iykw-LY",
       "snippet": {
         "publishedAt": "2019-04-09T04:31:49Z",
@@ -4602,7 +4602,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "23",
+        "viewCount": "24",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4610,7 +4610,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "_JT9BQUYCStC9ft6Wu_WesQdpuc",
+      "etag": "GHAvvyBUzajuVSFDckKAvewN1w0",
       "id": "HVREU5cg8aQ",
       "snippet": {
         "publishedAt": "2018-10-03T14:38:17Z",
@@ -4684,7 +4684,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "29",
+        "viewCount": "30",
         "favoriteCount": "0",
         "commentCount": "1"
       }
@@ -6432,21 +6432,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-02T02:27:14.277Z"
+      "updatedAt": "2026-12-03T01:06:37.147Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-02T02:27:14.277Z"
+      "updatedAt": "2026-12-03T01:06:37.147Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-02T02:27:14.277Z"
+      "updatedAt": "2026-12-03T01:06:37.147Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-02T02:27:14.277Z",
-    "evaluatedAt": "2026-12-02T02:27:15.093Z"
+    "observedAt": "2026-12-03T01:06:37.147Z",
+    "evaluatedAt": "2026-12-03T01:06:38.023Z"
   }
 }

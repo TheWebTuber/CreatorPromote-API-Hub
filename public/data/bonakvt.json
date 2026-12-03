@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-02T02:27:08.745Z",
+  "updatedAt": "2026-12-03T01:06:29.002Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "ClrFVXn-fyVpmhSMZapO_E_K1xQ",
+    "etag": "Ub23NvWoDp8i-9hgMNBXWPm1xII",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,10 +43,10 @@
       }
     },
     "statistics": {
-      "viewCount": "68406",
+      "viewCount": "68431",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
-      "videoCount": "209"
+      "videoCount": "210"
     },
     "brandingSettings": {
       "channel": {
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "2xoX9ed6S9p11TT06vU6Euggr_A",
+      "etag": "A4a3dumpf3RvnWh4lZL5lNVpKoQ",
       "id": "9oAcC6Wu1Io",
       "snippet": {
         "publishedAt": "2026-11-30T07:01:37Z",
@@ -131,7 +131,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "597",
+        "viewCount": "603",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -139,7 +139,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nMDACeioQ8AUbl5F5RwkAtnZUp8",
+      "etag": "ffsNHSHJTnjOAwuoz76v3HS37R8",
       "id": "4A60nzhdmuE",
       "snippet": {
         "publishedAt": "2026-11-29T22:46:55Z",
@@ -180,8 +180,7 @@
         "localized": {
           "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1H34M25S",
@@ -201,7 +200,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "27",
+        "viewCount": "28",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -509,7 +508,7 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "nMDACeioQ8AUbl5F5RwkAtnZUp8",
+      "etag": "ffsNHSHJTnjOAwuoz76v3HS37R8",
       "id": "4A60nzhdmuE",
       "snippet": {
         "publishedAt": "2026-11-29T22:46:55Z",
@@ -550,8 +549,7 @@
         "localized": {
           "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1H34M25S",
@@ -571,7 +569,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "27",
+        "viewCount": "28",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -963,7 +961,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9oAcC6Wu1Io/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9oAcC6Wu1Io",
-      "views": "597",
+      "views": "603",
       "live": false,
       "wasLive": false
     },
@@ -980,7 +978,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
-      "views": "27",
+      "views": "28",
       "live": false,
       "wasLive": true
     },
@@ -1067,7 +1065,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
-      "views": "27",
+      "views": "28",
       "live": false,
       "wasLive": true
     },
@@ -1171,7 +1169,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
-      "views": "27",
+      "views": "28",
       "live": false,
       "wasLive": true
     },
@@ -1264,8 +1262,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-02T02:27:08.745Z",
-    "expiresAt": "2026-12-02T03:12:08.745Z",
+    "checkedAt": "2026-12-03T01:06:29.002Z",
+    "expiresAt": "2026-12-03T01:51:29.002Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1276,7 +1274,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "2xoX9ed6S9p11TT06vU6Euggr_A",
+      "etag": "A4a3dumpf3RvnWh4lZL5lNVpKoQ",
       "id": "9oAcC6Wu1Io",
       "snippet": {
         "publishedAt": "2026-11-30T07:01:37Z",
@@ -1343,7 +1341,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "597",
+        "viewCount": "603",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1351,7 +1349,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nMDACeioQ8AUbl5F5RwkAtnZUp8",
+      "etag": "ffsNHSHJTnjOAwuoz76v3HS37R8",
       "id": "4A60nzhdmuE",
       "snippet": {
         "publishedAt": "2026-11-29T22:46:55Z",
@@ -1392,8 +1390,7 @@
         "localized": {
           "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1H34M25S",
@@ -1413,7 +1410,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "27",
+        "viewCount": "28",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1862,7 +1859,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "96tHjo_idUJq6Xl_fKoR23SP_Qo",
+      "etag": "LxndiCyH79rkroOII_zan4Y9Avs",
       "id": "vV4pgjr_fPo",
       "snippet": {
         "publishedAt": "2026-11-15T13:45:53Z",
@@ -2009,7 +2006,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UIUzH2XrUU9Xa1oGC0E1lsBEqU8",
+      "etag": "9HQPKdL4bS4cSq_Y_A-1WxEKb_E",
       "id": "uOKARoS7rk4",
       "snippet": {
         "publishedAt": "2026-11-13T13:21:05Z",
@@ -2083,7 +2080,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "F2HjKEM1caTT5AmGSh_p6ajeWq8",
+      "etag": "R2zydmE2zbYGcDpJBxVakdF4cxA",
       "id": "D3ibkTmeRww",
       "snippet": {
         "publishedAt": "2026-11-10T09:25:08Z",
@@ -2230,7 +2227,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "_ELzUVF6iHg1PVjMLcGYYuMjcXs",
+      "etag": "Dm00GJmmreU5V2hgdkVD3tXyvOc",
       "id": "vssbsSM6KBQ",
       "snippet": {
         "publishedAt": "2026-11-09T12:35:54Z",
@@ -2378,7 +2375,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "LErhkCTephzCyGpZcRKREWKjgnQ",
+      "etag": "792qTnljZk5ituLcBSHlUi_MM0c",
       "id": "fu6kwiN5Wo4",
       "snippet": {
         "publishedAt": "2026-11-05T13:35:12Z",
@@ -2747,7 +2744,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "c3LD9y02o4ptrPdwDCy7gs7q3eU",
+      "etag": "4Ssk3MkicT7xu7L1ody6woiNUhQ",
       "id": "9q4RTy8FQCA",
       "snippet": {
         "publishedAt": "2026-10-30T13:08:29Z",
@@ -3700,7 +3697,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nNE_dzLjXMuAIb-wdxxsPZ9kLW4",
+      "etag": "neIQ0we-5lqWM2Usg5DLofppjaE",
       "id": "ne_be2zGI70",
       "snippet": {
         "publishedAt": "2026-10-10T12:14:59Z",
@@ -3774,7 +3771,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "G28T385cAxyQJ2X2GUENCHaopvA",
+      "etag": "hVcsWYkHArRPXEUPILjWh_ywmcE",
       "id": "acwfM1D3U8c",
       "snippet": {
         "publishedAt": "2026-10-09T16:12:56Z",
@@ -4359,7 +4356,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "E-igI53tTOd7WtNYLEsRtJ5pwFc",
+      "etag": "FhiuHcq6IHXLeUZnO0uvvHyewto",
       "id": "KBOj8fX4Hy8",
       "snippet": {
         "publishedAt": "2026-09-21T13:08:32Z",
@@ -5611,7 +5608,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "VbUGtFBqRxS8JEhG2ZWD054Vlqw",
+      "etag": "dBf_-WajCD75XdPLq93VkbLGnL4",
       "id": "C9dbrycIkXg",
       "snippet": {
         "publishedAt": "2026-09-06T17:04:31Z",
@@ -5833,7 +5830,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ApsbxpfGzANH9rUng7jNglVbGF4",
+      "etag": "0VopOHETA9Piwb-24h2C7TLnf38",
       "id": "IhKWrGn5Eto",
       "snippet": {
         "publishedAt": "2026-09-01T15:14:02Z",
@@ -6633,7 +6630,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "S-nT0TTk1UJeayxzYCwzwbs_Y1E",
+      "etag": "oIGp8KsVL4XCJsUFM3AsQB4rlJQ",
       "id": "ncF9uuL6mo4",
       "snippet": {
         "publishedAt": "2026-08-20T12:26:33Z",
@@ -6928,7 +6925,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QiYRjtQmpwIxYFkB8u2zBCEGeNk",
+      "etag": "Bc-077tdEcfX2PIR30WuunpSWPc",
       "id": "4npzTV2bOeA",
       "snippet": {
         "publishedAt": "2026-08-03T13:03:05Z",
@@ -7221,7 +7218,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MjkOeZCVNUawuF6SSEIDRFDZOUY",
+      "etag": "SADo9ZVdmXZPYOUrMLUxnLY7NgA",
       "id": "K1rDlXAFEsY",
       "snippet": {
         "publishedAt": "2026-07-26T21:00:01Z",
@@ -7295,7 +7292,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "CZKkqHSdPHVL0GJU_lgD2D7KwGQ",
+      "etag": "T_1ZI8QPdDw-OnbueSr8GMTY3u4",
       "id": "tbtGAgafOzI",
       "snippet": {
         "publishedAt": "2026-07-26T12:41:46Z",
@@ -7804,7 +7801,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5ihCHLQw4L5C87DGo1BzKZNe9OA",
+      "etag": "6OdaX5EXzvLcRk_VupwQyMKWXrQ",
       "id": "hu9eDksSKZ4",
       "snippet": {
         "publishedAt": "2026-07-20T06:57:37Z",
@@ -7946,7 +7943,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "0olTTcTvE-bMPu0GdcUvO6dvg8U",
+      "etag": "cknTPDxaXj0ZSRjsKYzApdC6zE8",
       "id": "uzA4BlG4znQ",
       "snippet": {
         "publishedAt": "2026-07-19T09:43:00Z",
@@ -8015,7 +8012,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "cEyAZcp9EHPR8_wXQ-91AgiU1l0",
+      "etag": "rgupkSwRLl0Ek1v4IBi59SUjOOA",
       "id": "gTETNW7R4I8",
       "snippet": {
         "publishedAt": "2026-07-16T06:38:10Z",
@@ -8076,7 +8073,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "8",
+        "viewCount": "9",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8234,7 +8231,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ir8k25Nr1yNezNApu-N1os0NCw0",
+      "etag": "I9l-4rMrxNmV4kuyXQLSMtyt5Hs",
       "id": "PQLhZ-CINUM",
       "snippet": {
         "publishedAt": "2026-07-14T10:11:36Z",
@@ -8303,7 +8300,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Aw3ggEIOfrK4eXO96GjtIYBW9UY",
+      "etag": "K0tnWFIQO9mytY3waCuMTBdMsJM",
       "id": "M_6HqdkjN3k",
       "snippet": {
         "publishedAt": "2026-07-14T09:46:38Z",
@@ -8573,21 +8570,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-02T02:27:08.745Z"
+      "updatedAt": "2026-12-03T01:06:29.002Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-02T02:27:08.745Z"
+      "updatedAt": "2026-12-03T01:06:29.002Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-02T02:27:08.745Z"
+      "updatedAt": "2026-12-03T01:06:29.002Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-02T02:27:08.745Z",
-    "evaluatedAt": "2026-12-02T02:27:09.557Z"
+    "observedAt": "2026-12-03T01:06:29.002Z",
+    "evaluatedAt": "2026-12-03T01:06:29.967Z"
   }
 }

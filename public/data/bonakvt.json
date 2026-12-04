@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-04T13:41:53.167Z",
+  "updatedAt": "2026-12-04T21:39:46.118Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "ShJ4z5k7DnnDd1hQCuuYeUyM6ZQ",
+    "etag": "0AuF8rj7Ga1fViyxtDexDJBC_ZE",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "68437",
+      "viewCount": "68438",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
       "videoCount": "211"
@@ -64,12 +64,12 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "A3jFI9zd_sz7UZ7Me4iGH_uERLM",
+      "etag": "h-yekRT5nwyi2sd4qFXqIfDgWTE",
       "id": "7JLzHUuJAw8",
       "snippet": {
         "publishedAt": "2026-12-04T08:05:47Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+        "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
         "description": "I wish my urgot ults went that far",
         "thumbnails": {
           "default": {
@@ -103,7 +103,7 @@
         "liveBroadcastContent": "none",
         "defaultLanguage": "en",
         "localized": {
-          "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+          "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
           "description": "I wish my urgot ults went that far"
         },
         "defaultAudioLanguage": "en"
@@ -126,10 +126,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "58",
-        "likeCount": "1",
+        "viewCount": "1139",
+        "likeCount": "4",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
@@ -869,7 +869,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GVRBG867sKK5XjQWxzHgT5gxY6E",
+      "etag": "Ti_skj0us6oCqjleBKEuKQfC_n8",
       "id": "sdWD4pR-srA",
       "snippet": {
         "publishedAt": "2026-11-03T13:19:46Z",
@@ -946,7 +946,7 @@
   "latestVideos": [
     {
       "id": "7JLzHUuJAw8",
-      "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+      "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
       "label": "YouTube",
       "publishedAt": "2026-12-04T08:05:47Z",
       "startedAt": null,
@@ -957,7 +957,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7JLzHUuJAw8",
-      "views": "58",
+      "views": "1139",
       "live": false,
       "wasLive": false
     },
@@ -1258,8 +1258,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-04T13:41:53.167Z",
-    "expiresAt": "2026-12-04T14:26:53.167Z",
+    "checkedAt": "2026-12-04T21:39:46.118Z",
+    "expiresAt": "2026-12-04T22:24:46.118Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1270,12 +1270,12 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "A3jFI9zd_sz7UZ7Me4iGH_uERLM",
+      "etag": "h-yekRT5nwyi2sd4qFXqIfDgWTE",
       "id": "7JLzHUuJAw8",
       "snippet": {
         "publishedAt": "2026-12-04T08:05:47Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+        "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
         "description": "I wish my urgot ults went that far",
         "thumbnails": {
           "default": {
@@ -1309,7 +1309,7 @@
         "liveBroadcastContent": "none",
         "defaultLanguage": "en",
         "localized": {
-          "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+          "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
           "description": "I wish my urgot ults went that far"
         },
         "defaultAudioLanguage": "en"
@@ -1332,10 +1332,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "58",
-        "likeCount": "1",
+        "viewCount": "1139",
+        "likeCount": "4",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
@@ -2588,7 +2588,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GVRBG867sKK5XjQWxzHgT5gxY6E",
+      "etag": "Ti_skj0us6oCqjleBKEuKQfC_n8",
       "id": "sdWD4pR-srA",
       "snippet": {
         "publishedAt": "2026-11-03T13:19:46Z",
@@ -2661,7 +2661,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "w6mE91QBJMIIiT8XT3eIEcZivio",
+      "etag": "1cKB6qcf-qTsAh3bsCPvg8hezmA",
       "id": "rVsDX9ECiEo",
       "snippet": {
         "publishedAt": "2026-11-02T12:43:42Z",
@@ -3689,7 +3689,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "tFhEkNjP2fDJneRAui4jlMKhWUs",
+      "etag": "xdLbRWT6LKtFs-3cdmeFSMzqjE4",
       "id": "0rg2EIVUVzo",
       "snippet": {
         "publishedAt": "2026-10-11T06:33:20Z",
@@ -3730,8 +3730,7 @@
         "localized": {
           "title": "chilling on the rift - playing norms cuz so I don't punch my monitor #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT2H32M47S",
@@ -3911,7 +3910,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "G-8o551Jnt_WdWt7hRkqsYgOntM",
+      "etag": "cvrRtEfFF_4RkWM2IzKkzUzJdKY",
       "id": "uWIFnctSYMo",
       "snippet": {
         "publishedAt": "2026-10-04T22:43:21Z",
@@ -3952,8 +3951,7 @@
         "localized": {
           "title": "chilling on the rift - playing norms cuz so I don't punch my monitor #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "und"
+        }
       },
       "contentDetails": {
         "duration": "PT1H18M54S",
@@ -8573,21 +8571,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T13:41:53.167Z"
+      "updatedAt": "2026-12-04T21:39:46.118Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T13:41:53.167Z"
+      "updatedAt": "2026-12-04T21:39:46.118Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T13:41:53.167Z"
+      "updatedAt": "2026-12-04T21:39:46.118Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-04T13:41:53.167Z",
-    "evaluatedAt": "2026-12-04T13:41:53.920Z"
+    "observedAt": "2026-12-04T21:39:46.118Z",
+    "evaluatedAt": "2026-12-04T21:39:47.954Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-04T01:59:26.070Z",
+  "updatedAt": "2026-12-04T13:41:53.167Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "9NQLADA4M_JnJegoPRQNBhDroak",
+    "etag": "ShJ4z5k7DnnDd1hQCuuYeUyM6ZQ",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -46,7 +46,7 @@
       "viewCount": "68437",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
-      "videoCount": "210"
+      "videoCount": "211"
     },
     "brandingSettings": {
       "channel": {
@@ -62,6 +62,76 @@
     "url": "https://www.youtube.com/channel/UCKE1MnwHQBM8i7Or5K_zcmA"
   },
   "uploads": [
+    {
+      "kind": "youtube#video",
+      "etag": "A3jFI9zd_sz7UZ7Me4iGH_uERLM",
+      "id": "7JLzHUuJAw8",
+      "snippet": {
+        "publishedAt": "2026-12-04T08:05:47Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+        "description": "I wish my urgot ults went that far",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/sardefault.jpg",
+            "width": 160,
+            "height": 284
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+          "description": "I wish my urgot ults went that far"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT19S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "58",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "kind": "youtube#video",
       "etag": "WwTV069lYhftum7pf-UJLZkmjNY",
@@ -428,79 +498,6 @@
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "B4fgaCSZcatumRm4-WR7hMRiZoA",
-      "id": "jRW7YQHJyLA",
-      "snippet": {
-        "publishedAt": "2026-11-18T00:23:21Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "doing dumb sh1te on the rift #vtuber #leagueoflegends",
-        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/jRW7YQHJyLA/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/jRW7YQHJyLA/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/jRW7YQHJyLA/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/jRW7YQHJyLA/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "doing dumb sh1te on the rift #vtuber #leagueoflegends",
-          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT1H45M57S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "21",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-17T10:03:11Z",
-        "actualEndTime": "2026-11-17T11:49:14Z"
       }
     }
   ],
@@ -948,6 +945,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "7JLzHUuJAw8",
+      "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+      "label": "YouTube",
+      "publishedAt": "2026-12-04T08:05:47Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT19S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7JLzHUuJAw8",
+      "views": "58",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "9oAcC6Wu1Io",
       "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
       "label": "YouTube",
@@ -1031,23 +1045,6 @@
       "views": "221",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "jRW7YQHJyLA",
-      "title": "doing dumb sh1te on the rift #vtuber #leagueoflegends",
-      "label": "YouTube",
-      "publishedAt": "2026-11-18T00:23:21Z",
-      "startedAt": "2026-11-17T10:03:11Z",
-      "endedAt": "2026-11-17T11:49:14Z",
-      "scheduledAt": null,
-      "duration": "PT1H45M57S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/jRW7YQHJyLA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=jRW7YQHJyLA",
-      "views": "21",
-      "live": false,
-      "wasLive": true
     }
   ],
   "latestLivestreams": [
@@ -1261,8 +1258,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-04T01:59:26.070Z",
-    "expiresAt": "2026-12-04T02:44:26.070Z",
+    "checkedAt": "2026-12-04T13:41:53.167Z",
+    "expiresAt": "2026-12-04T14:26:53.167Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1271,6 +1268,76 @@
   "scannedUploadCount": 100,
   "scanNote": "Only recent public uploads are scanned; some past/live broadcasts may not be indexed.",
   "catalog": [
+    {
+      "kind": "youtube#video",
+      "etag": "A3jFI9zd_sz7UZ7Me4iGH_uERLM",
+      "id": "7JLzHUuJAw8",
+      "snippet": {
+        "publishedAt": "2026-12-04T08:05:47Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+        "description": "I wish my urgot ults went that far",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "shortsAspectRatio": {
+            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/sardefault.jpg",
+            "width": 160,
+            "height": 284
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #shorts #fyp",
+          "description": "I wish my urgot ults went that far"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT19S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "58",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "kind": "youtube#video",
       "etag": "WwTV069lYhftum7pf-UJLZkmjNY",
@@ -2668,7 +2735,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4diXjqFrpSPMLHNIaWdKfzM8G7w",
+      "etag": "c4Gr54qTisJ1xm7sEPUhYm--vZo",
       "id": "HyzoSL-1AkA",
       "snippet": {
         "publishedAt": "2026-11-01T14:37:29Z",
@@ -8498,70 +8565,6 @@
         "actualStartTime": "2026-07-13T05:56:53Z",
         "actualEndTime": "2026-07-13T07:50:55Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "CYbRNJOrHEh1nASATwkBeJ8TVvQ",
-      "id": "VI_MIbz4LmY",
-      "snippet": {
-        "publishedAt": "2026-07-13T12:03:49Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "How to Play Riftbound.... By a Vtuber! #vtuber #riftbound #leagueoflegends ",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/VI_MIbz4LmY/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/VI_MIbz4LmY/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/VI_MIbz4LmY/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/VI_MIbz4LmY/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "How to Play Riftbound.... By a Vtuber! #vtuber #riftbound #leagueoflegends ",
-          "description": ""
-        }
-      },
-      "contentDetails": {
-        "duration": "PT4M23S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "17",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "2"
-      }
     }
   ],
   "playlists": [],
@@ -8570,21 +8573,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T01:59:26.070Z"
+      "updatedAt": "2026-12-04T13:41:53.167Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T01:59:26.070Z"
+      "updatedAt": "2026-12-04T13:41:53.167Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T01:59:26.070Z"
+      "updatedAt": "2026-12-04T13:41:53.167Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-04T01:59:26.070Z",
-    "evaluatedAt": "2026-12-04T01:59:27.065Z"
+    "observedAt": "2026-12-04T13:41:53.167Z",
+    "evaluatedAt": "2026-12-04T13:41:53.920Z"
   }
 }

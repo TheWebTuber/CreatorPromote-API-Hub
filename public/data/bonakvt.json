@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-03T01:06:29.002Z",
+  "updatedAt": "2026-12-04T01:59:26.070Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "Ub23NvWoDp8i-9hgMNBXWPm1xII",
+    "etag": "9NQLADA4M_JnJegoPRQNBhDroak",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "68431",
+      "viewCount": "68437",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
       "videoCount": "210"
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "A4a3dumpf3RvnWh4lZL5lNVpKoQ",
+      "etag": "WwTV069lYhftum7pf-UJLZkmjNY",
       "id": "9oAcC6Wu1Io",
       "snippet": {
         "publishedAt": "2026-11-30T07:01:37Z",
@@ -110,8 +110,7 @@
         "localized": {
           "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
           "description": "sorry my fat head's in the way"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT21S",
@@ -131,7 +130,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "603",
+        "viewCount": "604",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -961,7 +960,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9oAcC6Wu1Io/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9oAcC6Wu1Io",
-      "views": "603",
+      "views": "604",
       "live": false,
       "wasLive": false
     },
@@ -1262,8 +1261,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-03T01:06:29.002Z",
-    "expiresAt": "2026-12-03T01:51:29.002Z",
+    "checkedAt": "2026-12-04T01:59:26.070Z",
+    "expiresAt": "2026-12-04T02:44:26.070Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1274,7 +1273,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "A4a3dumpf3RvnWh4lZL5lNVpKoQ",
+      "etag": "WwTV069lYhftum7pf-UJLZkmjNY",
       "id": "9oAcC6Wu1Io",
       "snippet": {
         "publishedAt": "2026-11-30T07:01:37Z",
@@ -1320,8 +1319,7 @@
         "localized": {
           "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
           "description": "sorry my fat head's in the way"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT21S",
@@ -1341,7 +1339,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "603",
+        "viewCount": "604",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3624,7 +3622,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TFDbeCzR6w2ME97seXiuPAHDD2Q",
+      "etag": "tFhEkNjP2fDJneRAui4jlMKhWUs",
       "id": "0rg2EIVUVzo",
       "snippet": {
         "publishedAt": "2026-10-11T06:33:20Z",
@@ -3665,7 +3663,8 @@
         "localized": {
           "title": "chilling on the rift - playing norms cuz so I don't punch my monitor #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H32M47S",
@@ -3845,7 +3844,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rLEq-J29D4djfglBOsOVDM9Hmuk",
+      "etag": "G-8o551Jnt_WdWt7hRkqsYgOntM",
       "id": "uWIFnctSYMo",
       "snippet": {
         "publishedAt": "2026-10-04T22:43:21Z",
@@ -3886,7 +3885,8 @@
         "localized": {
           "title": "chilling on the rift - playing norms cuz so I don't punch my monitor #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
+        },
+        "defaultAudioLanguage": "und"
       },
       "contentDetails": {
         "duration": "PT1H18M54S",
@@ -5019,7 +5019,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Y4twE3qDSYEprS1vaAEPJHuFvAU",
+      "etag": "Hq8KldFJoynjkZYi4Jk22s8m3hQ",
       "id": "WAhSsveAv-I",
       "snippet": {
         "publishedAt": "2026-09-13T03:03:59Z",
@@ -8570,21 +8570,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-03T01:06:29.002Z"
+      "updatedAt": "2026-12-04T01:59:26.070Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-03T01:06:29.002Z"
+      "updatedAt": "2026-12-04T01:59:26.070Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-03T01:06:29.002Z"
+      "updatedAt": "2026-12-04T01:59:26.070Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-03T01:06:29.002Z",
-    "evaluatedAt": "2026-12-03T01:06:29.967Z"
+    "observedAt": "2026-12-04T01:59:26.070Z",
+    "evaluatedAt": "2026-12-04T01:59:27.065Z"
   }
 }

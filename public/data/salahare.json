@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-03T01:06:37.147Z",
+  "updatedAt": "2026-12-04T01:59:32.745Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "V0PCYmzg3rixeqHS0OSkKD9a3HQ",
+    "etag": "OFbsweqCh-xXt_GJfhZTUzXDjTI",
     "id": "UCW2g_zIWdsZkbsFc0AUR-ag",
     "snippet": {
       "title": "Salahare - Dream Drops Crew Vtuber",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "29230",
+      "viewCount": "29232",
       "subscriberCount": "181",
       "hiddenSubscriberCount": false,
       "videoCount": "59"
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-03T01:06:37.147Z",
-    "expiresAt": "2026-12-03T01:51:37.147Z",
+    "checkedAt": "2026-12-04T01:59:32.745Z",
+    "expiresAt": "2026-12-04T02:44:32.745Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -4691,7 +4691,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NG7-ct2SO4qf0bInsRc9X7A032I",
+      "etag": "iNE1qZ7WlrzqDaMSKvyISzIE3HQ",
       "id": "WSjbykySjuo",
       "snippet": {
         "publishedAt": "2016-11-23T12:08:54Z",
@@ -4772,7 +4772,7 @@
       },
       "statistics": {
         "viewCount": "3412",
-        "likeCount": "274",
+        "likeCount": "275",
         "favoriteCount": "0",
         "commentCount": "40"
       }
@@ -6432,21 +6432,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-03T01:06:37.147Z"
+      "updatedAt": "2026-12-04T01:59:32.745Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-03T01:06:37.147Z"
+      "updatedAt": "2026-12-04T01:59:32.745Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-03T01:06:37.147Z"
+      "updatedAt": "2026-12-04T01:59:32.745Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-03T01:06:37.147Z",
-    "evaluatedAt": "2026-12-03T01:06:38.023Z"
+    "observedAt": "2026-12-04T01:59:32.745Z",
+    "evaluatedAt": "2026-12-04T01:59:33.663Z"
   }
 }

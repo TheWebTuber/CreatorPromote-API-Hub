@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-05T03:06:50.520Z",
+  "updatedAt": "2026-12-05T11:56:23.430Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "d3CjdqyrpbEe4GYH52N7T_3Nnvw",
+    "etag": "3aqd8WOP7zxv5UhbQoaiMwsclks",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "105085",
+      "viewCount": "105092",
       "subscriberCount": "512",
       "hiddenSubscriberCount": false,
-      "videoCount": "895"
+      "videoCount": "897"
     },
     "brandingSettings": {
       "channel": {
@@ -61,109 +61,31 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "rUlxp4007PaIqwWpaGU-nClEaIA",
-      "id": "EXfwpif5UjU",
-      "snippet": {
-        "publishedAt": "2026-12-05T02:05:00Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/default.jpg?v=6b13714e",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg?v=6b13714e",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/hqdefault.jpg?v=6b13714e",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/sddefault.jpg?v=6b13714e",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "Dungeon",
-          "dragons",
-          "dnd",
-          "ttrpg",
-          "storm over thet-annath"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "447",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-05T02:08:26Z",
-        "scheduledStartTime": "2026-12-05T02:05:00Z",
-        "concurrentViewers": "1",
-        "activeLiveChatId": "Cg0KC0VYZndwaWY1VWpVKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILRVhmd3BpZjVValU"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "CPrPMnChEU3GbHxvJ7RSxsdO73M",
+      "etag": "V2durDbGeIERkDE3o8nxHNUV1FI",
       "id": "t0QC9OkE8sU",
       "snippet": {
-        "publishedAt": "2026-12-05T02:04:52Z",
+        "publishedAt": "2026-12-05T06:02:46Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
         "title": "I think I know you: The Storm over Thet-Annath",
         "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/default.jpg?v=6b137145",
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg?v=6b137145",
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/hqdefault.jpg?v=6b137145",
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/sddefault.jpg?v=6b137145",
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -177,7 +99,7 @@
           "The storm over thet-annath"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
           "title": "I think I know you: The Storm over Thet-Annath",
@@ -186,16 +108,16 @@
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT2H58M40S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -203,21 +125,97 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "18",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-05T02:08:25Z",
-        "scheduledStartTime": "2026-12-05T02:04:51Z",
-        "concurrentViewers": "1",
-        "activeLiveChatId": "Cg0KC3QwUUM5T2tFOHNVKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILdDBRQzlPa0U4c1U"
+        "actualEndTime": "2026-12-05T05:06:58Z",
+        "scheduledStartTime": "2026-12-05T02:04:51Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "7zvy4oxTiq78yEXhge4FmjfMam4",
+      "etag": "mEeUmNgIHMCJFOPYIj3oYeIBEJs",
+      "id": "EXfwpif5UjU",
+      "snippet": {
+        "publishedAt": "2026-12-05T05:49:47Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
+        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "Dungeon",
+          "dragons",
+          "dnd",
+          "ttrpg",
+          "storm over thet-annath"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
+          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H58M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "548",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-05T02:08:26Z",
+        "actualEndTime": "2026-12-05T05:06:59Z",
+        "scheduledStartTime": "2026-12-05T02:05:00Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "cOEb9a-Ey451y7pumMIhkZGWci4",
       "id": "G5S_2627yO8",
       "snippet": {
         "publishedAt": "2026-12-04T07:56:04Z",
@@ -274,7 +272,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "27",
+        "viewCount": "30",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -287,7 +285,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "w-3kdkcSs6_HUYTy-exBR3V7vI4",
+      "etag": "rY84d4IzZ1ifCth55V_h1oO58aU",
       "id": "MnRL2VSCoFw",
       "snippet": {
         "publishedAt": "2026-12-04T07:48:42Z",
@@ -344,7 +342,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "569",
+        "viewCount": "571",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -509,7 +507,161 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "w-3kdkcSs6_HUYTy-exBR3V7vI4",
+      "etag": "mEeUmNgIHMCJFOPYIj3oYeIBEJs",
+      "id": "EXfwpif5UjU",
+      "snippet": {
+        "publishedAt": "2026-12-05T05:49:47Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
+        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "Dungeon",
+          "dragons",
+          "dnd",
+          "ttrpg",
+          "storm over thet-annath"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
+          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H58M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "548",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-05T02:08:26Z",
+        "actualEndTime": "2026-12-05T05:06:59Z",
+        "scheduledStartTime": "2026-12-05T02:05:00Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "V2durDbGeIERkDE3o8nxHNUV1FI",
+      "id": "t0QC9OkE8sU",
+      "snippet": {
+        "publishedAt": "2026-12-05T06:02:46Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "I think I know you: The Storm over Thet-Annath",
+        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "dungeons",
+          "Dragons",
+          "dnd",
+          "ttrpg",
+          "The storm over thet-annath"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "I think I know you: The Storm over Thet-Annath",
+          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H58M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "18",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-05T02:08:25Z",
+        "actualEndTime": "2026-12-05T05:06:58Z",
+        "scheduledStartTime": "2026-12-05T02:04:51Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "rY84d4IzZ1ifCth55V_h1oO58aU",
       "id": "MnRL2VSCoFw",
       "snippet": {
         "publishedAt": "2026-12-04T07:48:42Z",
@@ -566,7 +718,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "569",
+        "viewCount": "571",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -579,7 +731,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7zvy4oxTiq78yEXhge4FmjfMam4",
+      "etag": "cOEb9a-Ey451y7pumMIhkZGWci4",
       "id": "G5S_2627yO8",
       "snippet": {
         "publishedAt": "2026-12-04T07:56:04Z",
@@ -636,7 +788,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "27",
+        "viewCount": "30",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -796,284 +948,43 @@
         "actualEndTime": "2026-12-04T04:36:24Z",
         "scheduledStartTime": "2026-12-04T02:14:15Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "KMOBHyKhtGob_H6Bs1DhyvMuVtQ",
-      "id": "N5xIp-ljQYM",
-      "snippet": {
-        "publishedAt": "2026-12-03T17:35:01Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Not even 1% done!?!? - MoonSweepers",
-        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/N5xIp-ljQYM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/N5xIp-ljQYM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/N5xIp-ljQYM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/N5xIp-ljQYM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/N5xIp-ljQYM/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/N5xIp-ljQYM/fhddefault.jpg",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "gameplay",
-          "games",
-          "vtuber",
-          "png tuber",
-          "cozy",
-          "indie game",
-          "Moonsweepers",
-          "Simulation"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Not even 1% done!?!? - MoonSweepers",
-          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H53M1S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "42",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-03T02:00:30Z",
-        "actualEndTime": "2026-12-03T04:53:18Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "u-5s1oB7P2wPojMql0w60AiaOgk",
-      "id": "-1EkStlsgZs",
-      "snippet": {
-        "publishedAt": "2026-12-02T06:06:47Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Will I just keep making babies or will I finally beat the last Bishop in cult of the lamb (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/-1EkStlsgZs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/-1EkStlsgZs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/-1EkStlsgZs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/-1EkStlsgZs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "Cult of the lamb",
-          "indie",
-          "game"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Will I just keep making babies or will I finally beat the last Bishop in cult of the lamb (Portrait)",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H37M2S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "395",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-02T02:04:12Z",
-        "actualEndTime": "2026-12-02T04:41:04Z",
-        "scheduledStartTime": "2026-12-02T02:03:54Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "rUlxp4007PaIqwWpaGU-nClEaIA",
-    "id": "EXfwpif5UjU",
-    "snippet": {
-      "publishedAt": "2026-12-05T02:05:00Z",
-      "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-      "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
-      "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/EXfwpif5UjU/default.jpg?v=6b13714e",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg?v=6b13714e",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/EXfwpif5UjU/hqdefault.jpg?v=6b13714e",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/EXfwpif5UjU/sddefault.jpg?v=6b13714e",
-          "width": 640,
-          "height": 480
-        }
-      },
-      "channelTitle": "Dream Drops Crew",
-      "tags": [
-        "Dungeon",
-        "dragons",
-        "dnd",
-        "ttrpg",
-        "storm over thet-annath"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-US",
-      "localized": {
-        "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-      },
-      "defaultAudioLanguage": "en-US"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "447",
-      "likeCount": "3",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-05T02:08:26Z",
-      "scheduledStartTime": "2026-12-05T02:05:00Z",
-      "concurrentViewers": "1",
-      "activeLiveChatId": "Cg0KC0VYZndwaWY1VWpVKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILRVhmd3BpZjVValU"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
-    {
-      "id": "EXfwpif5UjU",
-      "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
-      "label": "YouTube",
-      "publishedAt": "2026-12-05T02:05:00Z",
-      "startedAt": "2026-12-05T02:08:26Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-05T02:05:00Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg?v=6b13714e",
-      "url": "https://www.youtube.com/watch?v=EXfwpif5UjU",
-      "views": "447",
-      "live": true,
-      "wasLive": true
-    },
     {
       "id": "t0QC9OkE8sU",
       "title": "I think I know you: The Storm over Thet-Annath",
       "label": "YouTube",
-      "publishedAt": "2026-12-05T02:04:52Z",
+      "publishedAt": "2026-12-05T06:02:46Z",
       "startedAt": "2026-12-05T02:08:25Z",
-      "endedAt": null,
+      "endedAt": "2026-12-05T05:06:58Z",
       "scheduledAt": "2026-12-05T02:04:51Z",
-      "duration": "P0D",
+      "duration": "PT2H58M40S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg?v=6b137145",
+      "thumbnail": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=t0QC9OkE8sU",
-      "views": "4",
-      "live": true,
+      "views": "18",
+      "live": false,
+      "wasLive": true
+    },
+    {
+      "id": "EXfwpif5UjU",
+      "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
+      "label": "YouTube",
+      "publishedAt": "2026-12-05T05:49:47Z",
+      "startedAt": "2026-12-05T02:08:26Z",
+      "endedAt": "2026-12-05T05:06:59Z",
+      "scheduledAt": "2026-12-05T02:05:00Z",
+      "duration": "PT2H58M40S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EXfwpif5UjU",
+      "views": "548",
+      "live": false,
       "wasLive": true
     },
     {
@@ -1089,7 +1000,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/G5S_2627yO8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G5S_2627yO8",
-      "views": "27",
+      "views": "30",
       "live": false,
       "wasLive": true
     },
@@ -1106,7 +1017,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MnRL2VSCoFw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MnRL2VSCoFw",
-      "views": "569",
+      "views": "571",
       "live": false,
       "wasLive": true
     },
@@ -1150,34 +1061,34 @@
       "id": "EXfwpif5UjU",
       "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
       "label": "Livestream",
-      "publishedAt": "2026-12-05T02:05:00Z",
+      "publishedAt": "2026-12-05T05:49:47Z",
       "startedAt": "2026-12-05T02:08:26Z",
-      "endedAt": null,
+      "endedAt": "2026-12-05T05:06:59Z",
       "scheduledAt": "2026-12-05T02:05:00Z",
-      "duration": "P0D",
+      "duration": "PT2H58M40S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg?v=6b13714e",
+      "thumbnail": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=EXfwpif5UjU",
-      "views": "447",
-      "live": true,
+      "views": "548",
+      "live": false,
       "wasLive": true
     },
     {
       "id": "t0QC9OkE8sU",
       "title": "I think I know you: The Storm over Thet-Annath",
       "label": "Livestream",
-      "publishedAt": "2026-12-05T02:04:52Z",
+      "publishedAt": "2026-12-05T06:02:46Z",
       "startedAt": "2026-12-05T02:08:25Z",
-      "endedAt": null,
+      "endedAt": "2026-12-05T05:06:58Z",
       "scheduledAt": "2026-12-05T02:04:51Z",
-      "duration": "P0D",
+      "duration": "PT2H58M40S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg?v=6b137145",
+      "thumbnail": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=t0QC9OkE8sU",
-      "views": "4",
-      "live": true,
+      "views": "18",
+      "live": false,
       "wasLive": true
     },
     {
@@ -1193,7 +1104,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MnRL2VSCoFw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MnRL2VSCoFw",
-      "views": "569",
+      "views": "571",
       "live": false,
       "wasLive": true
     },
@@ -1210,7 +1121,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/G5S_2627yO8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G5S_2627yO8",
-      "views": "27",
+      "views": "30",
       "live": false,
       "wasLive": true
     },
@@ -1251,6 +1162,40 @@
   ],
   "latestReplays": [
     {
+      "id": "EXfwpif5UjU",
+      "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
+      "label": "Replay",
+      "publishedAt": "2026-12-05T05:49:47Z",
+      "startedAt": "2026-12-05T02:08:26Z",
+      "endedAt": "2026-12-05T05:06:59Z",
+      "scheduledAt": "2026-12-05T02:05:00Z",
+      "duration": "PT2H58M40S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EXfwpif5UjU",
+      "views": "548",
+      "live": false,
+      "wasLive": true
+    },
+    {
+      "id": "t0QC9OkE8sU",
+      "title": "I think I know you: The Storm over Thet-Annath",
+      "label": "Replay",
+      "publishedAt": "2026-12-05T06:02:46Z",
+      "startedAt": "2026-12-05T02:08:25Z",
+      "endedAt": "2026-12-05T05:06:58Z",
+      "scheduledAt": "2026-12-05T02:04:51Z",
+      "duration": "PT2H58M40S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=t0QC9OkE8sU",
+      "views": "18",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "MnRL2VSCoFw",
       "title": "We gonna build and make cute worlds in Petit Planet (Portrait)",
       "label": "Replay",
@@ -1263,7 +1208,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MnRL2VSCoFw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MnRL2VSCoFw",
-      "views": "569",
+      "views": "571",
       "live": false,
       "wasLive": true
     },
@@ -1280,7 +1225,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/G5S_2627yO8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G5S_2627yO8",
-      "views": "27",
+      "views": "30",
       "live": false,
       "wasLive": true
     },
@@ -1317,63 +1262,13 @@
       "views": "502",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "N5xIp-ljQYM",
-      "title": "Not even 1% done!?!? - MoonSweepers",
-      "label": "Replay",
-      "publishedAt": "2026-12-03T17:35:01Z",
-      "startedAt": "2026-12-03T02:00:30Z",
-      "endedAt": "2026-12-03T04:53:18Z",
-      "scheduledAt": null,
-      "duration": "PT2H53M1S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/N5xIp-ljQYM/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=N5xIp-ljQYM",
-      "views": "42",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "-1EkStlsgZs",
-      "title": "Will I just keep making babies or will I finally beat the last Bishop in cult of the lamb (Portrait)",
-      "label": "Replay",
-      "publishedAt": "2026-12-02T06:06:47Z",
-      "startedAt": "2026-12-02T02:04:12Z",
-      "endedAt": "2026-12-02T04:41:04Z",
-      "scheduledAt": "2026-12-02T02:03:54Z",
-      "duration": "PT2H37M2S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/-1EkStlsgZs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-1EkStlsgZs",
-      "views": "395",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "EXfwpif5UjU",
-      "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
-      "label": "Live now",
-      "publishedAt": "2026-12-05T02:05:00Z",
-      "startedAt": "2026-12-05T02:08:26Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-05T02:05:00Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg?v=6b13714e",
-      "url": "https://www.youtube.com/watch?v=EXfwpif5UjU",
-      "views": "447",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-05T03:06:50.520Z",
-    "expiresAt": "2026-12-05T03:51:50.520Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-05T11:56:23.430Z",
+    "expiresAt": "2026-12-05T12:41:23.430Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1384,109 +1279,31 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "rUlxp4007PaIqwWpaGU-nClEaIA",
-      "id": "EXfwpif5UjU",
-      "snippet": {
-        "publishedAt": "2026-12-05T02:05:00Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/default.jpg?v=6b13714e",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg?v=6b13714e",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/hqdefault.jpg?v=6b13714e",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/sddefault.jpg?v=6b13714e",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "Dungeon",
-          "dragons",
-          "dnd",
-          "ttrpg",
-          "storm over thet-annath"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "447",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-05T02:08:26Z",
-        "scheduledStartTime": "2026-12-05T02:05:00Z",
-        "concurrentViewers": "1",
-        "activeLiveChatId": "Cg0KC0VYZndwaWY1VWpVKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILRVhmd3BpZjVValU"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "CPrPMnChEU3GbHxvJ7RSxsdO73M",
+      "etag": "V2durDbGeIERkDE3o8nxHNUV1FI",
       "id": "t0QC9OkE8sU",
       "snippet": {
-        "publishedAt": "2026-12-05T02:04:52Z",
+        "publishedAt": "2026-12-05T06:02:46Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
         "title": "I think I know you: The Storm over Thet-Annath",
         "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/default.jpg?v=6b137145",
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg?v=6b137145",
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/hqdefault.jpg?v=6b137145",
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/sddefault.jpg?v=6b137145",
+            "url": "https://i.ytimg.com/vi/t0QC9OkE8sU/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -1500,7 +1317,7 @@
           "The storm over thet-annath"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
           "title": "I think I know you: The Storm over Thet-Annath",
@@ -1509,16 +1326,16 @@
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT2H58M40S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -1526,21 +1343,97 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "18",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-05T02:08:25Z",
-        "scheduledStartTime": "2026-12-05T02:04:51Z",
-        "concurrentViewers": "1",
-        "activeLiveChatId": "Cg0KC3QwUUM5T2tFOHNVKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILdDBRQzlPa0U4c1U"
+        "actualEndTime": "2026-12-05T05:06:58Z",
+        "scheduledStartTime": "2026-12-05T02:04:51Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "7zvy4oxTiq78yEXhge4FmjfMam4",
+      "etag": "mEeUmNgIHMCJFOPYIj3oYeIBEJs",
+      "id": "EXfwpif5UjU",
+      "snippet": {
+        "publishedAt": "2026-12-05T05:49:47Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
+        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/EXfwpif5UjU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "Dungeon",
+          "dragons",
+          "dnd",
+          "ttrpg",
+          "storm over thet-annath"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "I think I know you: The Storm over Thet-Annath (Portrait)",
+          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H58M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "548",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-05T02:08:26Z",
+        "actualEndTime": "2026-12-05T05:06:59Z",
+        "scheduledStartTime": "2026-12-05T02:05:00Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "cOEb9a-Ey451y7pumMIhkZGWci4",
       "id": "G5S_2627yO8",
       "snippet": {
         "publishedAt": "2026-12-04T07:56:04Z",
@@ -1597,7 +1490,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "27",
+        "viewCount": "30",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1610,7 +1503,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "w-3kdkcSs6_HUYTy-exBR3V7vI4",
+      "etag": "rY84d4IzZ1ifCth55V_h1oO58aU",
       "id": "MnRL2VSCoFw",
       "snippet": {
         "publishedAt": "2026-12-04T07:48:42Z",
@@ -1667,7 +1560,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "569",
+        "viewCount": "571",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1918,7 +1811,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "KMOBHyKhtGob_H6Bs1DhyvMuVtQ",
+      "etag": "WLPcg2rNWXm0qMg5bK8VzICEAYk",
       "id": "N5xIp-ljQYM",
       "snippet": {
         "publishedAt": "2026-12-03T17:35:01Z",
@@ -1995,7 +1888,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "42",
+        "viewCount": "43",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2536,7 +2429,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "g8Pu0F_0P30Ljt359h4pcUo83xc",
+      "etag": "DBX2USMzSu85WCYFxpbCS4I3fEg",
       "id": "K0GtgIcNNB0",
       "snippet": {
         "publishedAt": "2026-11-27T18:15:32Z",
@@ -2614,7 +2507,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "419",
+        "viewCount": "421",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2626,7 +2519,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Mt_odX_GH3gTKRxnzaExK5BG9Dc",
+      "etag": "hifaBph0Mz4cL45Evi9JHbakNsc",
       "id": "uOKqIUcIgO0",
       "snippet": {
         "publishedAt": "2026-11-27T06:05:06Z",
@@ -2693,7 +2586,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "68",
+        "viewCount": "74",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2701,7 +2594,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IMMkTXfkqkOpM3xK2FI-4uGVUHg",
+      "etag": "BFN63ja_P1foOClzsBAUO4W0_vw",
       "id": "gEJPdoETSMs",
       "snippet": {
         "publishedAt": "2026-11-26T18:28:56Z",
@@ -2778,7 +2671,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "33",
+        "viewCount": "34",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2865,7 +2758,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "EtKtLngFSKqLUGXoW6ODeHsq2R4",
+      "etag": "BUT6o5-5c8E1M_jieMtdPmq2E2A",
       "id": "s8sv-gXvNc0",
       "snippet": {
         "publishedAt": "2026-11-25T18:09:09Z",
@@ -2923,7 +2816,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "49",
+        "viewCount": "50",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -9414,7 +9307,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "2ATI7V9CVbBxj65sGz0QoOsHCpo",
+      "etag": "G5Lh8Z7wfu80fDSJigKDHVHaigU",
       "id": "8R5yICkMZn4",
       "snippet": {
         "publishedAt": "2026-09-12T16:50:18Z",
@@ -9482,7 +9375,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "92",
+        "viewCount": "93",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -16026,7 +15919,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7W3vpXl9aIMZH4QnoU4qcKcph_Y",
+      "etag": "L3YzDQwZJL8bKuhd2noPVM_pQ90",
       "id": "mgedaS73G80",
       "snippet": {
         "publishedAt": "2026-04-10T04:05:23Z",
@@ -18752,7 +18645,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BBxHjOBjS9hot8JnrkeO4ETexiU",
+      "etag": "bvwtuAsed7JKO_FtB26z1BOZ2lk",
       "id": "K25Lu8qkHPU",
       "snippet": {
         "publishedAt": "2026-02-25T04:38:32Z",
@@ -23221,7 +23114,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "h_8xj4bLXEgSU5Zw1y6j5nszXbY",
+      "etag": "rXgOj0gNDxYTtG8BUJM1Kz3Yct8",
       "id": "fdh29fGdt7Y",
       "snippet": {
         "publishedAt": "2025-11-09T05:43:44Z",
@@ -38691,21 +38584,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:06:50.520Z"
+      "updatedAt": "2026-12-05T11:56:23.430Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:06:50.520Z"
+      "updatedAt": "2026-12-05T11:56:23.430Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:06:50.520Z"
+      "updatedAt": "2026-12-05T11:56:23.430Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-05T03:06:50.520Z",
-    "evaluatedAt": "2026-12-05T03:06:54.390Z"
+    "observedAt": "2026-12-05T11:56:23.430Z",
+    "evaluatedAt": "2026-12-05T11:56:27.732Z"
   }
 }

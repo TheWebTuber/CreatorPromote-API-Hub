@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "portalmasterofgames",
   "label": "Portal Master Of Games",
-  "updatedAt": "2026-12-05T03:07:01.286Z",
+  "updatedAt": "2026-12-05T11:56:34.235Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "TGABa4FucJ_k5TNbReGgBi3T7G0",
+    "etag": "5YDo8AUvkvb1oXwQ9ilU1AkwqM8",
     "id": "UCdOJvhjojFe3Z0yKeGEIERA",
     "snippet": {
       "title": "Portal Master Of Games",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "79725",
+      "viewCount": "79731",
       "subscriberCount": "280",
       "hiddenSubscriberCount": false,
       "videoCount": "400"
@@ -65,7 +65,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "PgQNtZU6vq_JB9k_pHsLEUEN5_k",
+      "etag": "H2yUB6cJeONqG05ZhLixCm3SOuc",
       "id": "h4CzOsuc7Pk",
       "snippet": {
         "publishedAt": "2026-12-03T09:00:08Z",
@@ -127,7 +127,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "6",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1009,7 +1009,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/h4CzOsuc7Pk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=h4CzOsuc7Pk",
-      "views": "5",
+      "views": "6",
       "live": false,
       "wasLive": false
     },
@@ -1310,8 +1310,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-05T03:07:01.286Z",
-    "expiresAt": "2026-12-05T03:52:01.286Z",
+    "checkedAt": "2026-12-05T11:56:34.235Z",
+    "expiresAt": "2026-12-05T12:41:34.235Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1322,7 +1322,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "PgQNtZU6vq_JB9k_pHsLEUEN5_k",
+      "etag": "H2yUB6cJeONqG05ZhLixCm3SOuc",
       "id": "h4CzOsuc7Pk",
       "snippet": {
         "publishedAt": "2026-12-03T09:00:08Z",
@@ -1384,7 +1384,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "6",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8789,21 +8789,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:07:01.286Z"
+      "updatedAt": "2026-12-05T11:56:34.235Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:07:01.286Z"
+      "updatedAt": "2026-12-05T11:56:34.235Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:07:01.286Z"
+      "updatedAt": "2026-12-05T11:56:34.235Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-05T03:07:01.286Z",
-    "evaluatedAt": "2026-12-05T03:07:02.710Z"
+    "observedAt": "2026-12-05T11:56:34.235Z",
+    "evaluatedAt": "2026-12-05T11:56:35.588Z"
   }
 }

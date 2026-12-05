@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-05T03:06:55.967Z",
+  "updatedAt": "2026-12-05T11:56:29.235Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "0AuF8rj7Ga1fViyxtDexDJBC_ZE",
+    "etag": "kSHt9NvwWKrbLZ7OOCjodtV4OQc",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "68438",
+      "viewCount": "69577",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
       "videoCount": "211"
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "23FTckFuevRHAgSc8Co9MHH5Djc",
+      "etag": "29ESnWJ1Ty7MIlav4W10rdrmIL8",
       "id": "7JLzHUuJAw8",
       "snippet": {
         "publishedAt": "2026-12-04T08:05:47Z",
@@ -126,7 +126,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1140",
+        "viewCount": "1145",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -957,7 +957,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7JLzHUuJAw8",
-      "views": "1140",
+      "views": "1145",
       "live": false,
       "wasLive": false
     },
@@ -1258,8 +1258,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-05T03:06:55.967Z",
-    "expiresAt": "2026-12-05T03:51:55.967Z",
+    "checkedAt": "2026-12-05T11:56:29.235Z",
+    "expiresAt": "2026-12-05T12:41:29.235Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1270,7 +1270,80 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "23FTckFuevRHAgSc8Co9MHH5Djc",
+      "etag": "_4n7UYqnmDXwPrIU1El2nV2z7B0",
+      "id": "s8RxIuDe0KA",
+      "snippet": {
+        "publishedAt": "2026-12-05T05:58:28Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
+        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/default.jpg?v=6b13a804",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg?v=6b13a804",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/hqdefault.jpg?v=6b13a804",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/sddefault.jpg?v=6b13a804",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "fnaf",
+          "fivenightsatfreddys2"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "upcoming",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
+          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "P0D",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "activeLiveChatId": "Cg0KC3M4UnhJdURlMEtBKicKGFVDS0UxTW53SFFCTThpN09yNUtfemNtQRILczhSeEl1RGUwS0E"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "29ESnWJ1Ty7MIlav4W10rdrmIL8",
       "id": "7JLzHUuJAw8",
       "snippet": {
         "publishedAt": "2026-12-04T08:05:47Z",
@@ -1332,7 +1405,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1140",
+        "viewCount": "1145",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -8490,79 +8563,6 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "OjXqlU8o67sDGojEQfOAvT213Ps",
-      "id": "YLRVvJVCyBs",
-      "snippet": {
-        "publishedAt": "2026-07-13T20:00:13Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "100% totally master gameplay #vtuber#leagueoflegends",
-        "description": "fox plays league",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/YLRVvJVCyBs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/YLRVvJVCyBs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/YLRVvJVCyBs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/YLRVvJVCyBs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "100% totally master gameplay #vtuber#leagueoflegends",
-          "description": "fox plays league"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT1H54M3S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "10",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-07-13T05:56:53Z",
-        "actualEndTime": "2026-07-13T07:50:55Z"
-      }
     }
   ],
   "playlists": [],
@@ -8571,21 +8571,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:06:55.967Z"
+      "updatedAt": "2026-12-05T11:56:29.235Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:06:55.967Z"
+      "updatedAt": "2026-12-05T11:56:29.235Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T03:06:55.967Z"
+      "updatedAt": "2026-12-05T11:56:29.235Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-05T03:06:55.967Z",
-    "evaluatedAt": "2026-12-05T03:06:57.328Z"
+    "observedAt": "2026-12-05T11:56:29.235Z",
+    "evaluatedAt": "2026-12-05T11:56:30.241Z"
   }
 }

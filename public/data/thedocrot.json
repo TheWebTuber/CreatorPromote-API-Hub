@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-04T21:39:38.047Z",
+  "updatedAt": "2026-12-05T03:06:47.297Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "59Unaqt4QGEknRxPO5j0uJ3AX-o",
+    "etag": "6wStVeoekyrAJ7bt4JPPlmVRTQI",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -43,9 +43,9 @@
     },
     "statistics": {
       "viewCount": "1225456",
-      "subscriberCount": "742",
+      "subscriberCount": "743",
       "hiddenSubscriberCount": false,
-      "videoCount": "3087"
+      "videoCount": "3088"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,97 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "nohhGhYQJXSKa7wfd2ML_YaKDwY",
+      "etag": "pxD4QFgx178Zx1n-4a7CrHbioU4",
+      "id": "8rxOnYbaFSY",
+      "snippet": {
+        "publishedAt": "2026-12-04T22:53:14Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H1M37S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "77",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-04T19:05:13Z",
+        "actualEndTime": "2026-12-04T22:06:47Z",
+        "scheduledStartTime": "2026-12-04T19:04:58Z",
+        "scheduledEndTime": "2026-12-04T22:27:06Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "A94-pKS5R3Bfj-AEH_-D7TpWGBQ",
       "id": "dys_qXgsJOU",
       "snippet": {
         "publishedAt": "2026-12-04T19:52:21Z",
@@ -140,7 +230,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "28",
+        "viewCount": "46",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -154,98 +244,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "1GtKOFleCJuWTlrSSHtZGWsoM9E",
-      "id": "8rxOnYbaFSY",
-      "snippet": {
-        "publishedAt": "2026-12-04T19:05:00Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/default.jpg?v=6b130f04",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg?v=6b130f04",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/hqdefault.jpg?v=6b130f04",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/sddefault.jpg?v=6b130f04",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/maxresdefault.jpg?v=6b130f04",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "19",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-04T19:05:13Z",
-        "scheduledStartTime": "2026-12-04T19:04:58Z",
-        "scheduledEndTime": "2026-12-04T21:47:06Z",
-        "concurrentViewers": "4",
-        "activeLiveChatId": "Cg0KCzhyeE9uWWJhRlNZKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILOHJ4T25ZYmFGU1k"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "s8TUSekwaofzJ5IV8kcaYJP9wPk",
+      "etag": "DmWu1lvTavZeSci1vR7M0ZvTFLA",
       "id": "RyCQwf_oa0k",
       "snippet": {
         "publishedAt": "2026-12-04T10:59:36Z",
@@ -307,15 +306,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "162",
-        "likeCount": "2",
+        "viewCount": "224",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "WWPzUXAJE84IVXDsvDRFUDctrdw",
+      "etag": "klGwe9q4eBpY4AQt3YfifqHbruQ",
       "id": "yd5Jd-N_4XA",
       "snippet": {
         "publishedAt": "2026-12-04T10:01:25Z",
@@ -377,7 +376,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
+        "viewCount": "101",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -385,7 +384,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "w0CbG2lg-4nlHcsQwU-7TKav2sU",
+      "etag": "IP8KlBLpIuNsAld-jk1ugA0qw0Q",
       "id": "JgkGdOiimLQ",
       "snippet": {
         "publishedAt": "2026-12-04T09:56:14Z",
@@ -447,15 +446,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
-        "likeCount": "1",
+        "viewCount": "26",
+        "likeCount": "2",
         "favoriteCount": "0",
-        "commentCount": "3"
+        "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "sAwtGk10PXJ7sOA3SsPWuXArz-4",
+      "etag": "rlFVlHLKaw1CyHM56jIvccdlINg",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -531,7 +530,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "67",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -545,7 +544,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lPpny2K15wZOv5ADNMDWRf4Fl1U",
+      "etag": "Kwe7OGUQlQ2PhTip-clVoQ_GwIU",
       "id": "9lJhulphdCo",
       "snippet": {
         "publishedAt": "2026-12-03T14:25:54Z",
@@ -607,7 +606,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "27",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -615,7 +614,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "u3sZWqjDTvuFAyonCgEE761D1eQ",
+      "etag": "QQp4YYM-3KxKXWRxUyE5q3VUK1g",
       "id": "MvNNRgE6DUA",
       "snippet": {
         "publishedAt": "2026-12-03T13:58:45Z",
@@ -677,7 +676,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "537",
+        "viewCount": "627",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -685,7 +684,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "j7T40eFhKBEuGt52yhTsyagWiaM",
+      "etag": "PuG7L0CiJTMh2ozELpgCSnJ12Mo",
       "id": "5VFDjvh4C34",
       "snippet": {
         "publishedAt": "2026-12-03T13:56:25Z",
@@ -747,7 +746,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "12",
+        "viewCount": "14",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -755,7 +754,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "SY70NrnFuoqBke0r6jw6pAtPU_U",
+      "etag": "5I8EQEodlkSVr6rLtcKVKmZdaHU",
       "id": "eamktWFftLg",
       "snippet": {
         "publishedAt": "2026-12-02T22:43:48Z",
@@ -831,7 +830,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "77",
+        "viewCount": "80",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1052,7 +1051,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YbshL8pKS_IDuUx80xumaq9mzGA",
+      "etag": "JJujti6qxbuO-7vgIHEip1nAHgs",
       "id": "AfWpCKjK5iE",
       "snippet": {
         "publishedAt": "2026-12-01T22:34:08Z",
@@ -1127,7 +1126,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "88",
+        "viewCount": "89",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4591,7 +4590,97 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "nohhGhYQJXSKa7wfd2ML_YaKDwY",
+      "etag": "pxD4QFgx178Zx1n-4a7CrHbioU4",
+      "id": "8rxOnYbaFSY",
+      "snippet": {
+        "publishedAt": "2026-12-04T22:53:14Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H1M37S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "77",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-04T19:05:13Z",
+        "actualEndTime": "2026-12-04T22:06:47Z",
+        "scheduledStartTime": "2026-12-04T19:04:58Z",
+        "scheduledEndTime": "2026-12-04T22:27:06Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "A94-pKS5R3Bfj-AEH_-D7TpWGBQ",
       "id": "dys_qXgsJOU",
       "snippet": {
         "publishedAt": "2026-12-04T19:52:21Z",
@@ -4670,7 +4759,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "28",
+        "viewCount": "46",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4684,7 +4773,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "sAwtGk10PXJ7sOA3SsPWuXArz-4",
+      "etag": "rlFVlHLKaw1CyHM56jIvccdlINg",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -4760,7 +4849,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "67",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4774,7 +4863,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "SY70NrnFuoqBke0r6jw6pAtPU_U",
+      "etag": "5I8EQEodlkSVr6rLtcKVKmZdaHU",
       "id": "eamktWFftLg",
       "snippet": {
         "publishedAt": "2026-12-02T22:43:48Z",
@@ -4850,7 +4939,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "77",
+        "viewCount": "80",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4864,7 +4953,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YbshL8pKS_IDuUx80xumaq9mzGA",
+      "etag": "JJujti6qxbuO-7vgIHEip1nAHgs",
       "id": "AfWpCKjK5iE",
       "snippet": {
         "publishedAt": "2026-12-01T22:34:08Z",
@@ -4939,7 +5028,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "88",
+        "viewCount": "89",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5040,193 +5129,28 @@
         "scheduledStartTime": "2026-11-30T19:05:48Z",
         "scheduledEndTime": "2026-11-30T22:27:56Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "4l2-OAvWxidXHIyEJOheS0AtxR0",
-      "id": "6MSLVa-iMFA",
-      "snippet": {
-        "publishedAt": "2026-12-01T07:11:09Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "DO TOTTENHAM STILL NEED SAVING!?! | FC27",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/6MSLVa-iMFA/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/6MSLVa-iMFA/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/6MSLVa-iMFA/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/6MSLVa-iMFA/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/6MSLVa-iMFA/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#ENTERTAINMENT",
-          "#FC",
-          "#FC27",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#MANAGERCAREER",
-          "#PS5Live",
-          "#SOCCER",
-          "#TOTTENHAM",
-          "EA SPORTS FC 27",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "DO TOTTENHAM STILL NEED SAVING!?! | FC27",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H37M31S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "44",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-30T17:25:33Z",
-        "actualEndTime": "2026-11-30T19:03:02Z",
-        "scheduledStartTime": "2026-11-30T17:25:18Z",
-        "scheduledEndTime": "2026-11-30T19:07:26Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "1GtKOFleCJuWTlrSSHtZGWsoM9E",
-    "id": "8rxOnYbaFSY",
-    "snippet": {
-      "publishedAt": "2026-12-04T19:05:00Z",
-      "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-      "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
-      "description": "GOOD VIBES!!! :)",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/default.jpg?v=6b130f04",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg?v=6b130f04",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/hqdefault.jpg?v=6b130f04",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/sddefault.jpg?v=6b130f04",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/maxresdefault.jpg?v=6b130f04",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "the docrot",
-      "tags": [
-        "#DBD",
-        "#DEADBYDAYLIGHT",
-        "#ENTERTAINMENT",
-        "#FORYOU",
-        "#FUNNY",
-        "#GAMING",
-        "#HORROR",
-        "#PS5Live",
-        "#SCARY",
-        "Dead by Daylight",
-        "PlayStation 5",
-        "Sony Interactive Entertainment"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-GB",
-      "localized": {
-        "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)"
-      },
-      "defaultAudioLanguage": "en-GB"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "19",
-      "likeCount": "2",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-04T19:05:13Z",
-      "scheduledStartTime": "2026-12-04T19:04:58Z",
-      "scheduledEndTime": "2026-12-04T21:47:06Z",
-      "concurrentViewers": "4",
-      "activeLiveChatId": "Cg0KCzhyeE9uWWJhRlNZKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILOHJ4T25ZYmFGU1k"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "8rxOnYbaFSY",
+      "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
+      "label": "YouTube",
+      "publishedAt": "2026-12-04T22:53:14Z",
+      "startedAt": "2026-12-04T19:05:13Z",
+      "endedAt": "2026-12-04T22:06:47Z",
+      "scheduledAt": "2026-12-04T19:04:58Z",
+      "duration": "PT3H1M37S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8rxOnYbaFSY",
+      "views": "77",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "dys_qXgsJOU",
       "title": "ARE YOU ENJOYING FC27 IN DECEMBER!?! | FC27",
@@ -5240,25 +5164,8 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dys_qXgsJOU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dys_qXgsJOU",
-      "views": "28",
+      "views": "46",
       "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "8rxOnYbaFSY",
-      "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
-      "label": "YouTube",
-      "publishedAt": "2026-12-04T19:05:00Z",
-      "startedAt": "2026-12-04T19:05:13Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-04T19:04:58Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg?v=6b130f04",
-      "url": "https://www.youtube.com/watch?v=8rxOnYbaFSY",
-      "views": "19",
-      "live": true,
       "wasLive": true
     },
     {
@@ -5274,7 +5181,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/RyCQwf_oa0k/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=RyCQwf_oa0k",
-      "views": "162",
+      "views": "224",
       "live": false,
       "wasLive": false
     },
@@ -5291,7 +5198,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/yd5Jd-N_4XA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yd5Jd-N_4XA",
-      "views": "90",
+      "views": "101",
       "live": false,
       "wasLive": false
     },
@@ -5308,7 +5215,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/JgkGdOiimLQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JgkGdOiimLQ",
-      "views": "22",
+      "views": "26",
       "live": false,
       "wasLive": false
     },
@@ -5325,7 +5232,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "56",
+      "views": "67",
       "live": false,
       "wasLive": true
     },
@@ -5342,7 +5249,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9lJhulphdCo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9lJhulphdCo",
-      "views": "19",
+      "views": "27",
       "live": false,
       "wasLive": false
     },
@@ -5359,7 +5266,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MvNNRgE6DUA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MvNNRgE6DUA",
-      "views": "537",
+      "views": "627",
       "live": false,
       "wasLive": false
     },
@@ -5376,7 +5283,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/5VFDjvh4C34/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=5VFDjvh4C34",
-      "views": "12",
+      "views": "14",
       "live": false,
       "wasLive": false
     },
@@ -5393,7 +5300,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/eamktWFftLg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=eamktWFftLg",
-      "views": "77",
+      "views": "80",
       "live": false,
       "wasLive": true
     },
@@ -5461,7 +5368,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/AfWpCKjK5iE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AfWpCKjK5iE",
-      "views": "88",
+      "views": "89",
       "live": false,
       "wasLive": true
     },
@@ -6253,17 +6160,17 @@
       "id": "8rxOnYbaFSY",
       "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
       "label": "Livestream",
-      "publishedAt": "2026-12-04T19:05:00Z",
+      "publishedAt": "2026-12-04T22:53:14Z",
       "startedAt": "2026-12-04T19:05:13Z",
-      "endedAt": null,
+      "endedAt": "2026-12-04T22:06:47Z",
       "scheduledAt": "2026-12-04T19:04:58Z",
-      "duration": "P0D",
+      "duration": "PT3H1M37S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg?v=6b130f04",
+      "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8rxOnYbaFSY",
-      "views": "19",
-      "live": true,
+      "views": "77",
+      "live": false,
       "wasLive": true
     },
     {
@@ -6279,7 +6186,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dys_qXgsJOU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dys_qXgsJOU",
-      "views": "28",
+      "views": "46",
       "live": false,
       "wasLive": true
     },
@@ -6296,7 +6203,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "56",
+      "views": "67",
       "live": false,
       "wasLive": true
     },
@@ -6313,7 +6220,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/eamktWFftLg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=eamktWFftLg",
-      "views": "77",
+      "views": "80",
       "live": false,
       "wasLive": true
     },
@@ -6330,7 +6237,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/AfWpCKjK5iE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AfWpCKjK5iE",
-      "views": "88",
+      "views": "89",
       "live": false,
       "wasLive": true
     },
@@ -6354,6 +6261,23 @@
   ],
   "latestReplays": [
     {
+      "id": "8rxOnYbaFSY",
+      "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
+      "label": "Replay",
+      "publishedAt": "2026-12-04T22:53:14Z",
+      "startedAt": "2026-12-04T19:05:13Z",
+      "endedAt": "2026-12-04T22:06:47Z",
+      "scheduledAt": "2026-12-04T19:04:58Z",
+      "duration": "PT3H1M37S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8rxOnYbaFSY",
+      "views": "77",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "dys_qXgsJOU",
       "title": "ARE YOU ENJOYING FC27 IN DECEMBER!?! | FC27",
       "label": "Replay",
@@ -6366,7 +6290,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dys_qXgsJOU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dys_qXgsJOU",
-      "views": "28",
+      "views": "46",
       "live": false,
       "wasLive": true
     },
@@ -6383,7 +6307,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "56",
+      "views": "67",
       "live": false,
       "wasLive": true
     },
@@ -6400,7 +6324,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/eamktWFftLg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=eamktWFftLg",
-      "views": "77",
+      "views": "80",
       "live": false,
       "wasLive": true
     },
@@ -6417,7 +6341,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/AfWpCKjK5iE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AfWpCKjK5iE",
-      "views": "88",
+      "views": "89",
       "live": false,
       "wasLive": true
     },
@@ -6437,46 +6361,13 @@
       "views": "65",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "6MSLVa-iMFA",
-      "title": "DO TOTTENHAM STILL NEED SAVING!?! | FC27",
-      "label": "Replay",
-      "publishedAt": "2026-12-01T07:11:09Z",
-      "startedAt": "2026-11-30T17:25:33Z",
-      "endedAt": "2026-11-30T19:03:02Z",
-      "scheduledAt": "2026-11-30T17:25:18Z",
-      "duration": "PT1H37M31S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/6MSLVa-iMFA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6MSLVa-iMFA",
-      "views": "44",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "8rxOnYbaFSY",
-      "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
-      "label": "Live now",
-      "publishedAt": "2026-12-04T19:05:00Z",
-      "startedAt": "2026-12-04T19:05:13Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-04T19:04:58Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg?v=6b130f04",
-      "url": "https://www.youtube.com/watch?v=8rxOnYbaFSY",
-      "views": "19",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-04T21:39:38.047Z",
-    "expiresAt": "2026-12-04T22:24:38.047Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-05T03:06:47.297Z",
+    "expiresAt": "2026-12-05T03:51:47.297Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6487,7 +6378,97 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "nohhGhYQJXSKa7wfd2ML_YaKDwY",
+      "etag": "pxD4QFgx178Zx1n-4a7CrHbioU4",
+      "id": "8rxOnYbaFSY",
+      "snippet": {
+        "publishedAt": "2026-12-04T22:53:14Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H1M37S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "77",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-04T19:05:13Z",
+        "actualEndTime": "2026-12-04T22:06:47Z",
+        "scheduledStartTime": "2026-12-04T19:04:58Z",
+        "scheduledEndTime": "2026-12-04T22:27:06Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "A94-pKS5R3Bfj-AEH_-D7TpWGBQ",
       "id": "dys_qXgsJOU",
       "snippet": {
         "publishedAt": "2026-12-04T19:52:21Z",
@@ -6566,7 +6547,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "28",
+        "viewCount": "46",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6580,98 +6561,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "1GtKOFleCJuWTlrSSHtZGWsoM9E",
-      "id": "8rxOnYbaFSY",
-      "snippet": {
-        "publishedAt": "2026-12-04T19:05:00Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/default.jpg?v=6b130f04",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg?v=6b130f04",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/hqdefault.jpg?v=6b130f04",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/sddefault.jpg?v=6b130f04",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/8rxOnYbaFSY/maxresdefault.jpg?v=6b130f04",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "DEAD BY DAYLIGHT IS GETTING FESTIVE!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "19",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-04T19:05:13Z",
-        "scheduledStartTime": "2026-12-04T19:04:58Z",
-        "scheduledEndTime": "2026-12-04T21:47:06Z",
-        "concurrentViewers": "4",
-        "activeLiveChatId": "Cg0KCzhyeE9uWWJhRlNZKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILOHJ4T25ZYmFGU1k"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "s8TUSekwaofzJ5IV8kcaYJP9wPk",
+      "etag": "DmWu1lvTavZeSci1vR7M0ZvTFLA",
       "id": "RyCQwf_oa0k",
       "snippet": {
         "publishedAt": "2026-12-04T10:59:36Z",
@@ -6733,15 +6623,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "162",
-        "likeCount": "2",
+        "viewCount": "224",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "WWPzUXAJE84IVXDsvDRFUDctrdw",
+      "etag": "klGwe9q4eBpY4AQt3YfifqHbruQ",
       "id": "yd5Jd-N_4XA",
       "snippet": {
         "publishedAt": "2026-12-04T10:01:25Z",
@@ -6803,7 +6693,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
+        "viewCount": "101",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6811,7 +6701,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "w0CbG2lg-4nlHcsQwU-7TKav2sU",
+      "etag": "IP8KlBLpIuNsAld-jk1ugA0qw0Q",
       "id": "JgkGdOiimLQ",
       "snippet": {
         "publishedAt": "2026-12-04T09:56:14Z",
@@ -6873,15 +6763,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
-        "likeCount": "1",
+        "viewCount": "26",
+        "likeCount": "2",
         "favoriteCount": "0",
-        "commentCount": "3"
+        "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "sAwtGk10PXJ7sOA3SsPWuXArz-4",
+      "etag": "rlFVlHLKaw1CyHM56jIvccdlINg",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -6957,7 +6847,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "67",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6971,7 +6861,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lPpny2K15wZOv5ADNMDWRf4Fl1U",
+      "etag": "Kwe7OGUQlQ2PhTip-clVoQ_GwIU",
       "id": "9lJhulphdCo",
       "snippet": {
         "publishedAt": "2026-12-03T14:25:54Z",
@@ -7033,7 +6923,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "27",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7041,7 +6931,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "u3sZWqjDTvuFAyonCgEE761D1eQ",
+      "etag": "QQp4YYM-3KxKXWRxUyE5q3VUK1g",
       "id": "MvNNRgE6DUA",
       "snippet": {
         "publishedAt": "2026-12-03T13:58:45Z",
@@ -7103,7 +6993,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "537",
+        "viewCount": "627",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7111,7 +7001,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "j7T40eFhKBEuGt52yhTsyagWiaM",
+      "etag": "PuG7L0CiJTMh2ozELpgCSnJ12Mo",
       "id": "5VFDjvh4C34",
       "snippet": {
         "publishedAt": "2026-12-03T13:56:25Z",
@@ -7173,7 +7063,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "12",
+        "viewCount": "14",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7181,7 +7071,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "SY70NrnFuoqBke0r6jw6pAtPU_U",
+      "etag": "5I8EQEodlkSVr6rLtcKVKmZdaHU",
       "id": "eamktWFftLg",
       "snippet": {
         "publishedAt": "2026-12-02T22:43:48Z",
@@ -7257,7 +7147,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "77",
+        "viewCount": "80",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7478,7 +7368,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YbshL8pKS_IDuUx80xumaq9mzGA",
+      "etag": "JJujti6qxbuO-7vgIHEip1nAHgs",
       "id": "AfWpCKjK5iE",
       "snippet": {
         "publishedAt": "2026-12-01T22:34:08Z",
@@ -7553,7 +7443,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "88",
+        "viewCount": "89",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -11084,7 +10974,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jB4rslg0eNcedYbj8XgiJyy9_N8",
+      "etag": "IK50vzBUZqDWxd14V-R7WaAOefY",
       "id": "Jg96wuh6Gks",
       "snippet": {
         "publishedAt": "2026-11-17T22:40:31Z",
@@ -11159,7 +11049,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "96",
+        "viewCount": "99",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -12927,7 +12817,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "A5rSRrwvsVpvZfiqQD09B9UlR70",
+      "etag": "HaG67RzOQWG4tBdJAoKwM5BPtgU",
       "id": "uD013f3vhZE",
       "snippet": {
         "publishedAt": "2026-11-11T10:16:42Z",
@@ -12988,7 +12878,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "888",
+        "viewCount": "889",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17898,21 +17788,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T21:39:38.047Z"
+      "updatedAt": "2026-12-05T03:06:47.297Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T21:39:38.047Z"
+      "updatedAt": "2026-12-05T03:06:47.297Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-04T21:39:38.047Z"
+      "updatedAt": "2026-12-05T03:06:47.297Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-04T21:39:38.047Z",
-    "evaluatedAt": "2026-12-04T21:39:39.941Z"
+    "observedAt": "2026-12-05T03:06:47.297Z",
+    "evaluatedAt": "2026-12-05T03:06:50.508Z"
   }
 }

@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-05T11:56:36.536Z",
+  "updatedAt": "2026-12-05T20:28:55.386Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-05T11:56:36.536Z",
-    "expiresAt": "2026-12-05T12:41:36.536Z",
+    "checkedAt": "2026-12-05T20:28:55.386Z",
+    "expiresAt": "2026-12-05T21:13:55.386Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -5262,7 +5262,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9nib4YpmkTR_3YjSr5wtLORGwGo",
+      "etag": "bDK4MZQK7rabZcPGgirKEfqQD8Q",
       "id": "Yxd9SnG4378",
       "snippet": {
         "publishedAt": "2013-06-29T10:10:23Z",
@@ -5313,7 +5313,8 @@
         "localized": {
           "title": "Monster Boy Challenge Day 2 - Centaur",
           "description": "See the finished image on Tumblr:\nhttp://czarinadoyle.tumblr.com/post/54167578237\n\nDay Two is complete! Will Salahare be able to keep up drawing one thing every day for a month???\n\nSong: Battle Atop the Wastes by Silver Reyes. Used with permission.\nhttp://silverreyes.bandcamp.com/"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT4M11S",
@@ -6205,7 +6206,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UDgAOgjPazTJyvzp9JXCZj4XihY",
+      "etag": "NqMMjIwMnHYx65rgDsJ58-OAoGs",
       "id": "sOT-MldmX-U",
       "snippet": {
         "publishedAt": "2009-10-06T07:16:13Z",
@@ -6263,7 +6264,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "336",
+        "viewCount": "337",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -6432,21 +6433,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T11:56:36.536Z"
+      "updatedAt": "2026-12-05T20:28:55.386Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T11:56:36.536Z"
+      "updatedAt": "2026-12-05T20:28:55.386Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T11:56:36.536Z"
+      "updatedAt": "2026-12-05T20:28:55.386Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-05T11:56:36.536Z",
-    "evaluatedAt": "2026-12-05T11:56:37.342Z"
+    "observedAt": "2026-12-05T20:28:55.386Z",
+    "evaluatedAt": "2026-12-05T20:28:56.253Z"
   }
 }

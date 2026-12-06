@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-06T01:54:22.164Z",
+  "updatedAt": "2026-12-06T10:22:33.994Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "KZXR9LtYn8mnV1H34ZVrQoGmAhw",
+    "etag": "FwZbvtCQJXivODZVDw7tUUGxbmY",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "69589",
+      "viewCount": "69587",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
       "videoCount": "211"
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "Wdly0MfqW3fT9rhh_YW6l9-QiIU",
+      "etag": "SEY4KQNUq0D1-rI9xQ8dR8ufQ_s",
       "id": "7JLzHUuJAw8",
       "snippet": {
         "publishedAt": "2026-12-04T08:05:47Z",
@@ -105,8 +105,7 @@
         "localized": {
           "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
           "description": "I wish my urgot ults went that far"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT19S",
@@ -126,7 +125,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1141",
+        "viewCount": "1203",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -957,7 +956,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7JLzHUuJAw8",
-      "views": "1141",
+      "views": "1203",
       "live": false,
       "wasLive": false
     },
@@ -1258,8 +1257,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-06T01:54:22.164Z",
-    "expiresAt": "2026-12-06T02:39:22.164Z",
+    "checkedAt": "2026-12-06T10:22:33.994Z",
+    "expiresAt": "2026-12-06T11:07:33.994Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1343,7 +1342,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Wdly0MfqW3fT9rhh_YW6l9-QiIU",
+      "etag": "SEY4KQNUq0D1-rI9xQ8dR8ufQ_s",
       "id": "7JLzHUuJAw8",
       "snippet": {
         "publishedAt": "2026-12-04T08:05:47Z",
@@ -1384,8 +1383,7 @@
         "localized": {
           "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
           "description": "I wish my urgot ults went that far"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT19S",
@@ -1405,7 +1403,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1141",
+        "viewCount": "1203",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -8572,21 +8570,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-06T01:54:22.164Z"
+      "updatedAt": "2026-12-06T10:22:33.994Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-06T01:54:22.164Z"
+      "updatedAt": "2026-12-06T10:22:33.994Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-06T01:54:22.164Z"
+      "updatedAt": "2026-12-06T10:22:33.994Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-06T01:54:22.164Z",
-    "evaluatedAt": "2026-12-06T01:54:23.174Z"
+    "observedAt": "2026-12-06T10:22:33.994Z",
+    "evaluatedAt": "2026-12-06T10:22:34.908Z"
   }
 }

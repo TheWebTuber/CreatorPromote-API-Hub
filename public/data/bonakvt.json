@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-05T20:28:48.500Z",
+  "updatedAt": "2026-12-06T01:54:22.164Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "23FTckFuevRHAgSc8Co9MHH5Djc",
+      "etag": "Wdly0MfqW3fT9rhh_YW6l9-QiIU",
       "id": "7JLzHUuJAw8",
       "snippet": {
         "publishedAt": "2026-12-04T08:05:47Z",
@@ -126,7 +126,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1140",
+        "viewCount": "1141",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -957,7 +957,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7JLzHUuJAw8",
-      "views": "1140",
+      "views": "1141",
       "live": false,
       "wasLive": false
     },
@@ -1258,8 +1258,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-05T20:28:48.500Z",
-    "expiresAt": "2026-12-05T21:13:48.500Z",
+    "checkedAt": "2026-12-06T01:54:22.164Z",
+    "expiresAt": "2026-12-06T02:39:22.164Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1343,7 +1343,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "23FTckFuevRHAgSc8Co9MHH5Djc",
+      "etag": "Wdly0MfqW3fT9rhh_YW6l9-QiIU",
       "id": "7JLzHUuJAw8",
       "snippet": {
         "publishedAt": "2026-12-04T08:05:47Z",
@@ -1405,7 +1405,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1140",
+        "viewCount": "1141",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -6042,7 +6042,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MDEl-kqzbFD7J5itSr8kco6Vbrg",
+      "etag": "wMh-atrL3d566vikmocrUAvWk2g",
       "id": "4XfTF7iaPVw",
       "snippet": {
         "publishedAt": "2026-09-01T06:51:59Z",
@@ -6083,10 +6083,11 @@
         "localized": {
           "title": "behold my subpar yasuo gameplay #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
-        "duration": "PT3H44M31S",
+        "duration": "PT3H44M32S",
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
@@ -8571,21 +8572,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T20:28:48.500Z"
+      "updatedAt": "2026-12-06T01:54:22.164Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T20:28:48.500Z"
+      "updatedAt": "2026-12-06T01:54:22.164Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-05T20:28:48.500Z"
+      "updatedAt": "2026-12-06T01:54:22.164Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-05T20:28:48.500Z",
-    "evaluatedAt": "2026-12-05T20:28:49.517Z"
+    "observedAt": "2026-12-06T01:54:22.164Z",
+    "evaluatedAt": "2026-12-06T01:54:23.174Z"
   }
 }

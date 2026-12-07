@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-07T09:50:54.715Z",
+  "updatedAt": "2026-12-07T23:50:14.761Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-07T09:50:54.715Z",
-    "expiresAt": "2026-12-07T10:35:54.715Z",
+    "checkedAt": "2026-12-07T23:50:14.761Z",
+    "expiresAt": "2026-12-08T00:35:14.761Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2711,7 +2711,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "HDY8VY9lKOYGDcsALwQHDJm4GuU",
+      "etag": "jVNtF9gGIfUp2CtV76FW7pyGq2o",
       "id": "HFrjDRnNLKM",
       "snippet": {
         "publishedAt": "2024-06-30T05:57:46Z",
@@ -2805,7 +2805,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qCNJZPKEitPgvsPYNpu0JJ1CpX4",
+      "etag": "aYS1zyq6NQY-ftXztpcsyEXPRDk",
       "id": "mdqCFtio_qE",
       "snippet": {
         "publishedAt": "2024-06-29T06:21:11Z",
@@ -4523,7 +4523,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Zo83hOdkZ9U-S0mRVgS1nThyxV8",
+      "etag": "seXL5mToyIqYqK5x3dghc-7f9Xo",
       "id": "3YT1Iykw-LY",
       "snippet": {
         "publishedAt": "2019-04-09T04:31:49Z",
@@ -4582,7 +4582,8 @@
         "localized": {
           "title": "DRAWCAST - 1st of the Worst | A Drawing Podcast | w/ @JDsBittersweetart |",
           "description": "Join JD and Sal as we talk about anime and games while we draw! -- Watch live at https://www.twitch.tv/salaharedrawstoo"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT1H8M35S",
@@ -6433,21 +6434,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T09:50:54.715Z"
+      "updatedAt": "2026-12-07T23:50:14.761Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T09:50:54.715Z"
+      "updatedAt": "2026-12-07T23:50:14.761Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T09:50:54.715Z"
+      "updatedAt": "2026-12-07T23:50:14.761Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-07T09:50:54.715Z",
-    "evaluatedAt": "2026-12-07T09:50:55.351Z"
+    "observedAt": "2026-12-07T23:50:14.761Z",
+    "evaluatedAt": "2026-12-07T23:50:15.473Z"
   }
 }

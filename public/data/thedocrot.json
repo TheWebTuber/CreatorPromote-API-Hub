@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-07T09:50:42.541Z",
+  "updatedAt": "2026-12-07T23:49:59.997Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "3rtFw5NQO4jCXCrrIqR4r-q_gPw",
+    "etag": "SKebdO_HmL1onr_SXFnlmNVPdI4",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1227503",
+      "viewCount": "1227528",
       "subscriberCount": "742",
       "hiddenSubscriberCount": false,
-      "videoCount": "3096"
+      "videoCount": "3097"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,97 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "rq0yUfblbM3mwc1nicFOJSEC9pk",
+      "etag": "9aGk2S4UNdKjWgkaloJI7X3Vlzw",
+      "id": "150o_tOZtDw",
+      "snippet": {
+        "publishedAt": "2026-12-07T22:38:45Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H35M45S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "54",
+        "likeCount": "7",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-07T18:26:01Z",
+        "actualEndTime": "2026-12-07T22:02:00Z",
+        "scheduledStartTime": "2026-12-07T18:25:47Z",
+        "scheduledEndTime": "2026-12-07T20:27:55Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "bXtCt_p47fL68CUrpmc9yRvTQHE",
       "id": "h-DXGgOGlYA",
       "snippet": {
         "publishedAt": "2026-12-07T08:39:21Z",
@@ -123,15 +213,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "36",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "hWsLjmb1vnisBXTdpzTYczUkdds",
+      "etag": "q7LAuApsw5TA6d-Z-29ajbQdRKY",
       "id": "YZH-pBPNJaU",
       "snippet": {
         "publishedAt": "2026-12-07T08:37:42Z",
@@ -193,10 +283,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "8",
+        "likeCount": "2",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
@@ -380,7 +470,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "twvj7kGBWSYu0-R6K0DsV65DNHA",
+      "etag": "bod-iu5hJXJ_XHvYIxgbZfoHomQ",
       "id": "gT840uFF-KE",
       "snippet": {
         "publishedAt": "2026-12-06T10:37:18Z",
@@ -442,7 +532,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "78",
+        "viewCount": "82",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -450,7 +540,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qunst1GlJf3UNqaGKw9Y-23phuI",
+      "etag": "7zzRK_P7Na-cygK-ta9BS97K_pw",
       "id": "KB4Ct3PJN5I",
       "snippet": {
         "publishedAt": "2026-12-06T10:33:19Z",
@@ -512,7 +602,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "114",
+        "viewCount": "115",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -660,7 +750,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9LPOJX0T0Xo6AlmiScgWP5gRdrk",
+      "etag": "BemKz8_BkfzqBGMM9SUv6fLLDRM",
       "id": "8rxOnYbaFSY",
       "snippet": {
         "publishedAt": "2026-12-04T22:53:14Z",
@@ -736,7 +826,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "89",
+        "viewCount": "90",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -750,7 +840,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "wmikXA1dmk62Pbx-WzdKJOSiwHE",
+      "etag": "FxcsJt2rx8OYvMLujOAPXzLGTBs",
       "id": "dys_qXgsJOU",
       "snippet": {
         "publishedAt": "2026-12-04T19:52:21Z",
@@ -829,7 +919,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "58",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -843,7 +933,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "mxHrkUK67QDC5R3q30G6lFdNKhc",
+      "etag": "uzNcjY9Y0Cvn1nNq3QpvttaZzxg",
       "id": "RyCQwf_oa0k",
       "snippet": {
         "publishedAt": "2026-12-04T10:59:36Z",
@@ -904,7 +994,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "402",
+        "viewCount": "404",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -981,7 +1071,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6CMjZb7qlIoc_LndiCkg12Sd-g4",
+      "etag": "alje_yiPIzbOXicNu6YC98i_PsE",
       "id": "JgkGdOiimLQ",
       "snippet": {
         "publishedAt": "2026-12-04T09:56:14Z",
@@ -1042,7 +1132,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "39",
+        "viewCount": "40",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "5"
@@ -1050,7 +1140,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "VmQY-dHNZEio4Qc6xEejVut6zcU",
+      "etag": "ZR5dFuqmrNy4-68V2WhDySUP2RU",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -1126,7 +1216,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "73",
+        "viewCount": "72",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1140,7 +1230,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "aYmxoeYNwMUNMpKJODOnuvuFpw8",
+      "etag": "kZ72APEs1STJ0TJkGEMC1MK30ys",
       "id": "9lJhulphdCo",
       "snippet": {
         "publishedAt": "2026-12-03T14:25:54Z",
@@ -1201,7 +1291,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "33",
+        "viewCount": "34",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1209,7 +1299,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ord8bCyID2xV7YXj17lKp4XO3V8",
+      "etag": "_Df8alVc_PfaO6L40Kt94kG4GlE",
       "id": "MvNNRgE6DUA",
       "snippet": {
         "publishedAt": "2026-12-03T13:58:45Z",
@@ -1270,7 +1360,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "839",
+        "viewCount": "840",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1437,7 +1527,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nF-_UOI-ji_MTK2UX73ggIOZnCI",
+      "etag": "9ds_04XHwx6mHI3pWUy2r7spihk",
       "id": "3VN-oY9apjI",
       "snippet": {
         "publishedAt": "2026-12-02T10:28:13Z",
@@ -1498,7 +1588,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "21",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -4514,54 +4604,71 @@
         "favoriteCount": "0",
         "commentCount": "2"
       }
-    },
+    }
+  ],
+  "replays": [
     {
       "kind": "youtube#video",
-      "etag": "pc_6JdkPeQ2Qmdmc9wtgE--67dU",
-      "id": "wWzn4Jk2iKg",
+      "etag": "9aGk2S4UNdKjWgkaloJI7X3Vlzw",
+      "id": "150o_tOZtDw",
       "snippet": {
-        "publishedAt": "2026-11-20T10:17:59Z",
+        "publishedAt": "2026-12-07T22:38:45Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "THAT WAS A LOCK IN MOMENT!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-        "description": "And it was needed!",
+        "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/default.jpg",
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
         },
         "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
         "categoryId": "20",
         "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
+        "defaultLanguage": "en-GB",
         "localized": {
-          "title": "THAT WAS A LOCK IN MOMENT!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-          "description": "And it was needed!"
-        }
+          "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT29S",
+        "duration": "PT3H35M45S",
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
@@ -4578,14 +4685,18 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "630",
-        "likeCount": "8",
+        "viewCount": "54",
+        "likeCount": "7",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-07T18:26:01Z",
+        "actualEndTime": "2026-12-07T22:02:00Z",
+        "scheduledStartTime": "2026-12-07T18:25:47Z",
+        "scheduledEndTime": "2026-12-07T20:27:55Z"
       }
-    }
-  ],
-  "replays": [
+    },
     {
       "kind": "youtube#video",
       "etag": "QuMG5xJRYEh2MLLMNP6UAGZImKg",
@@ -4767,7 +4878,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9LPOJX0T0Xo6AlmiScgWP5gRdrk",
+      "etag": "BemKz8_BkfzqBGMM9SUv6fLLDRM",
       "id": "8rxOnYbaFSY",
       "snippet": {
         "publishedAt": "2026-12-04T22:53:14Z",
@@ -4843,7 +4954,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "89",
+        "viewCount": "90",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -4857,7 +4968,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "wmikXA1dmk62Pbx-WzdKJOSiwHE",
+      "etag": "FxcsJt2rx8OYvMLujOAPXzLGTBs",
       "id": "dys_qXgsJOU",
       "snippet": {
         "publishedAt": "2026-12-04T19:52:21Z",
@@ -4936,7 +5047,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "58",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4950,7 +5061,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "VmQY-dHNZEio4Qc6xEejVut6zcU",
+      "etag": "ZR5dFuqmrNy4-68V2WhDySUP2RU",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -5026,7 +5137,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "73",
+        "viewCount": "72",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5037,101 +5148,28 @@
         "scheduledStartTime": "2026-12-03T20:10:41Z",
         "scheduledEndTime": "2026-12-03T22:32:49Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "UA1_oc7U7ebobJVXACV65nER6u0",
-      "id": "eamktWFftLg",
-      "snippet": {
-        "publishedAt": "2026-12-02T22:43:48Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "WILL YOU COMPLETE YOUR TOMES!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/eamktWFftLg/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/eamktWFftLg/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/eamktWFftLg/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/eamktWFftLg/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/eamktWFftLg/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "WILL YOU COMPLETE YOUR TOMES!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT4H4M11S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "89",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-02T17:59:49Z",
-        "actualEndTime": "2026-12-02T22:04:08Z",
-        "scheduledStartTime": "2026-12-02T17:59:36Z",
-        "scheduledEndTime": "2026-12-02T22:21:43Z"
-      }
     }
   ],
   "live": null,
   "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "150o_tOZtDw",
+      "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+      "label": "YouTube",
+      "publishedAt": "2026-12-07T22:38:45Z",
+      "startedAt": "2026-12-07T18:26:01Z",
+      "endedAt": "2026-12-07T22:02:00Z",
+      "scheduledAt": "2026-12-07T18:25:47Z",
+      "duration": "PT3H35M45S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
+      "views": "54",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "h-DXGgOGlYA",
       "title": "I SHOULD TAKE A TOUCH!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
@@ -5145,7 +5183,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/h-DXGgOGlYA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=h-DXGgOGlYA",
-      "views": "0",
+      "views": "36",
       "live": false,
       "wasLive": false
     },
@@ -5162,7 +5200,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/YZH-pBPNJaU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=YZH-pBPNJaU",
-      "views": "0",
+      "views": "8",
       "live": false,
       "wasLive": false
     },
@@ -5213,7 +5251,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/gT840uFF-KE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gT840uFF-KE",
-      "views": "78",
+      "views": "82",
       "live": false,
       "wasLive": false
     },
@@ -5230,7 +5268,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/KB4Ct3PJN5I/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=KB4Ct3PJN5I",
-      "views": "114",
+      "views": "115",
       "live": false,
       "wasLive": false
     },
@@ -5281,7 +5319,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8rxOnYbaFSY",
-      "views": "89",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -5298,7 +5336,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dys_qXgsJOU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dys_qXgsJOU",
-      "views": "56",
+      "views": "58",
       "live": false,
       "wasLive": true
     },
@@ -5315,7 +5353,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/RyCQwf_oa0k/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=RyCQwf_oa0k",
-      "views": "402",
+      "views": "404",
       "live": false,
       "wasLive": false
     },
@@ -5349,7 +5387,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/JgkGdOiimLQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JgkGdOiimLQ",
-      "views": "39",
+      "views": "40",
       "live": false,
       "wasLive": false
     },
@@ -5366,7 +5404,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "73",
+      "views": "72",
       "live": false,
       "wasLive": true
     },
@@ -5383,7 +5421,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9lJhulphdCo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9lJhulphdCo",
-      "views": "33",
+      "views": "34",
       "live": false,
       "wasLive": false
     },
@@ -5400,7 +5438,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MvNNRgE6DUA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MvNNRgE6DUA",
-      "views": "839",
+      "views": "840",
       "live": false,
       "wasLive": false
     },
@@ -5451,7 +5489,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/3VN-oY9apjI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3VN-oY9apjI",
-      "views": "19",
+      "views": "21",
       "live": false,
       "wasLive": false
     },
@@ -6134,26 +6172,26 @@
       "views": "162",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "wWzn4Jk2iKg",
-      "title": "THAT WAS A LOCK IN MOMENT!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-      "label": "YouTube",
-      "publishedAt": "2026-11-20T10:17:59Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT29S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/wWzn4Jk2iKg/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wWzn4Jk2iKg",
-      "views": "630",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
+    {
+      "id": "150o_tOZtDw",
+      "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+      "label": "Livestream",
+      "publishedAt": "2026-12-07T22:38:45Z",
+      "startedAt": "2026-12-07T18:26:01Z",
+      "endedAt": "2026-12-07T22:02:00Z",
+      "scheduledAt": "2026-12-07T18:25:47Z",
+      "duration": "PT3H35M45S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
+      "views": "54",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "qrqPOHuxJLA",
       "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
@@ -6201,7 +6239,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8rxOnYbaFSY",
-      "views": "89",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -6218,7 +6256,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dys_qXgsJOU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dys_qXgsJOU",
-      "views": "56",
+      "views": "58",
       "live": false,
       "wasLive": true
     },
@@ -6235,30 +6273,30 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "73",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "eamktWFftLg",
-      "title": "WILL YOU COMPLETE YOUR TOMES!?! | Dead By Daylight",
-      "label": "Livestream",
-      "publishedAt": "2026-12-02T22:43:48Z",
-      "startedAt": "2026-12-02T17:59:49Z",
-      "endedAt": "2026-12-02T22:04:08Z",
-      "scheduledAt": "2026-12-02T17:59:36Z",
-      "duration": "PT4H4M11S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/eamktWFftLg/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=eamktWFftLg",
-      "views": "89",
+      "views": "72",
       "live": false,
       "wasLive": true
     }
   ],
   "latestReplays": [
     {
+      "id": "150o_tOZtDw",
+      "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+      "label": "Replay",
+      "publishedAt": "2026-12-07T22:38:45Z",
+      "startedAt": "2026-12-07T18:26:01Z",
+      "endedAt": "2026-12-07T22:02:00Z",
+      "scheduledAt": "2026-12-07T18:25:47Z",
+      "duration": "PT3H35M45S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
+      "views": "54",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "qrqPOHuxJLA",
       "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
       "label": "Replay",
@@ -6305,7 +6343,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/8rxOnYbaFSY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8rxOnYbaFSY",
-      "views": "89",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -6322,7 +6360,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dys_qXgsJOU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dys_qXgsJOU",
-      "views": "56",
+      "views": "58",
       "live": false,
       "wasLive": true
     },
@@ -6339,24 +6377,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "73",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "eamktWFftLg",
-      "title": "WILL YOU COMPLETE YOUR TOMES!?! | Dead By Daylight",
-      "label": "Replay",
-      "publishedAt": "2026-12-02T22:43:48Z",
-      "startedAt": "2026-12-02T17:59:49Z",
-      "endedAt": "2026-12-02T22:04:08Z",
-      "scheduledAt": "2026-12-02T17:59:36Z",
-      "duration": "PT4H4M11S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/eamktWFftLg/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=eamktWFftLg",
-      "views": "89",
+      "views": "72",
       "live": false,
       "wasLive": true
     }
@@ -6364,8 +6385,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-07T09:50:42.541Z",
-    "expiresAt": "2026-12-07T10:35:42.541Z",
+    "checkedAt": "2026-12-07T23:49:59.997Z",
+    "expiresAt": "2026-12-08T00:34:59.997Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6376,7 +6397,97 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "rq0yUfblbM3mwc1nicFOJSEC9pk",
+      "etag": "9aGk2S4UNdKjWgkaloJI7X3Vlzw",
+      "id": "150o_tOZtDw",
+      "snippet": {
+        "publishedAt": "2026-12-07T22:38:45Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/150o_tOZtDw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H35M45S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "54",
+        "likeCount": "7",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-07T18:26:01Z",
+        "actualEndTime": "2026-12-07T22:02:00Z",
+        "scheduledStartTime": "2026-12-07T18:25:47Z",
+        "scheduledEndTime": "2026-12-07T20:27:55Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "bXtCt_p47fL68CUrpmc9yRvTQHE",
       "id": "h-DXGgOGlYA",
       "snippet": {
         "publishedAt": "2026-12-07T08:39:21Z",
@@ -6438,15 +6549,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "36",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "hWsLjmb1vnisBXTdpzTYczUkdds",
+      "etag": "q7LAuApsw5TA6d-Z-29ajbQdRKY",
       "id": "YZH-pBPNJaU",
       "snippet": {
         "publishedAt": "2026-12-07T08:37:42Z",
@@ -6508,10 +6619,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "8",
+        "likeCount": "2",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
@@ -6695,7 +6806,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "twvj7kGBWSYu0-R6K0DsV65DNHA",
+      "etag": "bod-iu5hJXJ_XHvYIxgbZfoHomQ",
       "id": "gT840uFF-KE",
       "snippet": {
         "publishedAt": "2026-12-06T10:37:18Z",
@@ -6757,7 +6868,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "78",
+        "viewCount": "82",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6765,7 +6876,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qunst1GlJf3UNqaGKw9Y-23phuI",
+      "etag": "7zzRK_P7Na-cygK-ta9BS97K_pw",
       "id": "KB4Ct3PJN5I",
       "snippet": {
         "publishedAt": "2026-12-06T10:33:19Z",
@@ -6827,7 +6938,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "114",
+        "viewCount": "115",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6975,7 +7086,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9LPOJX0T0Xo6AlmiScgWP5gRdrk",
+      "etag": "BemKz8_BkfzqBGMM9SUv6fLLDRM",
       "id": "8rxOnYbaFSY",
       "snippet": {
         "publishedAt": "2026-12-04T22:53:14Z",
@@ -7051,7 +7162,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "89",
+        "viewCount": "90",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -7065,7 +7176,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "wmikXA1dmk62Pbx-WzdKJOSiwHE",
+      "etag": "FxcsJt2rx8OYvMLujOAPXzLGTBs",
       "id": "dys_qXgsJOU",
       "snippet": {
         "publishedAt": "2026-12-04T19:52:21Z",
@@ -7144,7 +7255,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "58",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7158,7 +7269,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "mxHrkUK67QDC5R3q30G6lFdNKhc",
+      "etag": "uzNcjY9Y0Cvn1nNq3QpvttaZzxg",
       "id": "RyCQwf_oa0k",
       "snippet": {
         "publishedAt": "2026-12-04T10:59:36Z",
@@ -7219,7 +7330,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "402",
+        "viewCount": "404",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7296,7 +7407,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6CMjZb7qlIoc_LndiCkg12Sd-g4",
+      "etag": "alje_yiPIzbOXicNu6YC98i_PsE",
       "id": "JgkGdOiimLQ",
       "snippet": {
         "publishedAt": "2026-12-04T09:56:14Z",
@@ -7357,7 +7468,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "39",
+        "viewCount": "40",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "5"
@@ -7365,7 +7476,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "VmQY-dHNZEio4Qc6xEejVut6zcU",
+      "etag": "ZR5dFuqmrNy4-68V2WhDySUP2RU",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -7441,7 +7552,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "73",
+        "viewCount": "72",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7455,7 +7566,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "aYmxoeYNwMUNMpKJODOnuvuFpw8",
+      "etag": "kZ72APEs1STJ0TJkGEMC1MK30ys",
       "id": "9lJhulphdCo",
       "snippet": {
         "publishedAt": "2026-12-03T14:25:54Z",
@@ -7516,7 +7627,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "33",
+        "viewCount": "34",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7524,7 +7635,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ord8bCyID2xV7YXj17lKp4XO3V8",
+      "etag": "_Df8alVc_PfaO6L40Kt94kG4GlE",
       "id": "MvNNRgE6DUA",
       "snippet": {
         "publishedAt": "2026-12-03T13:58:45Z",
@@ -7585,7 +7696,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "839",
+        "viewCount": "840",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7752,7 +7863,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nF-_UOI-ji_MTK2UX73ggIOZnCI",
+      "etag": "9ds_04XHwx6mHI3pWUy2r7spihk",
       "id": "3VN-oY9apjI",
       "snippet": {
         "publishedAt": "2026-12-02T10:28:13Z",
@@ -7813,7 +7924,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "21",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -13110,7 +13221,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9cntq3LITDdtozMYvDPLvDRorq4",
+      "etag": "NxpID7gZv30GAgsZVJH3GUOQD9g",
       "id": "XYbNzxJT6Aw",
       "snippet": {
         "publishedAt": "2026-11-12T09:47:31Z",
@@ -13171,7 +13282,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "966",
+        "viewCount": "967",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17645,96 +17756,6 @@
         "favoriteCount": "0",
         "commentCount": "1"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "auvrDK7oR3SBosqqG1LKkz8IbG8",
-      "id": "OhpJRgfCThg",
-      "snippet": {
-        "publishedAt": "2026-10-27T10:43:48Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "HALLOWEEN TIME ON FC27!?! | FC27",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/OhpJRgfCThg/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/OhpJRgfCThg/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/OhpJRgfCThg/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/OhpJRgfCThg/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/OhpJRgfCThg/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#ENTERTAINMENT",
-          "#FC",
-          "#FC27",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "EA SPORTS FC 27",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "HALLOWEEN TIME ON FC27!?! | FC27",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H44M9S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "351",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-10-26T20:34:13Z",
-        "actualEndTime": "2026-10-26T22:18:22Z",
-        "scheduledStartTime": "2026-10-26T20:33:58Z",
-        "scheduledEndTime": "2026-10-26T22:36:06Z"
-      }
     }
   ],
   "playlists": [],
@@ -17743,21 +17764,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T09:50:42.541Z"
+      "updatedAt": "2026-12-07T23:49:59.997Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T09:50:42.541Z"
+      "updatedAt": "2026-12-07T23:49:59.997Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T09:50:42.541Z"
+      "updatedAt": "2026-12-07T23:49:59.997Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-07T09:50:42.541Z",
-    "evaluatedAt": "2026-12-07T09:50:44.201Z"
+    "observedAt": "2026-12-07T23:49:59.997Z",
+    "evaluatedAt": "2026-12-07T23:50:02.672Z"
   }
 }

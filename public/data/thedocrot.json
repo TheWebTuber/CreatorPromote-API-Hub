@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-07T01:12:29.742Z",
+  "updatedAt": "2026-12-07T09:50:42.541Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "xzz9iaWFUacGyE0sGtOH0iw5ruQ",
+    "etag": "3rtFw5NQO4jCXCrrIqR4r-q_gPw",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1227101",
+      "viewCount": "1227503",
       "subscriberCount": "742",
       "hiddenSubscriberCount": false,
-      "videoCount": "3093"
+      "videoCount": "3096"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,236 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "OAIMgNI1zvB5QSQzxm5PYviHPks",
+      "etag": "rq0yUfblbM3mwc1nicFOJSEC9pk",
+      "id": "h-DXGgOGlYA",
+      "snippet": {
+        "publishedAt": "2026-12-07T08:39:21Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "I SHOULD TAKE A TOUCH!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+        "description": "Oh well!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "I SHOULD TAKE A TOUCH!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+          "description": "Oh well!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "hWsLjmb1vnisBXTdpzTYczUkdds",
+      "id": "YZH-pBPNJaU",
+      "snippet": {
+        "publishedAt": "2026-12-07T08:37:42Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "AN OLD FASHIONED DH!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+        "description": "It still worked!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "AN OLD FASHIONED DH!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+          "description": "It still worked!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT53S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "yUdWtbGrn_w38SP3g_MAgEwf1gw",
+      "id": "oD_5gpfhFpo",
+      "snippet": {
+        "publishedAt": "2026-12-07T07:09:34Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#EFOOTBALL",
+          "#ENTERTAINMENT",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#PS5Live",
+          "#SOCCER",
+          "PlayStation 5",
+          "Sony Interactive Entertainment",
+          "eFootball™"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT1H36M22S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "96",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-06T17:21:42Z",
+        "actualEndTime": "2026-12-06T18:58:01Z",
+        "scheduledStartTime": "2026-12-06T17:21:27Z",
+        "scheduledEndTime": "2026-12-06T19:03:35Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "QuMG5xJRYEh2MLLMNP6UAGZImKg",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -137,7 +366,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "71",
+        "viewCount": "72",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -151,96 +380,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "H6Xn--x-Vy4Jd7znudK-NkzDMyU",
-      "id": "oD_5gpfhFpo",
-      "snippet": {
-        "publishedAt": "2026-12-06T17:21:29Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/default.jpg?v=6b1599b8",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg?v=6b1599b8",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/hqdefault.jpg?v=6b1599b8",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/sddefault.jpg?v=6b1599b8",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/maxresdefault.jpg?v=6b1599b8",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#EFOOTBALL",
-          "#ENTERTAINMENT",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "PlayStation 5",
-          "Sony Interactive Entertainment",
-          "eFootball™"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H36M19S",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "95",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-06T17:21:42Z",
-        "actualEndTime": "2026-12-06T18:58:01Z",
-        "scheduledStartTime": "2026-12-06T17:21:27Z",
-        "scheduledEndTime": "2026-12-06T19:03:35Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "Traw0KbQFSb-YI1r8Ejj9dtRm_E",
+      "etag": "twvj7kGBWSYu0-R6K0DsV65DNHA",
       "id": "gT840uFF-KE",
       "snippet": {
         "publishedAt": "2026-12-06T10:37:18Z",
@@ -310,7 +450,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8rNRyC86juD83bobTRcVUtUKidU",
+      "etag": "qunst1GlJf3UNqaGKw9Y-23phuI",
       "id": "KB4Ct3PJN5I",
       "snippet": {
         "publishedAt": "2026-12-06T10:33:19Z",
@@ -372,7 +512,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "113",
+        "viewCount": "114",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -380,7 +520,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kTlcLF1FjsqeoB7Y_XcWcNGj9Js",
+      "etag": "oNtpHRZvT_rt8EPgOZAR8B9Tteo",
       "id": "qQnmOJnogx0",
       "snippet": {
         "publishedAt": "2026-12-05T10:03:00Z",
@@ -442,7 +582,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "109",
+        "viewCount": "111",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -450,7 +590,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iXCEra1j-XUMsC6E4jkIHSr2bMQ",
+      "etag": "SbbgBUiqGHGMmt07GGkPVYGZPMI",
       "id": "t2zxBqqZ4WI",
       "snippet": {
         "publishedAt": "2026-12-05T10:00:11Z",
@@ -512,7 +652,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "150",
+        "viewCount": "151",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -703,7 +843,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "VHlpPE4Un9nye7j3V5iZE8T4Tys",
+      "etag": "mxHrkUK67QDC5R3q30G6lFdNKhc",
       "id": "RyCQwf_oa0k",
       "snippet": {
         "publishedAt": "2026-12-04T10:59:36Z",
@@ -764,7 +904,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "400",
+        "viewCount": "402",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -910,7 +1050,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZO_Ketn13q7nLKDHPkbA7dQ2RAU",
+      "etag": "VmQY-dHNZEio4Qc6xEejVut6zcU",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -986,7 +1126,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "71",
+        "viewCount": "73",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1913,7 +2053,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9QvnT9UAktQlKASNtveSDHVaBDc",
+      "etag": "93n92GXt5jR3y3sYVhWuNRdoieU",
       "id": "GX4hfW1yIkI",
       "snippet": {
         "publishedAt": "2026-11-30T10:22:00Z",
@@ -1974,7 +2114,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "417",
+        "viewCount": "418",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4443,171 +4583,12 @@
         "favoriteCount": "0",
         "commentCount": "2"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "vOmnOBbifvP6mkz7llP-gDpOA-U",
-      "id": "tUWe9lWSARQ",
-      "snippet": {
-        "publishedAt": "2026-11-20T10:14:49Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "THE ZOMBIE SCARED ME!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-        "description": "They were just chilling there!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "THE ZOMBIE SCARED ME!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-          "description": "They were just chilling there!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT21S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "665",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "71B6DZJfHo58-Pxrsq3eCeOYCHc",
-      "id": "OIOwZ3X2hkc",
-      "snippet": {
-        "publishedAt": "2026-11-19T22:27:26Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "ADEPTING IS PRETTY FUN!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/OIOwZ3X2hkc/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/OIOwZ3X2hkc/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/OIOwZ3X2hkc/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/OIOwZ3X2hkc/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/OIOwZ3X2hkc/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "ADEPTING IS PRETTY FUN!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT2H14M10S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "50",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-19T19:54:39Z",
-        "actualEndTime": "2026-11-19T22:08:49Z",
-        "scheduledStartTime": "2026-11-19T19:54:25Z",
-        "scheduledEndTime": "2026-11-19T22:16:32Z"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "OAIMgNI1zvB5QSQzxm5PYviHPks",
+      "etag": "QuMG5xJRYEh2MLLMNP6UAGZImKg",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -4683,7 +4664,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "71",
+        "viewCount": "72",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4697,36 +4678,36 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "H6Xn--x-Vy4Jd7znudK-NkzDMyU",
+      "etag": "yUdWtbGrn_w38SP3g_MAgEwf1gw",
       "id": "oD_5gpfhFpo",
       "snippet": {
-        "publishedAt": "2026-12-06T17:21:29Z",
+        "publishedAt": "2026-12-07T07:09:34Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/default.jpg?v=6b1599b8",
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg?v=6b1599b8",
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/hqdefault.jpg?v=6b1599b8",
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/sddefault.jpg?v=6b1599b8",
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/maxresdefault.jpg?v=6b1599b8",
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -4755,16 +4736,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT1H36M19S",
+        "duration": "PT1H36M22S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -4772,7 +4753,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "95",
+        "viewCount": "96",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4969,7 +4950,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZO_Ketn13q7nLKDHPkbA7dQ2RAU",
+      "etag": "VmQY-dHNZEio4Qc6xEejVut6zcU",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -5045,7 +5026,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "71",
+        "viewCount": "73",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5152,6 +5133,57 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "h-DXGgOGlYA",
+      "title": "I SHOULD TAKE A TOUCH!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+      "label": "YouTube",
+      "publishedAt": "2026-12-07T08:39:21Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT20S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/h-DXGgOGlYA/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=h-DXGgOGlYA",
+      "views": "0",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "YZH-pBPNJaU",
+      "title": "AN OLD FASHIONED DH!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+      "label": "YouTube",
+      "publishedAt": "2026-12-07T08:37:42Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT53S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/YZH-pBPNJaU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YZH-pBPNJaU",
+      "views": "0",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "oD_5gpfhFpo",
+      "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
+      "label": "YouTube",
+      "publishedAt": "2026-12-07T07:09:34Z",
+      "startedAt": "2026-12-06T17:21:42Z",
+      "endedAt": "2026-12-06T18:58:01Z",
+      "scheduledAt": "2026-12-06T17:21:27Z",
+      "duration": "PT1H36M22S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
+      "views": "96",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "qrqPOHuxJLA",
       "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
       "label": "YouTube",
@@ -5164,24 +5196,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "71",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "oD_5gpfhFpo",
-      "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
-      "label": "YouTube",
-      "publishedAt": "2026-12-06T17:21:29Z",
-      "startedAt": "2026-12-06T17:21:42Z",
-      "endedAt": "2026-12-06T18:58:01Z",
-      "scheduledAt": "2026-12-06T17:21:27Z",
-      "duration": "PT1H36M19S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg?v=6b1599b8",
-      "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "95",
+      "views": "72",
       "live": false,
       "wasLive": true
     },
@@ -5215,7 +5230,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/KB4Ct3PJN5I/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=KB4Ct3PJN5I",
-      "views": "113",
+      "views": "114",
       "live": false,
       "wasLive": false
     },
@@ -5232,7 +5247,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qQnmOJnogx0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qQnmOJnogx0",
-      "views": "109",
+      "views": "111",
       "live": false,
       "wasLive": false
     },
@@ -5249,7 +5264,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/t2zxBqqZ4WI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=t2zxBqqZ4WI",
-      "views": "150",
+      "views": "151",
       "live": false,
       "wasLive": false
     },
@@ -5300,7 +5315,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/RyCQwf_oa0k/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=RyCQwf_oa0k",
-      "views": "400",
+      "views": "402",
       "live": false,
       "wasLive": false
     },
@@ -5351,7 +5366,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "71",
+      "views": "73",
       "live": false,
       "wasLive": true
     },
@@ -5572,7 +5587,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/GX4hfW1yIkI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=GX4hfW1yIkI",
-      "views": "417",
+      "views": "418",
       "live": false,
       "wasLive": false
     },
@@ -6136,40 +6151,6 @@
       "views": "630",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "tUWe9lWSARQ",
-      "title": "THE ZOMBIE SCARED ME!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-      "label": "YouTube",
-      "publishedAt": "2026-11-20T10:14:49Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT21S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/tUWe9lWSARQ/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=tUWe9lWSARQ",
-      "views": "665",
-      "live": false,
-      "wasLive": false
-    },
-    {
-      "id": "OIOwZ3X2hkc",
-      "title": "ADEPTING IS PRETTY FUN!?! | Dead By Daylight",
-      "label": "YouTube",
-      "publishedAt": "2026-11-19T22:27:26Z",
-      "startedAt": "2026-11-19T19:54:39Z",
-      "endedAt": "2026-11-19T22:08:49Z",
-      "scheduledAt": "2026-11-19T19:54:25Z",
-      "duration": "PT2H14M10S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/OIOwZ3X2hkc/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=OIOwZ3X2hkc",
-      "views": "50",
-      "live": false,
-      "wasLive": true
     }
   ],
   "latestLivestreams": [
@@ -6186,7 +6167,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "71",
+      "views": "72",
       "live": false,
       "wasLive": true
     },
@@ -6194,16 +6175,16 @@
       "id": "oD_5gpfhFpo",
       "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
       "label": "Livestream",
-      "publishedAt": "2026-12-06T17:21:29Z",
+      "publishedAt": "2026-12-07T07:09:34Z",
       "startedAt": "2026-12-06T17:21:42Z",
       "endedAt": "2026-12-06T18:58:01Z",
       "scheduledAt": "2026-12-06T17:21:27Z",
-      "duration": "PT1H36M19S",
+      "duration": "PT1H36M22S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg?v=6b1599b8",
+      "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "95",
+      "views": "96",
       "live": false,
       "wasLive": true
     },
@@ -6254,7 +6235,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "71",
+      "views": "73",
       "live": false,
       "wasLive": true
     },
@@ -6290,7 +6271,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "71",
+      "views": "72",
       "live": false,
       "wasLive": true
     },
@@ -6298,16 +6279,16 @@
       "id": "oD_5gpfhFpo",
       "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
       "label": "Replay",
-      "publishedAt": "2026-12-06T17:21:29Z",
+      "publishedAt": "2026-12-07T07:09:34Z",
       "startedAt": "2026-12-06T17:21:42Z",
       "endedAt": "2026-12-06T18:58:01Z",
       "scheduledAt": "2026-12-06T17:21:27Z",
-      "duration": "PT1H36M19S",
+      "duration": "PT1H36M22S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg?v=6b1599b8",
+      "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "95",
+      "views": "96",
       "live": false,
       "wasLive": true
     },
@@ -6358,7 +6339,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "71",
+      "views": "73",
       "live": false,
       "wasLive": true
     },
@@ -6383,8 +6364,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-07T01:12:29.742Z",
-    "expiresAt": "2026-12-07T01:57:29.742Z",
+    "checkedAt": "2026-12-07T09:50:42.541Z",
+    "expiresAt": "2026-12-07T10:35:42.541Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6395,7 +6376,236 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "OAIMgNI1zvB5QSQzxm5PYviHPks",
+      "etag": "rq0yUfblbM3mwc1nicFOJSEC9pk",
+      "id": "h-DXGgOGlYA",
+      "snippet": {
+        "publishedAt": "2026-12-07T08:39:21Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "I SHOULD TAKE A TOUCH!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+        "description": "Oh well!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/h-DXGgOGlYA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "I SHOULD TAKE A TOUCH!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+          "description": "Oh well!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "hWsLjmb1vnisBXTdpzTYczUkdds",
+      "id": "YZH-pBPNJaU",
+      "snippet": {
+        "publishedAt": "2026-12-07T08:37:42Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "AN OLD FASHIONED DH!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+        "description": "It still worked!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/YZH-pBPNJaU/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "AN OLD FASHIONED DH!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+          "description": "It still worked!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT53S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "yUdWtbGrn_w38SP3g_MAgEwf1gw",
+      "id": "oD_5gpfhFpo",
+      "snippet": {
+        "publishedAt": "2026-12-07T07:09:34Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#EFOOTBALL",
+          "#ENTERTAINMENT",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#PS5Live",
+          "#SOCCER",
+          "PlayStation 5",
+          "Sony Interactive Entertainment",
+          "eFootball™"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT1H36M22S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "96",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-06T17:21:42Z",
+        "actualEndTime": "2026-12-06T18:58:01Z",
+        "scheduledStartTime": "2026-12-06T17:21:27Z",
+        "scheduledEndTime": "2026-12-06T19:03:35Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "QuMG5xJRYEh2MLLMNP6UAGZImKg",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -6471,7 +6681,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "71",
+        "viewCount": "72",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6485,96 +6695,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "H6Xn--x-Vy4Jd7znudK-NkzDMyU",
-      "id": "oD_5gpfhFpo",
-      "snippet": {
-        "publishedAt": "2026-12-06T17:21:29Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/default.jpg?v=6b1599b8",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg?v=6b1599b8",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/hqdefault.jpg?v=6b1599b8",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/sddefault.jpg?v=6b1599b8",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/maxresdefault.jpg?v=6b1599b8",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#EFOOTBALL",
-          "#ENTERTAINMENT",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "PlayStation 5",
-          "Sony Interactive Entertainment",
-          "eFootball™"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H36M19S",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "95",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-06T17:21:42Z",
-        "actualEndTime": "2026-12-06T18:58:01Z",
-        "scheduledStartTime": "2026-12-06T17:21:27Z",
-        "scheduledEndTime": "2026-12-06T19:03:35Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "Traw0KbQFSb-YI1r8Ejj9dtRm_E",
+      "etag": "twvj7kGBWSYu0-R6K0DsV65DNHA",
       "id": "gT840uFF-KE",
       "snippet": {
         "publishedAt": "2026-12-06T10:37:18Z",
@@ -6644,7 +6765,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8rNRyC86juD83bobTRcVUtUKidU",
+      "etag": "qunst1GlJf3UNqaGKw9Y-23phuI",
       "id": "KB4Ct3PJN5I",
       "snippet": {
         "publishedAt": "2026-12-06T10:33:19Z",
@@ -6706,7 +6827,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "113",
+        "viewCount": "114",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6714,7 +6835,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kTlcLF1FjsqeoB7Y_XcWcNGj9Js",
+      "etag": "oNtpHRZvT_rt8EPgOZAR8B9Tteo",
       "id": "qQnmOJnogx0",
       "snippet": {
         "publishedAt": "2026-12-05T10:03:00Z",
@@ -6776,7 +6897,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "109",
+        "viewCount": "111",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -6784,7 +6905,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iXCEra1j-XUMsC6E4jkIHSr2bMQ",
+      "etag": "SbbgBUiqGHGMmt07GGkPVYGZPMI",
       "id": "t2zxBqqZ4WI",
       "snippet": {
         "publishedAt": "2026-12-05T10:00:11Z",
@@ -6846,7 +6967,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "150",
+        "viewCount": "151",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -7037,7 +7158,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "VHlpPE4Un9nye7j3V5iZE8T4Tys",
+      "etag": "mxHrkUK67QDC5R3q30G6lFdNKhc",
       "id": "RyCQwf_oa0k",
       "snippet": {
         "publishedAt": "2026-12-04T10:59:36Z",
@@ -7098,7 +7219,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "400",
+        "viewCount": "402",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7244,7 +7365,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZO_Ketn13q7nLKDHPkbA7dQ2RAU",
+      "etag": "VmQY-dHNZEio4Qc6xEejVut6zcU",
       "id": "wag9-qZWdOs",
       "snippet": {
         "publishedAt": "2026-12-03T22:54:27Z",
@@ -7320,7 +7441,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "71",
+        "viewCount": "73",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8247,7 +8368,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9QvnT9UAktQlKASNtveSDHVaBDc",
+      "etag": "93n92GXt5jR3y3sYVhWuNRdoieU",
       "id": "GX4hfW1yIkI",
       "snippet": {
         "publishedAt": "2026-11-30T10:22:00Z",
@@ -8308,7 +8429,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "417",
+        "viewCount": "418",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17614,165 +17735,6 @@
         "scheduledStartTime": "2026-10-26T20:33:58Z",
         "scheduledEndTime": "2026-10-26T22:36:06Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "dHXzjPdlLJzdN4i9tURWpzJK4tc",
-      "id": "RqSVhDMUDsU",
-      "snippet": {
-        "publishedAt": "2026-10-27T08:38:35Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "HALLOWEEN TIME ON FC27!?! | FC27",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/RqSVhDMUDsU/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/RqSVhDMUDsU/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/RqSVhDMUDsU/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/RqSVhDMUDsU/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/RqSVhDMUDsU/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#ENTERTAINMENT",
-          "#FC",
-          "#FC27",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "EA SPORTS FC 27",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "HALLOWEEN TIME ON FC27!?! | FC27",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT13M45S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "137",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-10-26T20:20:05Z",
-        "actualEndTime": "2026-10-26T20:33:46Z",
-        "scheduledStartTime": "2026-10-26T20:19:46Z",
-        "scheduledEndTime": "2026-10-26T20:41:46Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "y8MixG4E_p6U0trsZGc3bpu_9vE",
-      "id": "fiAlImQdn3M",
-      "snippet": {
-        "publishedAt": "2026-10-26T09:20:09Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "WHY WAS THAT NECESSARY!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
-        "description": "It was cool though!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/fiAlImQdn3M/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/fiAlImQdn3M/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/fiAlImQdn3M/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/fiAlImQdn3M/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/fiAlImQdn3M/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "WHY WAS THAT NECESSARY!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
-          "description": "It was cool though!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT28S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "424",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -17781,21 +17743,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T01:12:29.742Z"
+      "updatedAt": "2026-12-07T09:50:42.541Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T01:12:29.742Z"
+      "updatedAt": "2026-12-07T09:50:42.541Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T01:12:29.742Z"
+      "updatedAt": "2026-12-07T09:50:42.541Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-07T01:12:29.742Z",
-    "evaluatedAt": "2026-12-07T01:12:32.201Z"
+    "observedAt": "2026-12-07T09:50:42.541Z",
+    "evaluatedAt": "2026-12-07T09:50:44.201Z"
   }
 }

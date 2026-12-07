@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-06T18:53:17.043Z",
+  "updatedAt": "2026-12-07T01:12:37.812Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1257,8 +1257,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-06T18:53:17.043Z",
-    "expiresAt": "2026-12-06T19:38:17.043Z",
+    "checkedAt": "2026-12-07T01:12:37.812Z",
+    "expiresAt": "2026-12-07T01:57:37.812Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1269,7 +1269,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "_4n7UYqnmDXwPrIU1El2nV2z7B0",
+      "etag": "-xDawjL5Jk29Wrr5-NGsIVVLha0",
       "id": "s8RxIuDe0KA",
       "snippet": {
         "publishedAt": "2026-12-05T05:58:28Z",
@@ -1310,8 +1310,7 @@
         "localized": {
           "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "P0D",
@@ -2511,7 +2510,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "792qTnljZk5ituLcBSHlUi_MM0c",
+      "etag": "62cmhdlQek231PfFLeqa6bt2Mp4",
       "id": "fu6kwiN5Wo4",
       "snippet": {
         "publishedAt": "2026-11-05T13:35:12Z",
@@ -2585,7 +2584,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NkfXck59FJsYjk44hm_vz7cnMwU",
+      "etag": "TWh6iD_p4P5oxbmpycELx3cXhmA",
       "id": "hFCmEWb6OfI",
       "snippet": {
         "publishedAt": "2026-11-04T13:43:10Z",
@@ -3023,7 +3022,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6iciZMCJe8QmTAEwmrs6Myl3vf0",
+      "etag": "QORnvZt9xOP8TPnNVsPHo4eLUxw",
       "id": "uJ97RsgSo_0",
       "snippet": {
         "publishedAt": "2026-10-27T15:40:00Z",
@@ -3064,7 +3063,8 @@
         "localized": {
           "title": "trying to drag myself out of the oce bronze slums #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
+        },
+        "defaultAudioLanguage": "und"
       },
       "contentDetails": {
         "duration": "PT3H10M32S",
@@ -3318,7 +3318,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ymJaPuDpYAU33ZT0aQaKV0wduBY",
+      "etag": "tyCgKsPJ07eh90pe8BTpJeoKnw4",
       "id": "9Y71X8ioFdY",
       "snippet": {
         "publishedAt": "2026-10-22T12:52:18Z",
@@ -3359,7 +3359,8 @@
         "localized": {
           "title": "trying to drag myself out of the oce bronze slums #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT3H21M2S",
@@ -8570,21 +8571,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-06T18:53:17.043Z"
+      "updatedAt": "2026-12-07T01:12:37.812Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-06T18:53:17.043Z"
+      "updatedAt": "2026-12-07T01:12:37.812Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-06T18:53:17.043Z"
+      "updatedAt": "2026-12-07T01:12:37.812Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-06T18:53:17.043Z",
-    "evaluatedAt": "2026-12-06T18:53:18.050Z"
+    "observedAt": "2026-12-07T01:12:37.812Z",
+    "evaluatedAt": "2026-12-07T01:12:38.847Z"
   }
 }

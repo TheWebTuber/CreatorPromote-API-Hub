@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-07T23:50:07.593Z",
+  "updatedAt": "2026-12-08T10:55:40.954Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1257,8 +1257,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-07T23:50:07.593Z",
-    "expiresAt": "2026-12-08T00:35:07.593Z",
+    "checkedAt": "2026-12-08T10:55:40.954Z",
+    "expiresAt": "2026-12-08T11:40:40.954Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -3022,7 +3022,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QORnvZt9xOP8TPnNVsPHo4eLUxw",
+      "etag": "mtMqBC3JGfHjqVaKG2aARjlwVcE",
       "id": "uJ97RsgSo_0",
       "snippet": {
         "publishedAt": "2026-10-27T15:40:00Z",
@@ -3063,8 +3063,7 @@
         "localized": {
           "title": "trying to drag myself out of the oce bronze slums #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "und"
+        }
       },
       "contentDetails": {
         "duration": "PT3H10M32S",
@@ -6042,7 +6041,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "wMh-atrL3d566vikmocrUAvWk2g",
+      "etag": "NBRU6JDQH66HWwgYDBpyuGuaCH4",
       "id": "4XfTF7iaPVw",
       "snippet": {
         "publishedAt": "2026-09-01T06:51:59Z",
@@ -6083,8 +6082,7 @@
         "localized": {
           "title": "behold my subpar yasuo gameplay #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT3H44M32S",
@@ -8572,21 +8570,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T23:50:07.593Z"
+      "updatedAt": "2026-12-08T10:55:40.954Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T23:50:07.593Z"
+      "updatedAt": "2026-12-08T10:55:40.954Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-07T23:50:07.593Z"
+      "updatedAt": "2026-12-08T10:55:40.954Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-07T23:50:07.593Z",
-    "evaluatedAt": "2026-12-07T23:50:08.446Z"
+    "observedAt": "2026-12-08T10:55:40.954Z",
+    "evaluatedAt": "2026-12-08T10:55:41.782Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-08T10:55:33.413Z",
+  "updatedAt": "2026-12-08T22:24:00.661Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "p2YsarXNuCX4oTz9HgwrB0TJBEM",
+    "etag": "dtng_tNHk6DW-ou29YbqEGcYbrk",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,7 +42,7 @@
       }
     },
     "statistics": {
-      "viewCount": "1227588",
+      "viewCount": "1227677",
       "subscriberCount": "742",
       "hiddenSubscriberCount": false,
       "videoCount": "3099"
@@ -61,7 +61,97 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "a8Eo9cE5VJWjkeRbII_F9mf5WG4",
+      "etag": "SexygPv9VkxDbZufuImYVTSfY-Q",
+      "id": "G8mqf12yAFA",
+      "snippet": {
+        "publishedAt": "2026-12-08T18:59:14Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg?v=6b1853a0",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg?v=6b1853a0",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg?v=6b1853a0",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg?v=6b1853a0",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H13M22S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "30",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-08T18:59:27Z",
+        "actualEndTime": "2026-12-08T22:12:48Z",
+        "scheduledStartTime": "2026-12-08T18:59:13Z",
+        "scheduledEndTime": "2026-12-08T22:21:21Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "ns3wyJF48JCFPsrcbUHpX8fQBoc",
       "id": "UNGbS-xjVBE",
       "snippet": {
         "publishedAt": "2026-12-08T10:30:29Z",
@@ -123,7 +213,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "12",
+        "viewCount": "55",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -131,7 +221,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "WJlYH8QDQW4B9vpbYgBIXHifi8o",
+      "etag": "k7Ms6ut5G4Y8VSddcS9bz3-jP6Q",
       "id": "JKfN3HKApnQ",
       "snippet": {
         "publishedAt": "2026-12-08T10:28:58Z",
@@ -193,15 +283,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "23",
+        "likeCount": "1",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "rMvSSIYG4k_CywMKjakGs10_rM4",
+      "etag": "31ZeX1aFY_ThLN0XidolLxaonJQ",
       "id": "150o_tOZtDw",
       "snippet": {
         "publishedAt": "2026-12-07T22:38:45Z",
@@ -277,7 +367,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "69",
+        "viewCount": "72",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -291,7 +381,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TuKyFagTgAqc1OVdJfsxh2wrjnM",
+      "etag": "Tkr0OpkdxD9YTIIp-wTIKbeQdPI",
       "id": "h-DXGgOGlYA",
       "snippet": {
         "publishedAt": "2026-12-07T08:39:21Z",
@@ -353,7 +443,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "39",
+        "viewCount": "41",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -361,7 +451,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FyvNoScq2cks2XyzRGGbN7Uhyyg",
+      "etag": "jPqm6j9NbrH9cIPtRqnqBGANDlw",
       "id": "YZH-pBPNJaU",
       "snippet": {
         "publishedAt": "2026-12-07T08:37:42Z",
@@ -424,14 +514,14 @@
       },
       "statistics": {
         "viewCount": "9",
-        "likeCount": "2",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "K1ihA4FxR74NoJHy-e1o458rPig",
+      "etag": "MuH07wh9-pXfu0UyDP-jFje8ToQ",
       "id": "oD_5gpfhFpo",
       "snippet": {
         "publishedAt": "2026-12-07T07:09:34Z",
@@ -506,7 +596,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "100",
+        "viewCount": "101",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -520,7 +610,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jvWx6dfUAMBYOqZ3YFbHFAs0pkI",
+      "etag": "ORA40VgqU3ThobcKA1ngWnWOA8M",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -596,7 +686,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "74",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1734,7 +1824,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4Bi19fGSaCUR_DqsKDZag6IZwFE",
+      "etag": "JEJX8qLoFhEY-rJ_f7iuFmBgOos",
       "id": "2xIowcNnaiU",
       "snippet": {
         "publishedAt": "2026-12-02T10:04:28Z",
@@ -1795,7 +1885,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "800",
+        "viewCount": "801",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4514,54 +4604,71 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
+    }
+  ],
+  "replays": [
     {
       "kind": "youtube#video",
-      "etag": "kW3M7X2EjFtS9fXRuUt81DYDreU",
-      "id": "DH4aMnXXsGc",
+      "etag": "SexygPv9VkxDbZufuImYVTSfY-Q",
+      "id": "G8mqf12yAFA",
       "snippet": {
-        "publishedAt": "2026-11-21T10:14:45Z",
+        "publishedAt": "2026-12-08T18:59:14Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "I CLIMBED THE HAYBAIL!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-        "description": "Whiskers didn't seem impressed...",
+        "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/DH4aMnXXsGc/default.jpg",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg?v=6b1853a0",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/DH4aMnXXsGc/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/DH4aMnXXsGc/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg?v=6b1853a0",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/DH4aMnXXsGc/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg?v=6b1853a0",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/DH4aMnXXsGc/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg?v=6b1853a0",
             "width": 1280,
             "height": 720
           }
         },
         "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
         "categoryId": "20",
         "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
+        "defaultLanguage": "en-GB",
         "localized": {
-          "title": "I CLIMBED THE HAYBAIL!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-          "description": "Whiskers didn't seem impressed..."
-        }
+          "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT37S",
+        "duration": "PT3H13M22S",
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
@@ -4570,7 +4677,7 @@
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "processed",
+        "uploadStatus": "uploaded",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -4578,17 +4685,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "118",
-        "likeCount": "2",
+        "viewCount": "30",
+        "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "1"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-08T18:59:27Z",
+        "actualEndTime": "2026-12-08T22:12:48Z",
+        "scheduledStartTime": "2026-12-08T18:59:13Z",
+        "scheduledEndTime": "2026-12-08T22:21:21Z"
       }
-    }
-  ],
-  "replays": [
+    },
     {
       "kind": "youtube#video",
-      "etag": "rMvSSIYG4k_CywMKjakGs10_rM4",
+      "etag": "31ZeX1aFY_ThLN0XidolLxaonJQ",
       "id": "150o_tOZtDw",
       "snippet": {
         "publishedAt": "2026-12-07T22:38:45Z",
@@ -4664,7 +4775,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "69",
+        "viewCount": "72",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4678,7 +4789,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jvWx6dfUAMBYOqZ3YFbHFAs0pkI",
+      "etag": "ORA40VgqU3ThobcKA1ngWnWOA8M",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -4754,7 +4865,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "74",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4768,7 +4879,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "K1ihA4FxR74NoJHy-e1o458rPig",
+      "etag": "MuH07wh9-pXfu0UyDP-jFje8ToQ",
       "id": "oD_5gpfhFpo",
       "snippet": {
         "publishedAt": "2026-12-07T07:09:34Z",
@@ -4843,7 +4954,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "100",
+        "viewCount": "101",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5037,101 +5148,28 @@
         "scheduledStartTime": "2026-12-04T16:59:37Z",
         "scheduledEndTime": "2026-12-04T19:21:44Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "ZR5dFuqmrNy4-68V2WhDySUP2RU",
-      "id": "wag9-qZWdOs",
-      "snippet": {
-        "publishedAt": "2026-12-03T22:54:27Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SOME CHALLENGES TAKE AGES!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "SOME CHALLENGES TAKE AGES!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT2H39S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "72",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-03T20:10:54Z",
-        "actualEndTime": "2026-12-03T22:11:30Z",
-        "scheduledStartTime": "2026-12-03T20:10:41Z",
-        "scheduledEndTime": "2026-12-03T22:32:49Z"
-      }
     }
   ],
   "live": null,
   "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "G8mqf12yAFA",
+      "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+      "label": "YouTube",
+      "publishedAt": "2026-12-08T18:59:14Z",
+      "startedAt": "2026-12-08T18:59:27Z",
+      "endedAt": "2026-12-08T22:12:48Z",
+      "scheduledAt": "2026-12-08T18:59:13Z",
+      "duration": "PT3H13M22S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+      "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
+      "views": "30",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "UNGbS-xjVBE",
       "title": "HOW WAS THAT A FOUL!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
@@ -5145,7 +5183,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/UNGbS-xjVBE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UNGbS-xjVBE",
-      "views": "12",
+      "views": "55",
       "live": false,
       "wasLive": false
     },
@@ -5162,7 +5200,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/JKfN3HKApnQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JKfN3HKApnQ",
-      "views": "0",
+      "views": "23",
       "live": false,
       "wasLive": false
     },
@@ -5179,7 +5217,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
-      "views": "69",
+      "views": "72",
       "live": false,
       "wasLive": true
     },
@@ -5196,7 +5234,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/h-DXGgOGlYA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=h-DXGgOGlYA",
-      "views": "39",
+      "views": "41",
       "live": false,
       "wasLive": false
     },
@@ -5230,7 +5268,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "100",
+      "views": "101",
       "live": false,
       "wasLive": true
     },
@@ -5247,7 +5285,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "74",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -5519,7 +5557,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/2xIowcNnaiU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2xIowcNnaiU",
-      "views": "800",
+      "views": "801",
       "live": false,
       "wasLive": false
     },
@@ -6134,26 +6172,26 @@
       "views": "601",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "DH4aMnXXsGc",
-      "title": "I CLIMBED THE HAYBAIL!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-      "label": "YouTube",
-      "publishedAt": "2026-11-21T10:14:45Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT37S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/DH4aMnXXsGc/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=DH4aMnXXsGc",
-      "views": "118",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
+    {
+      "id": "G8mqf12yAFA",
+      "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+      "label": "Livestream",
+      "publishedAt": "2026-12-08T18:59:14Z",
+      "startedAt": "2026-12-08T18:59:27Z",
+      "endedAt": "2026-12-08T22:12:48Z",
+      "scheduledAt": "2026-12-08T18:59:13Z",
+      "duration": "PT3H13M22S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+      "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
+      "views": "30",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "150o_tOZtDw",
       "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
@@ -6167,7 +6205,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
-      "views": "69",
+      "views": "72",
       "live": false,
       "wasLive": true
     },
@@ -6184,7 +6222,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "74",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -6201,7 +6239,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "100",
+      "views": "101",
       "live": false,
       "wasLive": true
     },
@@ -6236,29 +6274,29 @@
       "thumbnail": "https://i.ytimg.com/vi/dys_qXgsJOU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dys_qXgsJOU",
       "views": "60",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "wag9-qZWdOs",
-      "title": "SOME CHALLENGES TAKE AGES!?! | Dead By Daylight",
-      "label": "Livestream",
-      "publishedAt": "2026-12-03T22:54:27Z",
-      "startedAt": "2026-12-03T20:10:54Z",
-      "endedAt": "2026-12-03T22:11:30Z",
-      "scheduledAt": "2026-12-03T20:10:41Z",
-      "duration": "PT2H39S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "72",
       "live": false,
       "wasLive": true
     }
   ],
   "latestReplays": [
     {
+      "id": "G8mqf12yAFA",
+      "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+      "label": "Replay",
+      "publishedAt": "2026-12-08T18:59:14Z",
+      "startedAt": "2026-12-08T18:59:27Z",
+      "endedAt": "2026-12-08T22:12:48Z",
+      "scheduledAt": "2026-12-08T18:59:13Z",
+      "duration": "PT3H13M22S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+      "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
+      "views": "30",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "150o_tOZtDw",
       "title": "HOW DO I HAVE 1000 HOURS ON THIS GAME!?! | Dead By Daylight",
       "label": "Replay",
@@ -6271,7 +6309,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
-      "views": "69",
+      "views": "72",
       "live": false,
       "wasLive": true
     },
@@ -6288,7 +6326,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "74",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -6305,7 +6343,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "100",
+      "views": "101",
       "live": false,
       "wasLive": true
     },
@@ -6340,23 +6378,6 @@
       "thumbnail": "https://i.ytimg.com/vi/dys_qXgsJOU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dys_qXgsJOU",
       "views": "60",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "wag9-qZWdOs",
-      "title": "SOME CHALLENGES TAKE AGES!?! | Dead By Daylight",
-      "label": "Replay",
-      "publishedAt": "2026-12-03T22:54:27Z",
-      "startedAt": "2026-12-03T20:10:54Z",
-      "endedAt": "2026-12-03T22:11:30Z",
-      "scheduledAt": "2026-12-03T20:10:41Z",
-      "duration": "PT2H39S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "72",
       "live": false,
       "wasLive": true
     }
@@ -6364,8 +6385,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-08T10:55:33.413Z",
-    "expiresAt": "2026-12-08T11:40:33.413Z",
+    "checkedAt": "2026-12-08T22:24:00.661Z",
+    "expiresAt": "2026-12-08T23:09:00.661Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6376,7 +6397,97 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "a8Eo9cE5VJWjkeRbII_F9mf5WG4",
+      "etag": "SexygPv9VkxDbZufuImYVTSfY-Q",
+      "id": "G8mqf12yAFA",
+      "snippet": {
+        "publishedAt": "2026-12-08T18:59:14Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg?v=6b1853a0",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg?v=6b1853a0",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg?v=6b1853a0",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg?v=6b1853a0",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H13M22S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "30",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "1"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-08T18:59:27Z",
+        "actualEndTime": "2026-12-08T22:12:48Z",
+        "scheduledStartTime": "2026-12-08T18:59:13Z",
+        "scheduledEndTime": "2026-12-08T22:21:21Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "ns3wyJF48JCFPsrcbUHpX8fQBoc",
       "id": "UNGbS-xjVBE",
       "snippet": {
         "publishedAt": "2026-12-08T10:30:29Z",
@@ -6438,7 +6549,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "12",
+        "viewCount": "55",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6446,7 +6557,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "WJlYH8QDQW4B9vpbYgBIXHifi8o",
+      "etag": "k7Ms6ut5G4Y8VSddcS9bz3-jP6Q",
       "id": "JKfN3HKApnQ",
       "snippet": {
         "publishedAt": "2026-12-08T10:28:58Z",
@@ -6508,15 +6619,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "23",
+        "likeCount": "1",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "rMvSSIYG4k_CywMKjakGs10_rM4",
+      "etag": "31ZeX1aFY_ThLN0XidolLxaonJQ",
       "id": "150o_tOZtDw",
       "snippet": {
         "publishedAt": "2026-12-07T22:38:45Z",
@@ -6592,7 +6703,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "69",
+        "viewCount": "72",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6606,7 +6717,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TuKyFagTgAqc1OVdJfsxh2wrjnM",
+      "etag": "Tkr0OpkdxD9YTIIp-wTIKbeQdPI",
       "id": "h-DXGgOGlYA",
       "snippet": {
         "publishedAt": "2026-12-07T08:39:21Z",
@@ -6668,7 +6779,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "39",
+        "viewCount": "41",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6676,7 +6787,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FyvNoScq2cks2XyzRGGbN7Uhyyg",
+      "etag": "jPqm6j9NbrH9cIPtRqnqBGANDlw",
       "id": "YZH-pBPNJaU",
       "snippet": {
         "publishedAt": "2026-12-07T08:37:42Z",
@@ -6739,14 +6850,14 @@
       },
       "statistics": {
         "viewCount": "9",
-        "likeCount": "2",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "K1ihA4FxR74NoJHy-e1o458rPig",
+      "etag": "MuH07wh9-pXfu0UyDP-jFje8ToQ",
       "id": "oD_5gpfhFpo",
       "snippet": {
         "publishedAt": "2026-12-07T07:09:34Z",
@@ -6821,7 +6932,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "100",
+        "viewCount": "101",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6835,7 +6946,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jvWx6dfUAMBYOqZ3YFbHFAs0pkI",
+      "etag": "ORA40VgqU3ThobcKA1ngWnWOA8M",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -6911,7 +7022,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "74",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8049,7 +8160,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4Bi19fGSaCUR_DqsKDZag6IZwFE",
+      "etag": "JEJX8qLoFhEY-rJ_f7iuFmBgOos",
       "id": "2xIowcNnaiU",
       "snippet": {
         "publishedAt": "2026-12-02T10:04:28Z",
@@ -8110,7 +8221,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "800",
+        "viewCount": "801",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -10991,7 +11102,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FUdbZdwe0xuFu35KDDCtafjI8YM",
+      "etag": "QE8gzs-VF2qwZuyQ3JfeTgEk-B8",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -11052,7 +11163,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "162",
+        "viewCount": "167",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -12653,7 +12764,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7M0Vj7BtdOmPfOs8hGQO_QXpCiA",
+      "etag": "_2QV5mytTTnYElRH-4JpJ_K1suA",
       "id": "SbCFAXODENY",
       "snippet": {
         "publishedAt": "2026-11-14T10:08:46Z",
@@ -12714,7 +12825,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "917",
+        "viewCount": "918",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -13476,7 +13587,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "B6rLLZl2J9oWLkVx7OiwrOROkBY",
+      "etag": "BOZWFeWGREVOIYmcJzCInv3cKm0",
       "id": "5M18LGIUcOU",
       "snippet": {
         "publishedAt": "2026-11-11T22:44:09Z",
@@ -13552,7 +13663,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "154",
+        "viewCount": "155",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -16756,7 +16867,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "twRbA9s-CpOi_P8kFE0_utaciyY",
+      "etag": "amxQYQ4IfMDAXMsfta1Laj1ZnUI",
       "id": "Xsg6IWZjy2Q",
       "snippet": {
         "publishedAt": "2026-10-31T08:11:19Z",
@@ -17074,7 +17185,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qYlOEFingtcpLtxYRujuBksJYso",
+      "etag": "n6XYCXRLXCCsRLafU4szXm6Njm8",
       "id": "14xdUHpQC8E",
       "snippet": {
         "publishedAt": "2026-10-30T10:17:59Z",
@@ -17115,7 +17226,8 @@
         "localized": {
           "title": "THE RIVALRY IS OVER!?! | (FC27 PLAYER CAREER EPISODE 5)",
           "description": "What's good everyone, it's your boy thedocrot, and THE RIVALRY IS OVER!?!\n\nBut who is going to win it?\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT23M43S",
@@ -17665,75 +17777,6 @@
         "favoriteCount": "0",
         "commentCount": "2"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "BccQWieDw7Grvtf1BOGeR2zSACw",
-      "id": "RRL9XAqpri4",
-      "snippet": {
-        "publishedAt": "2026-10-28T10:19:16Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "DBD HAD QUITE THE UPDATE!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-        "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/RRL9XAqpri4/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/RRL9XAqpri4/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/RRL9XAqpri4/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/RRL9XAqpri4/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/RRL9XAqpri4/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "DBD HAD QUITE THE UPDATE!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-          "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT15M51S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "512",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -17742,21 +17785,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T10:55:33.413Z"
+      "updatedAt": "2026-12-08T22:24:00.661Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T10:55:33.413Z"
+      "updatedAt": "2026-12-08T22:24:00.661Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T10:55:33.413Z"
+      "updatedAt": "2026-12-08T22:24:00.661Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-08T10:55:33.413Z",
-    "evaluatedAt": "2026-12-08T10:55:36.113Z"
+    "observedAt": "2026-12-08T22:24:00.661Z",
+    "evaluatedAt": "2026-12-08T22:24:02.977Z"
   }
 }

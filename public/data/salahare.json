@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-08T22:24:15.290Z",
+  "updatedAt": "2026-12-09T07:10:51.356Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-08T22:24:15.290Z",
-    "expiresAt": "2026-12-08T23:09:15.290Z",
+    "checkedAt": "2026-12-09T07:10:51.356Z",
+    "expiresAt": "2026-12-09T07:55:51.356Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -4523,7 +4523,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "seXL5mToyIqYqK5x3dghc-7f9Xo",
+      "etag": "YjWzweLDCluIuoU21F75f4FIDmo",
       "id": "3YT1Iykw-LY",
       "snippet": {
         "publishedAt": "2019-04-09T04:31:49Z",
@@ -4582,8 +4582,7 @@
         "localized": {
           "title": "DRAWCAST - 1st of the Worst | A Drawing Podcast | w/ @JDsBittersweetart |",
           "description": "Join JD and Sal as we talk about anime and games while we draw! -- Watch live at https://www.twitch.tv/salaharedrawstoo"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1H8M35S",
@@ -5096,7 +5095,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "1QCv0IoEx3No_0ps0ep0dEs1tvY",
+      "etag": "pcTzT6FZsgb0qTVP5moWXLEWLZU",
       "id": "OdXs7vwdY3I",
       "snippet": {
         "publishedAt": "2015-02-18T08:35:43Z",
@@ -5981,7 +5980,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5TXzItk6xTYBwrZKjzPXdbnnJkI",
+      "etag": "-poN7DGM5EGQKnCH--r0JSUnvhw",
       "id": "ZztZtb1OSBs",
       "snippet": {
         "publishedAt": "2012-04-25T09:55:55Z",
@@ -6031,7 +6030,8 @@
         "localized": {
           "title": "New Webcam and Personal Update!",
           "description": "Hello! Salahare aka Czarina putting up a preliminary vid to test out my new webcam and give my family a chance to see my face. In the coming months I'm planning on finishing up old pictures that were put aside because of college studies as well as personal updates and more independant animations I'll be making!\n\nWhile this is mainly a shout out for my family and friends I also want to thank you watchers for not unwatching me by now even though this account has been mainly inactive. Be prepared for a lot more art related things in the future!"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2M46S",
@@ -6206,7 +6206,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Ozg7Z9QUMxyBZwT4uBVibLsoZek",
+      "etag": "nzC3sPG07ndO4w1rdCaCRQdEzc0",
       "id": "sOT-MldmX-U",
       "snippet": {
         "publishedAt": "2009-10-06T07:16:13Z",
@@ -6244,8 +6244,7 @@
         "localized": {
           "title": "Prince FLELE test",
           "description": "..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1M28S",
@@ -6434,21 +6433,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T22:24:15.290Z"
+      "updatedAt": "2026-12-09T07:10:51.356Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T22:24:15.290Z"
+      "updatedAt": "2026-12-09T07:10:51.356Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T22:24:15.290Z"
+      "updatedAt": "2026-12-09T07:10:51.356Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-08T22:24:15.290Z",
-    "evaluatedAt": "2026-12-08T22:24:15.994Z"
+    "observedAt": "2026-12-09T07:10:51.356Z",
+    "evaluatedAt": "2026-12-09T07:10:52.052Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-08T22:24:00.661Z",
+  "updatedAt": "2026-12-09T07:10:36.741Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "dtng_tNHk6DW-ou29YbqEGcYbrk",
+    "etag": "EyqCkLO6sH9gvLf6FtlXaR9T_PA",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1227677",
+      "viewCount": "1227821",
       "subscriberCount": "742",
       "hiddenSubscriberCount": false,
-      "videoCount": "3099"
+      "videoCount": "3100"
     },
     "brandingSettings": {
       "channel": {
@@ -61,36 +61,36 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "SexygPv9VkxDbZufuImYVTSfY-Q",
+      "etag": "WrUSQ-5FU_E-HnRczGXxmnnuBi8",
       "id": "G8mqf12yAFA",
       "snippet": {
-        "publishedAt": "2026-12-08T18:59:14Z",
+        "publishedAt": "2026-12-08T22:26:41Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -129,7 +129,7 @@
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -137,10 +137,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "30",
+        "viewCount": "52",
         "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-08T18:59:27Z",
@@ -151,7 +151,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ns3wyJF48JCFPsrcbUHpX8fQBoc",
+      "etag": "SrKsZ4ISIjEZ_c6GiVRAl2pBQMQ",
       "id": "UNGbS-xjVBE",
       "snippet": {
         "publishedAt": "2026-12-08T10:30:29Z",
@@ -213,15 +213,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "55",
+        "viewCount": "62",
         "likeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "k7Ms6ut5G4Y8VSddcS9bz3-jP6Q",
+      "etag": "YaKcs-yRJSnC-x89tJ8I8GaqxKY",
       "id": "JKfN3HKApnQ",
       "snippet": {
         "publishedAt": "2026-12-08T10:28:58Z",
@@ -283,7 +283,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "23",
+        "viewCount": "24",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -291,7 +291,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "31ZeX1aFY_ThLN0XidolLxaonJQ",
+      "etag": "VZp__ZXs76dDhjf7N_Ors5m9Bnw",
       "id": "150o_tOZtDw",
       "snippet": {
         "publishedAt": "2026-12-07T22:38:45Z",
@@ -367,7 +367,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -381,7 +381,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Tkr0OpkdxD9YTIIp-wTIKbeQdPI",
+      "etag": "tLOxp0q8mC6B2lQ0ClexxhjSacc",
       "id": "h-DXGgOGlYA",
       "snippet": {
         "publishedAt": "2026-12-07T08:39:21Z",
@@ -443,7 +443,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "41",
+        "viewCount": "44",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -521,7 +521,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MuH07wh9-pXfu0UyDP-jFje8ToQ",
+      "etag": "u3p6iC8Up3t7s7d_yReP5GtVAGA",
       "id": "oD_5gpfhFpo",
       "snippet": {
         "publishedAt": "2026-12-07T07:09:34Z",
@@ -596,7 +596,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "101",
+        "viewCount": "102",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -610,7 +610,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ORA40VgqU3ThobcKA1ngWnWOA8M",
+      "etag": "0J81y1Qb-mnLKTH0OPNr1CMqGOc",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -686,7 +686,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "78",
+        "viewCount": "79",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -700,7 +700,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "bod-iu5hJXJ_XHvYIxgbZfoHomQ",
+      "etag": "rPkqD3I1jko_G2QtgHuBTRwrVeE",
       "id": "gT840uFF-KE",
       "snippet": {
         "publishedAt": "2026-12-06T10:37:18Z",
@@ -741,8 +741,7 @@
         "localized": {
           "title": "WHY DID HE SLOW DOWN!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
           "description": "Thankfully we were cooking anyway..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT51S",
@@ -770,7 +769,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7zzRK_P7Na-cygK-ta9BS97K_pw",
+      "etag": "GxY2ntxYnjKAm921LKnfbZnnnWQ",
       "id": "KB4Ct3PJN5I",
       "snippet": {
         "publishedAt": "2026-12-06T10:33:19Z",
@@ -811,8 +810,7 @@
         "localized": {
           "title": "WHAT EVEN IS THAT!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "It was throwing!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT46S",
@@ -1161,7 +1159,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "uzNcjY9Y0Cvn1nNq3QpvttaZzxg",
+      "etag": "bsZoTfaUS4ijoYLtHzjhc9uAcUA",
       "id": "RyCQwf_oa0k",
       "snippet": {
         "publishedAt": "2026-12-04T10:59:36Z",
@@ -1222,7 +1220,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "404",
+        "viewCount": "405",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1230,7 +1228,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GlVfnFs7Wj2R8F5XPY384R7VwqI",
+      "etag": "YajadsF2BvzpF0ueCm4iiPn8ivY",
       "id": "yd5Jd-N_4XA",
       "snippet": {
         "publishedAt": "2026-12-04T10:01:25Z",
@@ -4609,36 +4607,36 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "SexygPv9VkxDbZufuImYVTSfY-Q",
+      "etag": "WrUSQ-5FU_E-HnRczGXxmnnuBi8",
       "id": "G8mqf12yAFA",
       "snippet": {
-        "publishedAt": "2026-12-08T18:59:14Z",
+        "publishedAt": "2026-12-08T22:26:41Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -4677,7 +4675,7 @@
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -4685,10 +4683,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "30",
+        "viewCount": "52",
         "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-08T18:59:27Z",
@@ -4699,7 +4697,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "31ZeX1aFY_ThLN0XidolLxaonJQ",
+      "etag": "VZp__ZXs76dDhjf7N_Ors5m9Bnw",
       "id": "150o_tOZtDw",
       "snippet": {
         "publishedAt": "2026-12-07T22:38:45Z",
@@ -4775,7 +4773,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4789,7 +4787,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ORA40VgqU3ThobcKA1ngWnWOA8M",
+      "etag": "0J81y1Qb-mnLKTH0OPNr1CMqGOc",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -4865,7 +4863,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "78",
+        "viewCount": "79",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4879,7 +4877,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MuH07wh9-pXfu0UyDP-jFje8ToQ",
+      "etag": "u3p6iC8Up3t7s7d_yReP5GtVAGA",
       "id": "oD_5gpfhFpo",
       "snippet": {
         "publishedAt": "2026-12-07T07:09:34Z",
@@ -4954,7 +4952,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "101",
+        "viewCount": "102",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5157,16 +5155,16 @@
       "id": "G8mqf12yAFA",
       "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
       "label": "YouTube",
-      "publishedAt": "2026-12-08T18:59:14Z",
+      "publishedAt": "2026-12-08T22:26:41Z",
       "startedAt": "2026-12-08T18:59:27Z",
       "endedAt": "2026-12-08T22:12:48Z",
       "scheduledAt": "2026-12-08T18:59:13Z",
       "duration": "PT3H13M22S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
-      "views": "30",
+      "views": "52",
       "live": false,
       "wasLive": true
     },
@@ -5183,7 +5181,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/UNGbS-xjVBE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UNGbS-xjVBE",
-      "views": "55",
+      "views": "62",
       "live": false,
       "wasLive": false
     },
@@ -5200,7 +5198,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/JKfN3HKApnQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=JKfN3HKApnQ",
-      "views": "23",
+      "views": "24",
       "live": false,
       "wasLive": false
     },
@@ -5217,7 +5215,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
-      "views": "72",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -5234,7 +5232,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/h-DXGgOGlYA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=h-DXGgOGlYA",
-      "views": "41",
+      "views": "44",
       "live": false,
       "wasLive": false
     },
@@ -5268,7 +5266,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "101",
+      "views": "102",
       "live": false,
       "wasLive": true
     },
@@ -5285,7 +5283,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "78",
+      "views": "79",
       "live": false,
       "wasLive": true
     },
@@ -5404,7 +5402,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/RyCQwf_oa0k/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=RyCQwf_oa0k",
-      "views": "404",
+      "views": "405",
       "live": false,
       "wasLive": false
     },
@@ -6179,16 +6177,16 @@
       "id": "G8mqf12yAFA",
       "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
       "label": "Livestream",
-      "publishedAt": "2026-12-08T18:59:14Z",
+      "publishedAt": "2026-12-08T22:26:41Z",
       "startedAt": "2026-12-08T18:59:27Z",
       "endedAt": "2026-12-08T22:12:48Z",
       "scheduledAt": "2026-12-08T18:59:13Z",
       "duration": "PT3H13M22S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
-      "views": "30",
+      "views": "52",
       "live": false,
       "wasLive": true
     },
@@ -6205,7 +6203,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
-      "views": "72",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -6222,7 +6220,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "78",
+      "views": "79",
       "live": false,
       "wasLive": true
     },
@@ -6239,7 +6237,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "101",
+      "views": "102",
       "live": false,
       "wasLive": true
     },
@@ -6283,16 +6281,16 @@
       "id": "G8mqf12yAFA",
       "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
       "label": "Replay",
-      "publishedAt": "2026-12-08T18:59:14Z",
+      "publishedAt": "2026-12-08T22:26:41Z",
       "startedAt": "2026-12-08T18:59:27Z",
       "endedAt": "2026-12-08T22:12:48Z",
       "scheduledAt": "2026-12-08T18:59:13Z",
       "duration": "PT3H13M22S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+      "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
-      "views": "30",
+      "views": "52",
       "live": false,
       "wasLive": true
     },
@@ -6309,7 +6307,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/150o_tOZtDw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=150o_tOZtDw",
-      "views": "72",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -6326,7 +6324,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "78",
+      "views": "79",
       "live": false,
       "wasLive": true
     },
@@ -6343,7 +6341,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "101",
+      "views": "102",
       "live": false,
       "wasLive": true
     },
@@ -6385,8 +6383,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-08T22:24:00.661Z",
-    "expiresAt": "2026-12-08T23:09:00.661Z",
+    "checkedAt": "2026-12-09T07:10:36.741Z",
+    "expiresAt": "2026-12-09T07:55:36.741Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6397,36 +6395,36 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "SexygPv9VkxDbZufuImYVTSfY-Q",
+      "etag": "WrUSQ-5FU_E-HnRczGXxmnnuBi8",
       "id": "G8mqf12yAFA",
       "snippet": {
-        "publishedAt": "2026-12-08T18:59:14Z",
+        "publishedAt": "2026-12-08T22:26:41Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "BONE CHILL IS BACK!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg?v=6b1853a0",
+            "url": "https://i.ytimg.com/vi/G8mqf12yAFA/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -6465,7 +6463,7 @@
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -6473,10 +6471,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "30",
+        "viewCount": "52",
         "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-08T18:59:27Z",
@@ -6487,7 +6485,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ns3wyJF48JCFPsrcbUHpX8fQBoc",
+      "etag": "SrKsZ4ISIjEZ_c6GiVRAl2pBQMQ",
       "id": "UNGbS-xjVBE",
       "snippet": {
         "publishedAt": "2026-12-08T10:30:29Z",
@@ -6549,15 +6547,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "55",
+        "viewCount": "62",
         "likeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "k7Ms6ut5G4Y8VSddcS9bz3-jP6Q",
+      "etag": "YaKcs-yRJSnC-x89tJ8I8GaqxKY",
       "id": "JKfN3HKApnQ",
       "snippet": {
         "publishedAt": "2026-12-08T10:28:58Z",
@@ -6619,7 +6617,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "23",
+        "viewCount": "24",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -6627,7 +6625,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "31ZeX1aFY_ThLN0XidolLxaonJQ",
+      "etag": "VZp__ZXs76dDhjf7N_Ors5m9Bnw",
       "id": "150o_tOZtDw",
       "snippet": {
         "publishedAt": "2026-12-07T22:38:45Z",
@@ -6703,7 +6701,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "78",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6717,7 +6715,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Tkr0OpkdxD9YTIIp-wTIKbeQdPI",
+      "etag": "tLOxp0q8mC6B2lQ0ClexxhjSacc",
       "id": "h-DXGgOGlYA",
       "snippet": {
         "publishedAt": "2026-12-07T08:39:21Z",
@@ -6779,7 +6777,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "41",
+        "viewCount": "44",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6857,7 +6855,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MuH07wh9-pXfu0UyDP-jFje8ToQ",
+      "etag": "u3p6iC8Up3t7s7d_yReP5GtVAGA",
       "id": "oD_5gpfhFpo",
       "snippet": {
         "publishedAt": "2026-12-07T07:09:34Z",
@@ -6932,7 +6930,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "101",
+        "viewCount": "102",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6946,7 +6944,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ORA40VgqU3ThobcKA1ngWnWOA8M",
+      "etag": "0J81y1Qb-mnLKTH0OPNr1CMqGOc",
       "id": "qrqPOHuxJLA",
       "snippet": {
         "publishedAt": "2026-12-06T22:23:19Z",
@@ -7022,7 +7020,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "78",
+        "viewCount": "79",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7036,7 +7034,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "bod-iu5hJXJ_XHvYIxgbZfoHomQ",
+      "etag": "rPkqD3I1jko_G2QtgHuBTRwrVeE",
       "id": "gT840uFF-KE",
       "snippet": {
         "publishedAt": "2026-12-06T10:37:18Z",
@@ -7077,8 +7075,7 @@
         "localized": {
           "title": "WHY DID HE SLOW DOWN!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
           "description": "Thankfully we were cooking anyway..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT51S",
@@ -7106,7 +7103,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7zzRK_P7Na-cygK-ta9BS97K_pw",
+      "etag": "GxY2ntxYnjKAm921LKnfbZnnnWQ",
       "id": "KB4Ct3PJN5I",
       "snippet": {
         "publishedAt": "2026-12-06T10:33:19Z",
@@ -7147,8 +7144,7 @@
         "localized": {
           "title": "WHAT EVEN IS THAT!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "It was throwing!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT46S",
@@ -7497,7 +7493,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "uzNcjY9Y0Cvn1nNq3QpvttaZzxg",
+      "etag": "bsZoTfaUS4ijoYLtHzjhc9uAcUA",
       "id": "RyCQwf_oa0k",
       "snippet": {
         "publishedAt": "2026-12-04T10:59:36Z",
@@ -7558,7 +7554,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "404",
+        "viewCount": "405",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7566,7 +7562,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GlVfnFs7Wj2R8F5XPY384R7VwqI",
+      "etag": "YajadsF2BvzpF0ueCm4iiPn8ivY",
       "id": "yd5Jd-N_4XA",
       "snippet": {
         "publishedAt": "2026-12-04T10:01:25Z",
@@ -11102,7 +11098,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QE8gzs-VF2qwZuyQ3JfeTgEk-B8",
+      "etag": "CodGufLL2xKfH34OkPIwLgnBX4Q",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -11163,7 +11159,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "167",
+        "viewCount": "168",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -14657,7 +14653,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QmUdAc6ZCoE0dn7tz_ri7S1WJ2I",
+      "etag": "DJfQQQVSQ-cZp9Nl036AgN6tWoo",
       "id": "hAv3VtESwNc",
       "snippet": {
         "publishedAt": "2026-11-07T10:31:48Z",
@@ -14726,7 +14722,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8Ng5zuNGDzWwNp3GISfS7jGpClk",
+      "etag": "BoeMEqjhkLPvYYgpQVfPKPRICYQ",
       "id": "icMsLta37Cc",
       "snippet": {
         "publishedAt": "2026-11-07T10:28:08Z",
@@ -14795,7 +14791,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ro1obY7g_FtenFWh9eO6qLPGzfA",
+      "etag": "CT9g3MLLP2ss8O-3ASdO5rMkP6s",
       "id": "N8qNQeXnyR0",
       "snippet": {
         "publishedAt": "2026-11-06T19:02:28Z",
@@ -17785,21 +17781,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T22:24:00.661Z"
+      "updatedAt": "2026-12-09T07:10:36.741Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T22:24:00.661Z"
+      "updatedAt": "2026-12-09T07:10:36.741Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-08T22:24:00.661Z"
+      "updatedAt": "2026-12-09T07:10:36.741Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-08T22:24:00.661Z",
-    "evaluatedAt": "2026-12-08T22:24:02.977Z"
+    "observedAt": "2026-12-09T07:10:36.741Z",
+    "evaluatedAt": "2026-12-09T07:10:40.218Z"
   }
 }

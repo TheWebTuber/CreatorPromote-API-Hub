@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-09T22:27:07.488Z",
+  "updatedAt": "2026-12-10T10:50:46.876Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-09T22:27:07.488Z",
-    "expiresAt": "2026-12-09T23:12:07.488Z",
+    "checkedAt": "2026-12-10T10:50:46.876Z",
+    "expiresAt": "2026-12-10T11:35:46.876Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -5501,7 +5501,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TrlX1TEhuvtqt7Y6pordiheUVm8",
+      "etag": "xuMbSZn3Ny_S4CBEo2tkJ68V2cA",
       "id": "BCpSfqmWslA",
       "snippet": {
         "publishedAt": "2013-02-17T08:21:49Z",
@@ -5562,7 +5562,8 @@
         "localized": {
           "title": "Timelapse of 2/14/2013 livestream",
           "description": "Here is a sped up version of me drawing on livestream during Valentine's night.\n\nI worked on a quick comic for http://kowai2kawaii.tumblr.com/ in preperation for Animeland Wasabi this year. I'll be in Artist Alley with crystalblackrose of http://chibizodiacs.tumblr.com/ !!!\n\nPrograms Used:\nLivestream Procaster\nMyPaint\nGIMP\nMS Paint"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT5M1S",
@@ -6433,21 +6434,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:07.488Z"
+      "updatedAt": "2026-12-10T10:50:46.876Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:07.488Z"
+      "updatedAt": "2026-12-10T10:50:46.876Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:07.488Z"
+      "updatedAt": "2026-12-10T10:50:46.876Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-09T22:27:07.488Z",
-    "evaluatedAt": "2026-12-09T22:27:08.191Z"
+    "observedAt": "2026-12-10T10:50:46.876Z",
+    "evaluatedAt": "2026-12-10T10:50:47.447Z"
   }
 }

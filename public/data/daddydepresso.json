@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "daddydepresso",
   "label": "Daddy Depresso",
-  "updatedAt": "2026-12-09T22:27:00.281Z",
+  "updatedAt": "2026-12-10T10:50:40.682Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -957,12 +957,30 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-09T22:27:00.281Z",
-    "expiresAt": "2026-12-09T23:12:00.281Z",
+    "checkedAt": "2026-12-10T10:50:40.682Z",
+    "expiresAt": "2026-12-10T11:35:40.682Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
   "collabs": [
+    {
+      "id": "gUG9Oa6mDZc",
+      "title": "New tide :The Storm over Thet-Annath Ep 44",
+      "label": "Player adventures II",
+      "publishedAt": "2026-11-28T05:55:52Z",
+      "startedAt": "2026-11-28T02:09:10Z",
+      "endedAt": "2026-11-28T05:16:54Z",
+      "scheduledAt": "2026-11-28T02:08:47Z",
+      "duration": "PT3H7M53S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/gUG9Oa6mDZc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gUG9Oa6mDZc",
+      "views": "64",
+      "live": false,
+      "wasLive": true,
+      "featured": false
+    },
     {
       "id": "JbUP0EUS3UI",
       "title": "Dappers and Droppers: The Storm over Thet-Annath, Ep 43",
@@ -1013,24 +1031,6 @@
       "thumbnail": "https://i.ytimg.com/vi/M7-bJdEWJfM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=M7-bJdEWJfM",
       "views": "327",
-      "live": false,
-      "wasLive": true,
-      "featured": false
-    },
-    {
-      "id": "xz-754QxOC4",
-      "title": "Incaged Horrors: The storm over Thet-Annath Ep 41",
-      "label": "Player adventures II",
-      "publishedAt": "2026-10-31T05:06:47Z",
-      "startedAt": "2026-10-31T01:00:17Z",
-      "endedAt": "2026-10-31T04:19:23Z",
-      "scheduledAt": "2026-10-31T00:59:50Z",
-      "duration": "PT3H19M10S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/xz-754QxOC4/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xz-754QxOC4",
-      "views": "60",
       "live": false,
       "wasLive": true,
       "featured": false
@@ -2331,7 +2331,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "sCFL8GC_jVhzS1lQ3D7xS-totzM",
+      "etag": "bnOpRE6G3JTk-duBc80pa_0b8vU",
       "id": "3j8C132q2B8",
       "snippet": {
         "publishedAt": "2026-06-16T18:18:14Z",
@@ -4595,7 +4595,7 @@
   "collabSources": {
     "PLdqlxY9kSpe0": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z",
+      "updatedAt": "2026-12-10T10:50:40.682Z",
       "items": [
         {
           "id": "FRVmoksciRg",
@@ -4619,7 +4619,7 @@
     },
     "PL5420N1feOV-FDdE10HxclroHEqg-GqKD": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z",
+      "updatedAt": "2026-12-10T10:50:40.682Z",
       "items": [
         {
           "id": "Q7gZ-ubMTSA",
@@ -5502,12 +5502,30 @@
           "live": false,
           "wasLive": true,
           "featured": false
+        },
+        {
+          "id": "gUG9Oa6mDZc",
+          "title": "New tide :The Storm over Thet-Annath Ep 44",
+          "label": "Player adventures II",
+          "publishedAt": "2026-11-28T05:55:52Z",
+          "startedAt": "2026-11-28T02:09:10Z",
+          "endedAt": "2026-11-28T05:16:54Z",
+          "scheduledAt": "2026-11-28T02:08:47Z",
+          "duration": "PT3H7M53S",
+          "embeddable": true,
+          "upcoming": false,
+          "thumbnail": "https://i.ytimg.com/vi/gUG9Oa6mDZc/mqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=gUG9Oa6mDZc",
+          "views": "64",
+          "live": false,
+          "wasLive": true,
+          "featured": false
         }
       ]
     },
     "PLQOAzzoGRT6s": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z",
+      "updatedAt": "2026-12-10T10:50:40.682Z",
       "items": [
         {
           "id": "TqJk7cQ72e0",
@@ -5786,33 +5804,33 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z"
+      "updatedAt": "2026-12-10T10:50:40.682Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z"
+      "updatedAt": "2026-12-10T10:50:40.682Z"
     },
     "collab:PLdqlxY9kSpe0": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z"
+      "updatedAt": "2026-12-10T10:50:40.682Z"
     },
     "collab:PL5420N1feOV-FDdE10HxclroHEqg-GqKD": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z"
+      "updatedAt": "2026-12-10T10:50:40.682Z"
     },
     "collab:PLQOAzzoGRT6s": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z"
+      "updatedAt": "2026-12-10T10:50:40.682Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-09T22:27:00.281Z"
+      "updatedAt": "2026-12-10T10:50:40.682Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-09T22:27:00.281Z",
-    "evaluatedAt": "2026-12-09T22:27:01.419Z"
+    "observedAt": "2026-12-10T10:50:40.682Z",
+    "evaluatedAt": "2026-12-10T10:50:41.821Z"
   }
 }

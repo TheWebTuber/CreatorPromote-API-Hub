@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-11T04:24:28.140Z",
+  "updatedAt": "2026-12-11T21:27:35.451Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "kcxUiXyyCrn4C0275iwpfw2MXj0",
+    "etag": "PdvisYnWYM2GifDfEdNeW-HddlQ",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,10 +43,10 @@
       }
     },
     "statistics": {
-      "viewCount": "69662",
+      "viewCount": "69667",
       "subscriberCount": "100",
       "hiddenSubscriberCount": false,
-      "videoCount": "211"
+      "videoCount": "212"
     },
     "brandingSettings": {
       "channel": {
@@ -64,31 +64,31 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "nJLOrN3ay8koz2OVP7JxTazQmF4",
+      "etag": "nINGKfE57MAeVfLw9cw2XeXjB6Q",
       "id": "s8RxIuDe0KA",
       "snippet": {
-        "publishedAt": "2026-12-05T05:58:28Z",
+        "publishedAt": "2026-12-11T18:32:53Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
         "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
         "description": "Twitch stream here https://www.twitch.tv/bonakvt",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/default.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/hqdefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/sddefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -109,16 +109,16 @@
         "defaultAudioLanguage": "en"
       },
       "contentDetails": {
-        "duration": "PT47M7S",
+        "duration": "PT47M4S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -126,7 +126,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "3",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -503,31 +503,31 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "nJLOrN3ay8koz2OVP7JxTazQmF4",
+      "etag": "nINGKfE57MAeVfLw9cw2XeXjB6Q",
       "id": "s8RxIuDe0KA",
       "snippet": {
-        "publishedAt": "2026-12-05T05:58:28Z",
+        "publishedAt": "2026-12-11T18:32:53Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
         "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
         "description": "Twitch stream here https://www.twitch.tv/bonakvt",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/default.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/hqdefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/sddefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -548,16 +548,16 @@
         "defaultAudioLanguage": "en"
       },
       "contentDetails": {
-        "duration": "PT47M7S",
+        "duration": "PT47M4S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -565,7 +565,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "3",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -948,16 +948,16 @@
       "id": "s8RxIuDe0KA",
       "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
       "label": "YouTube",
-      "publishedAt": "2026-12-05T05:58:28Z",
+      "publishedAt": "2026-12-11T18:32:53Z",
       "startedAt": "2026-12-11T02:38:55Z",
       "endedAt": "2026-12-11T03:26:03Z",
       "scheduledAt": null,
-      "duration": "PT47M7S",
+      "duration": "PT47M4S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg?v=6b13a804",
+      "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "1",
+      "views": "3",
       "live": false,
       "wasLive": true
     },
@@ -1052,16 +1052,16 @@
       "id": "s8RxIuDe0KA",
       "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
       "label": "Livestream",
-      "publishedAt": "2026-12-05T05:58:28Z",
+      "publishedAt": "2026-12-11T18:32:53Z",
       "startedAt": "2026-12-11T02:38:55Z",
       "endedAt": "2026-12-11T03:26:03Z",
       "scheduledAt": null,
-      "duration": "PT47M7S",
+      "duration": "PT47M4S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg?v=6b13a804",
+      "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "1",
+      "views": "3",
       "live": false,
       "wasLive": true
     },
@@ -1156,16 +1156,16 @@
       "id": "s8RxIuDe0KA",
       "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
       "label": "Replay",
-      "publishedAt": "2026-12-05T05:58:28Z",
+      "publishedAt": "2026-12-11T18:32:53Z",
       "startedAt": "2026-12-11T02:38:55Z",
       "endedAt": "2026-12-11T03:26:03Z",
       "scheduledAt": null,
-      "duration": "PT47M7S",
+      "duration": "PT47M4S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg?v=6b13a804",
+      "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "1",
+      "views": "3",
       "live": false,
       "wasLive": true
     },
@@ -1258,8 +1258,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-11T04:24:28.140Z",
-    "expiresAt": "2026-12-11T05:09:28.140Z",
+    "checkedAt": "2026-12-11T21:27:35.451Z",
+    "expiresAt": "2026-12-11T22:12:35.451Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1270,31 +1270,31 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "nJLOrN3ay8koz2OVP7JxTazQmF4",
+      "etag": "nINGKfE57MAeVfLw9cw2XeXjB6Q",
       "id": "s8RxIuDe0KA",
       "snippet": {
-        "publishedAt": "2026-12-05T05:58:28Z",
+        "publishedAt": "2026-12-11T18:32:53Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
         "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
         "description": "Twitch stream here https://www.twitch.tv/bonakvt",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/default.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/hqdefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/sddefault.jpg?v=6b13a804",
+            "url": "https://i.ytimg.com/vi/s8RxIuDe0KA/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -1315,16 +1315,16 @@
         "defaultAudioLanguage": "en"
       },
       "contentDetails": {
-        "duration": "PT47M7S",
+        "duration": "PT47M4S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -1332,7 +1332,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "3",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8571,21 +8571,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:28.140Z"
+      "updatedAt": "2026-12-11T21:27:35.451Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:28.140Z"
+      "updatedAt": "2026-12-11T21:27:35.451Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:28.140Z"
+      "updatedAt": "2026-12-11T21:27:35.451Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-11T04:24:28.140Z",
-    "evaluatedAt": "2026-12-11T04:24:29.020Z"
+    "observedAt": "2026-12-11T21:27:35.451Z",
+    "evaluatedAt": "2026-12-11T21:27:36.386Z"
   }
 }

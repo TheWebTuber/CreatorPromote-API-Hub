@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "portalmasterofgames",
   "label": "Portal Master Of Games",
-  "updatedAt": "2026-12-11T04:24:32.279Z",
+  "updatedAt": "2026-12-11T21:27:39.689Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "91PWWvFI9pebQFSM20x1a_0PpWc",
+    "etag": "_S-SRY33A3tjzUR3cKulm5loOHE",
     "id": "UCdOJvhjojFe3Z0yKeGEIERA",
     "snippet": {
       "title": "Portal Master Of Games",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "81629",
+      "viewCount": "81637",
       "subscriberCount": "291",
       "hiddenSubscriberCount": false,
       "videoCount": "404"
@@ -65,7 +65,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "o-aEtdXVbe5oMi55nSkD3w4MrfY",
+      "etag": "j63Y4WbOqmHeBIkBUFhX9_eiI5g",
       "id": "RokA0XYpIrM",
       "snippet": {
         "publishedAt": "2026-12-09T09:40:32Z",
@@ -145,7 +145,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "i8Na4AUY7RErnNjWkx-1FJUsLeY",
+      "etag": "vU4gZUmdtcOnUN2Y6BRzAOt9j98",
       "id": "p9BC_ImY4ck",
       "snippet": {
         "publishedAt": "2026-12-09T08:35:18Z",
@@ -520,7 +520,7 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "o-aEtdXVbe5oMi55nSkD3w4MrfY",
+      "etag": "j63Y4WbOqmHeBIkBUFhX9_eiI5g",
       "id": "RokA0XYpIrM",
       "snippet": {
         "publishedAt": "2026-12-09T09:40:32Z",
@@ -600,7 +600,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "i8Na4AUY7RErnNjWkx-1FJUsLeY",
+      "etag": "vU4gZUmdtcOnUN2Y6BRzAOt9j98",
       "id": "p9BC_ImY4ck",
       "snippet": {
         "publishedAt": "2026-12-09T08:35:18Z",
@@ -1308,8 +1308,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-11T04:24:32.279Z",
-    "expiresAt": "2026-12-11T05:09:32.279Z",
+    "checkedAt": "2026-12-11T21:27:39.689Z",
+    "expiresAt": "2026-12-11T22:12:39.689Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1320,7 +1320,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "o-aEtdXVbe5oMi55nSkD3w4MrfY",
+      "etag": "j63Y4WbOqmHeBIkBUFhX9_eiI5g",
       "id": "RokA0XYpIrM",
       "snippet": {
         "publishedAt": "2026-12-09T09:40:32Z",
@@ -1400,7 +1400,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "i8Na4AUY7RErnNjWkx-1FJUsLeY",
+      "etag": "vU4gZUmdtcOnUN2Y6BRzAOt9j98",
       "id": "p9BC_ImY4ck",
       "snippet": {
         "publishedAt": "2026-12-09T08:35:18Z",
@@ -8800,21 +8800,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:32.279Z"
+      "updatedAt": "2026-12-11T21:27:39.689Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:32.279Z"
+      "updatedAt": "2026-12-11T21:27:39.689Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:32.279Z"
+      "updatedAt": "2026-12-11T21:27:39.689Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-11T04:24:32.279Z",
-    "evaluatedAt": "2026-12-11T04:24:33.423Z"
+    "observedAt": "2026-12-11T21:27:39.689Z",
+    "evaluatedAt": "2026-12-11T21:27:40.617Z"
   }
 }

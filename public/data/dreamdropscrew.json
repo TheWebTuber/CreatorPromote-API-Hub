@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-11T04:24:23.426Z",
+  "updatedAt": "2026-12-11T21:27:30.013Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "pZQRuHJwqHWmhHa3UmEnNKzNPWo",
+    "etag": "ujtx_e4UvVcVXAe1sGlUB1WKemY",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "107129",
+      "viewCount": "107220",
       "subscriberCount": "512",
       "hiddenSubscriberCount": false,
-      "videoCount": "904"
+      "videoCount": "905"
     },
     "brandingSettings": {
       "channel": {
@@ -62,7 +62,86 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "uI9iKpvB8p2NHxuRdh1aGlTEE68",
+      "etag": "JuRguvMhavB7-5WsCsGb6zWooEc",
+      "id": "FFGfVXtd5fM",
+      "snippet": {
+        "publishedAt": "2026-12-11T18:42:20Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "vtuber",
+          "png tuber",
+          "space sim",
+          "kilrathi",
+          "flight",
+          "fighter"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H55S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "56",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-11T02:15:49Z",
+        "actualEndTime": "2026-12-11T04:16:50Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "_VIJlrHmmn7062M0rAgutrWjM_Q",
       "id": "QmhXfXwp2eY",
       "snippet": {
         "publishedAt": "2026-12-10T18:41:09Z",
@@ -139,7 +218,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "133",
+        "viewCount": "146",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -151,7 +230,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "q7ooMG6wga-Ugik2jM-5Yvhg_jg",
+      "etag": "JqlpZWz8M3D45TAEh_Qiod6Y3jA",
       "id": "cfHzJL2NRvU",
       "snippet": {
         "publishedAt": "2026-12-10T05:37:56Z",
@@ -218,89 +297,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "6",
+        "viewCount": "8",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "N1uF5Kd0ogOCt-aHkFrzL1B4VCk",
-      "id": "FFGfVXtd5fM",
-      "snippet": {
-        "publishedAt": "2026-12-10T04:37:46Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Sal's a 1st Lieutenant now in Wing Commander?",
-        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg?v=6b1b5c7b",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg?v=6b1b5c7b",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg?v=6b1b5c7b",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "gameplay",
-          "games",
-          "vtuber",
-          "png tuber",
-          "space sim",
-          "kilrathi",
-          "flight",
-          "fighter"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Sal's a 1st Lieutenant now in Wing Commander?",
-          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H1M",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "13",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-11T02:15:49Z",
-        "actualEndTime": "2026-12-11T04:16:50Z"
       }
     },
     {
@@ -524,31 +524,31 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "N1uF5Kd0ogOCt-aHkFrzL1B4VCk",
+      "etag": "JuRguvMhavB7-5WsCsGb6zWooEc",
       "id": "FFGfVXtd5fM",
       "snippet": {
-        "publishedAt": "2026-12-10T04:37:46Z",
+        "publishedAt": "2026-12-11T18:42:20Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
         "title": "Sal's a 1st Lieutenant now in Wing Commander?",
         "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg?v=6b1b5c7b",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg?v=6b1b5c7b",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg?v=6b1b5c7b",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -574,16 +574,16 @@
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "PT2H1M",
+        "duration": "PT2H55S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -591,7 +591,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "13",
+        "viewCount": "56",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -603,7 +603,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "uI9iKpvB8p2NHxuRdh1aGlTEE68",
+      "etag": "_VIJlrHmmn7062M0rAgutrWjM_Q",
       "id": "QmhXfXwp2eY",
       "snippet": {
         "publishedAt": "2026-12-10T18:41:09Z",
@@ -680,7 +680,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "133",
+        "viewCount": "146",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -763,7 +763,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "q7avZNOpFJb1dq9dja-b94FPaic",
+      "etag": "aQsXhwtcUmh5SS_aQy0eOHhd6jU",
       "id": "qZ60vi2H17A",
       "snippet": {
         "publishedAt": "2026-12-09T05:10:01Z",
@@ -821,7 +821,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "29",
+        "viewCount": "41",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -983,6 +983,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "FFGfVXtd5fM",
+      "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+      "label": "YouTube",
+      "publishedAt": "2026-12-11T18:42:20Z",
+      "startedAt": "2026-12-11T02:15:49Z",
+      "endedAt": "2026-12-11T04:16:50Z",
+      "scheduledAt": null,
+      "duration": "PT2H55S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=FFGfVXtd5fM",
+      "views": "56",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "QmhXfXwp2eY",
       "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
       "label": "YouTube",
@@ -995,7 +1012,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QmhXfXwp2eY",
-      "views": "133",
+      "views": "146",
       "live": false,
       "wasLive": true
     },
@@ -1012,26 +1029,9 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/cfHzJL2NRvU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=cfHzJL2NRvU",
-      "views": "6",
+      "views": "8",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "FFGfVXtd5fM",
-      "title": "Sal's a 1st Lieutenant now in Wing Commander?",
-      "label": "YouTube",
-      "publishedAt": "2026-12-10T04:37:46Z",
-      "startedAt": "2026-12-11T02:15:49Z",
-      "endedAt": "2026-12-11T04:16:50Z",
-      "scheduledAt": null,
-      "duration": "PT2H1M",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
-      "url": "https://www.youtube.com/watch?v=FFGfVXtd5fM",
-      "views": "13",
-      "live": false,
-      "wasLive": true
     },
     {
       "id": "AAWlPAZIDhE",
@@ -1090,16 +1090,16 @@
       "id": "FFGfVXtd5fM",
       "title": "Sal's a 1st Lieutenant now in Wing Commander?",
       "label": "Livestream",
-      "publishedAt": "2026-12-10T04:37:46Z",
+      "publishedAt": "2026-12-11T18:42:20Z",
       "startedAt": "2026-12-11T02:15:49Z",
       "endedAt": "2026-12-11T04:16:50Z",
       "scheduledAt": null,
-      "duration": "PT2H1M",
+      "duration": "PT2H55S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
+      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FFGfVXtd5fM",
-      "views": "13",
+      "views": "56",
       "live": false,
       "wasLive": true
     },
@@ -1116,7 +1116,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QmhXfXwp2eY",
-      "views": "133",
+      "views": "146",
       "live": false,
       "wasLive": true
     },
@@ -1150,7 +1150,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qZ60vi2H17A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qZ60vi2H17A",
-      "views": "29",
+      "views": "41",
       "live": false,
       "wasLive": true
     },
@@ -1194,16 +1194,16 @@
       "id": "FFGfVXtd5fM",
       "title": "Sal's a 1st Lieutenant now in Wing Commander?",
       "label": "Replay",
-      "publishedAt": "2026-12-10T04:37:46Z",
+      "publishedAt": "2026-12-11T18:42:20Z",
       "startedAt": "2026-12-11T02:15:49Z",
       "endedAt": "2026-12-11T04:16:50Z",
       "scheduledAt": null,
-      "duration": "PT2H1M",
+      "duration": "PT2H55S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
+      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FFGfVXtd5fM",
-      "views": "13",
+      "views": "56",
       "live": false,
       "wasLive": true
     },
@@ -1220,7 +1220,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QmhXfXwp2eY",
-      "views": "133",
+      "views": "146",
       "live": false,
       "wasLive": true
     },
@@ -1254,7 +1254,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qZ60vi2H17A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qZ60vi2H17A",
-      "views": "29",
+      "views": "41",
       "live": false,
       "wasLive": true
     },
@@ -1296,8 +1296,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-11T04:24:23.426Z",
-    "expiresAt": "2026-12-11T05:09:23.426Z",
+    "checkedAt": "2026-12-11T21:27:30.013Z",
+    "expiresAt": "2026-12-11T22:12:30.013Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1308,7 +1308,86 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "uI9iKpvB8p2NHxuRdh1aGlTEE68",
+      "etag": "JuRguvMhavB7-5WsCsGb6zWooEc",
+      "id": "FFGfVXtd5fM",
+      "snippet": {
+        "publishedAt": "2026-12-11T18:42:20Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "vtuber",
+          "png tuber",
+          "space sim",
+          "kilrathi",
+          "flight",
+          "fighter"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H55S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "56",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-11T02:15:49Z",
+        "actualEndTime": "2026-12-11T04:16:50Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "_VIJlrHmmn7062M0rAgutrWjM_Q",
       "id": "QmhXfXwp2eY",
       "snippet": {
         "publishedAt": "2026-12-10T18:41:09Z",
@@ -1385,7 +1464,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "133",
+        "viewCount": "146",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1397,7 +1476,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "q7ooMG6wga-Ugik2jM-5Yvhg_jg",
+      "etag": "JqlpZWz8M3D45TAEh_Qiod6Y3jA",
       "id": "cfHzJL2NRvU",
       "snippet": {
         "publishedAt": "2026-12-10T05:37:56Z",
@@ -1464,89 +1543,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "6",
+        "viewCount": "8",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "N1uF5Kd0ogOCt-aHkFrzL1B4VCk",
-      "id": "FFGfVXtd5fM",
-      "snippet": {
-        "publishedAt": "2026-12-10T04:37:46Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Sal's a 1st Lieutenant now in Wing Commander?",
-        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg?v=6b1b5c7b",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg?v=6b1b5c7b",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg?v=6b1b5c7b",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "gameplay",
-          "games",
-          "vtuber",
-          "png tuber",
-          "space sim",
-          "kilrathi",
-          "flight",
-          "fighter"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Sal's a 1st Lieutenant now in Wing Commander?",
-          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H1M",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "13",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-11T02:15:49Z",
-        "actualEndTime": "2026-12-11T04:16:50Z"
       }
     },
     {
@@ -1768,7 +1768,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "q7avZNOpFJb1dq9dja-b94FPaic",
+      "etag": "aQsXhwtcUmh5SS_aQy0eOHhd6jU",
       "id": "qZ60vi2H17A",
       "snippet": {
         "publishedAt": "2026-12-09T05:10:01Z",
@@ -1826,7 +1826,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "29",
+        "viewCount": "41",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1839,7 +1839,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XlemtAHyw9ZnI8vIkG3l82VNtO4",
+      "etag": "DX7m4JLTqwwc1_SGd1CfJmdRkWw",
       "id": "7W1rCixDOgE",
       "snippet": {
         "publishedAt": "2026-12-08T18:28:42Z",
@@ -1906,7 +1906,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "81",
+        "viewCount": "84",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2212,7 +2212,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MeL3WSg0RJSMExJQCAp31kf5z6w",
+      "etag": "dN0mL_5Vi9nTaH-ugOPrvqdWx7E",
       "id": "Lf5RCU7RDHg",
       "snippet": {
         "publishedAt": "2026-12-04T05:04:29Z",
@@ -2275,7 +2275,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "26",
+        "viewCount": "28",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2980,7 +2980,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kBnzzww9AUtP4PuwQiWeMQUGX7g",
+      "etag": "pKYgQoxlwtUeeVCMIihSiZWtJ30",
       "id": "K0GtgIcNNB0",
       "snippet": {
         "publishedAt": "2026-11-27T18:15:32Z",
@@ -3058,7 +3058,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "478",
+        "viewCount": "480",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3070,7 +3070,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3nzvNyoTxmAYfIt_1Y0cCzwlhWE",
+      "etag": "8tKrlJlI2sZZjWKDTbHdDFtQ2_Y",
       "id": "uOKqIUcIgO0",
       "snippet": {
         "publishedAt": "2026-11-27T06:05:06Z",
@@ -3137,7 +3137,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "94",
+        "viewCount": "95",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6609,7 +6609,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NXVh32BzLUzQ_2kIcioAj5RGI0s",
+      "etag": "OEyNnFQb8sEqWjQvknTzhI2mN2s",
       "id": "TI-m5wwNmLo",
       "snippet": {
         "publishedAt": "2026-10-16T04:53:40Z",
@@ -6667,7 +6667,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "143",
+        "viewCount": "148",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6976,7 +6976,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "fSoBKFIib505fCXUVHTj6GZPkCQ",
+      "etag": "bfYApY2ocQwMPS1zhQPxIvJJ9DY",
       "id": "29LW8oNeRu0",
       "snippet": {
         "publishedAt": "2026-10-13T04:38:44Z",
@@ -7034,7 +7034,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "50",
+        "viewCount": "53",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -12693,7 +12693,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4zapHtjEFvoGq8_V3XeezVFjuAQ",
+      "etag": "ITB06RcR-mRD6Lk1ghYOJX2k3dA",
       "id": "oQQiW4yYbWQ",
       "snippet": {
         "publishedAt": "2026-07-25T04:39:06Z",
@@ -15544,7 +15544,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4vgpxlNWI9AFEyNkrtRf6pjTVyw",
+      "etag": "nvhbfNt89r5fSE6i71EfahuMkAI",
       "id": "oukbjenZBWs",
       "snippet": {
         "publishedAt": "2026-04-28T04:42:28Z",
@@ -18998,7 +18998,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GSCU4PXxpnvq39A6FX1DowndJns",
+      "etag": "PlbJ3tuH9gAU2DAqTVXdiG6N1Dg",
       "id": "JMQO4dt8DuM",
       "snippet": {
         "publishedAt": "2026-02-27T05:00:56Z",
@@ -19385,7 +19385,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9hWWNh1VBWt2nMcMYUVumNG-1KY",
+      "etag": "FfgjGKGfLjXEsbiehhEDueiBiZM",
       "id": "-qBeqQ8nzy4",
       "snippet": {
         "publishedAt": "2026-02-20T05:09:28Z",
@@ -22238,7 +22238,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "98jHSwzNtxmF97jakhDe0mqhKbQ",
+      "etag": "--K39NbNnhD73LXgW_YsPM4gFG4",
       "id": "cFs1cbrALvE",
       "snippet": {
         "publishedAt": "2025-12-11T05:04:39Z",
@@ -22323,7 +22323,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "27",
+        "viewCount": "28",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -38285,21 +38285,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:23.426Z"
+      "updatedAt": "2026-12-11T21:27:30.013Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:23.426Z"
+      "updatedAt": "2026-12-11T21:27:30.013Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T04:24:23.426Z"
+      "updatedAt": "2026-12-11T21:27:30.013Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-11T04:24:23.426Z",
-    "evaluatedAt": "2026-12-11T04:24:26.703Z"
+    "observedAt": "2026-12-11T21:27:30.013Z",
+    "evaluatedAt": "2026-12-11T21:27:33.942Z"
   }
 }

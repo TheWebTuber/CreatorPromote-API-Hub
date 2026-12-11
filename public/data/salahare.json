@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-10T10:50:46.876Z",
+  "updatedAt": "2026-12-11T04:24:34.232Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-10T10:50:46.876Z",
-    "expiresAt": "2026-12-10T11:35:46.876Z",
+    "checkedAt": "2026-12-11T04:24:34.232Z",
+    "expiresAt": "2026-12-11T05:09:34.232Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -5591,7 +5591,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "dxnZfVr8UeRwBnn8u9pVPF5C4cU",
+      "etag": "FPBEU8ZLn_0v2nlukL0MxxCmWtM",
       "id": "D66bMYseftA",
       "snippet": {
         "publishedAt": "2012-08-07T05:41:16Z",
@@ -5634,7 +5634,8 @@
         "localized": {
           "title": "Rainekitty's Yukata Progress",
           "description": "I've been spending a lot of time at Rainekitty's house working on her Vriska Yukata!Stuck cosplay. It's looking awesome so far!\n\nI'm holding the camera the entire time.\n\nHomestuck belongs to Andrew Hussie"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2M16S",
@@ -5825,7 +5826,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GBhK_qUe9I7GjI3YkF7EHAWm-Bc",
+      "etag": "BiztxDFk_SFJXDrf2LMtuR5WDLQ",
       "id": "zyRJKF81E_c",
       "snippet": {
         "publishedAt": "2012-06-19T11:16:36Z",
@@ -5876,7 +5877,8 @@
         "localized": {
           "title": "Sped Up Drawing: Mugen (Samurai Champloo)",
           "description": "Here's a sped up video of the Mugen illustration I did for Kowai-Kawaii this year. It's one of the many illustrations from me and my friends compiled in an art book we sold at Animeland Wasabi.\n\nTotal Time: 12 hours\nPrograms Used: MyPaint, Gimp, Blender (for video editing), Debut (for screencapture)"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT8M30S",
@@ -5904,7 +5906,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vvXAT3PtVMa1pM7L9YzPCfVOSxE",
+      "etag": "MRc3yDhpwiV9ofSZstugy3JG2xg",
       "id": "dv52mKIa40Q",
       "snippet": {
         "publishedAt": "2012-06-17T05:54:21Z",
@@ -5953,7 +5955,8 @@
         "localized": {
           "title": "Livestream 06.15.2012",
           "description": "The unedited (except for speed-up) result of last night's stream."
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT4M10S",
@@ -5981,7 +5984,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-poN7DGM5EGQKnCH--r0JSUnvhw",
+      "etag": "EBOg6OrI8lBfV0Zo3KaXYahtlKA",
       "id": "ZztZtb1OSBs",
       "snippet": {
         "publishedAt": "2012-04-25T09:55:55Z",
@@ -6031,8 +6034,7 @@
         "localized": {
           "title": "New Webcam and Personal Update!",
           "description": "Hello! Salahare aka Czarina putting up a preliminary vid to test out my new webcam and give my family a chance to see my face. In the coming months I'm planning on finishing up old pictures that were put aside because of college studies as well as personal updates and more independant animations I'll be making!\n\nWhile this is mainly a shout out for my family and friends I also want to thank you watchers for not unwatching me by now even though this account has been mainly inactive. Be prepared for a lot more art related things in the future!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT2M46S",
@@ -6434,21 +6436,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-10T10:50:46.876Z"
+      "updatedAt": "2026-12-11T04:24:34.232Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-10T10:50:46.876Z"
+      "updatedAt": "2026-12-11T04:24:34.232Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-10T10:50:46.876Z"
+      "updatedAt": "2026-12-11T04:24:34.232Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-10T10:50:46.876Z",
-    "evaluatedAt": "2026-12-10T10:50:47.447Z"
+    "observedAt": "2026-12-11T04:24:34.232Z",
+    "evaluatedAt": "2026-12-11T04:24:34.972Z"
   }
 }

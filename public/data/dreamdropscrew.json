@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-10T10:50:37.606Z",
+  "updatedAt": "2026-12-11T04:24:23.426Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "fla2uC6ovyShgvVQx0bi8eQipBw",
+    "etag": "pZQRuHJwqHWmhHa3UmEnNKzNPWo",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "106942",
+      "viewCount": "107129",
       "subscriberCount": "512",
       "hiddenSubscriberCount": false,
-      "videoCount": "903"
+      "videoCount": "904"
     },
     "brandingSettings": {
       "channel": {
@@ -62,7 +62,96 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "SzzY576Z5QiSgufV2zR8PUOx5ig",
+      "etag": "uI9iKpvB8p2NHxuRdh1aGlTEE68",
+      "id": "QmhXfXwp2eY",
+      "snippet": {
+        "publishedAt": "2026-12-10T18:41:09Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
+        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "vtuber",
+          "png tuber",
+          "Yu-Gi-Oh!",
+          "Lumen's Call",
+          "itch.io",
+          "indie"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
+          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H31M53S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "133",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-10T02:05:25Z",
+        "actualEndTime": "2026-12-10T04:37:26Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "q7ooMG6wga-Ugik2jM-5Yvhg_jg",
       "id": "cfHzJL2NRvU",
       "snippet": {
         "publishedAt": "2026-12-10T05:37:56Z",
@@ -129,15 +218,94 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
+        "viewCount": "6",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "lWsxzIWuNvS-TojAusWyCCOJMEI",
+      "etag": "N1uF5Kd0ogOCt-aHkFrzL1B4VCk",
+      "id": "FFGfVXtd5fM",
+      "snippet": {
+        "publishedAt": "2026-12-10T04:37:46Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg?v=6b1b5c7b",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg?v=6b1b5c7b",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg?v=6b1b5c7b",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "vtuber",
+          "png tuber",
+          "space sim",
+          "kilrathi",
+          "flight",
+          "fighter"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H1M",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "13",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-11T02:15:49Z",
+        "actualEndTime": "2026-12-11T04:16:50Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "pZ30d4zQqiJNPnobugiwSV9BYBA",
       "id": "AAWlPAZIDhE",
       "snippet": {
         "publishedAt": "2026-12-09T08:18:10Z",
@@ -197,7 +365,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
+        "viewCount": "23",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -283,7 +451,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XqTKHpZ_BuCas1ytUZGpXJpEOOQ",
+      "etag": "7ZtSjgTLtHsZlXVbEM8G04eIhe0",
       "id": "F9KLOSrjgcc",
       "snippet": {
         "publishedAt": "2026-12-09T05:10:55Z",
@@ -341,7 +509,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "558",
+        "viewCount": "560",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -351,105 +519,36 @@
         "actualEndTime": "2026-12-09T04:48:19Z",
         "scheduledStartTime": "2026-12-09T02:07:50Z"
       }
-    },
+    }
+  ],
+  "replays": [
     {
       "kind": "youtube#video",
-      "etag": "OuJhuY8Af2cZUaFJ2zooDkGD41U",
-      "id": "qZ60vi2H17A",
+      "etag": "N1uF5Kd0ogOCt-aHkFrzL1B4VCk",
+      "id": "FFGfVXtd5fM",
       "snippet": {
-        "publishedAt": "2026-12-09T05:10:01Z",
+        "publishedAt": "2026-12-10T04:37:46Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Who's the best Dressmaker?",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/qZ60vi2H17A/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/qZ60vi2H17A/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/qZ60vi2H17A/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "dresses",
-          "sewing",
-          "dressmakers",
-          "pngtubers"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Who's the best Dressmaker?",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H37M10S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "17",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-09T02:11:15Z",
-        "actualEndTime": "2026-12-09T04:48:18Z",
-        "scheduledStartTime": "2026-12-09T02:07:39Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "9hooGqL-MsYisDz33Du6Rdwbffw",
-      "id": "7W1rCixDOgE",
-      "snippet": {
-        "publishedAt": "2026-12-08T18:28:42Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Sal plays Wing Commander! Now on Steam :D",
+        "title": "Sal's a 1st Lieutenant now in Wing Commander?",
         "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/7W1rCixDOgE/default.jpg",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg?v=6b1b5c7b",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/7W1rCixDOgE/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/7W1rCixDOgE/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg?v=6b1b5c7b",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/7W1rCixDOgE/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg?v=6b1b5c7b",
             "width": 640,
             "height": 480
           }
@@ -460,31 +559,31 @@
           "games",
           "vtuber",
           "png tuber",
-          "Oldies",
-          "classic",
-          "wing commander",
-          "origin"
+          "space sim",
+          "kilrathi",
+          "flight",
+          "fighter"
         ],
         "categoryId": "20",
         "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
-          "title": "Sal plays Wing Commander! Now on Steam :D",
+          "title": "Sal's a 1st Lieutenant now in Wing Commander?",
           "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
         },
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "PT2H29M13S",
+        "duration": "PT2H1M",
         "dimension": "2d",
-        "definition": "hd",
+        "definition": "sd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "processed",
+        "uploadStatus": "uploaded",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -492,55 +591,53 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "69",
-        "likeCount": "0",
+        "viewCount": "13",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
-        "actualStartTime": "2026-12-08T02:22:52Z",
-        "actualEndTime": "2026-12-08T04:55:17Z"
+        "actualStartTime": "2026-12-11T02:15:49Z",
+        "actualEndTime": "2026-12-11T04:16:50Z"
       }
-    }
-  ],
-  "replays": [
+    },
     {
       "kind": "youtube#video",
-      "etag": "o_lQrD2iHb21GQIOjT1njE6u8qo",
+      "etag": "uI9iKpvB8p2NHxuRdh1aGlTEE68",
       "id": "QmhXfXwp2eY",
       "snippet": {
-        "publishedAt": "2026-12-08T17:55:03Z",
+        "publishedAt": "2026-12-10T18:41:09Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
         "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
         "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/default.jpg?v=6b1a082e",
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg?v=6b1a082e",
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/hqdefault.jpg?v=6b1a082e",
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/sddefault.jpg?v=6b1a082e",
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/maxresdefault.jpg?v=6b1a082e",
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           },
           "fhd": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/fhddefault.jpg?v=6b1a082e",
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/fhddefault.jpg",
             "width": 1920,
             "height": 1080
           }
@@ -566,16 +663,16 @@
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "PT2H32M",
+        "duration": "PT2H31M53S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -583,8 +680,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "121",
-        "likeCount": "2",
+        "viewCount": "133",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -595,7 +692,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XqTKHpZ_BuCas1ytUZGpXJpEOOQ",
+      "etag": "7ZtSjgTLtHsZlXVbEM8G04eIhe0",
       "id": "F9KLOSrjgcc",
       "snippet": {
         "publishedAt": "2026-12-09T05:10:55Z",
@@ -653,7 +750,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "558",
+        "viewCount": "560",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -666,7 +763,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "OuJhuY8Af2cZUaFJ2zooDkGD41U",
+      "etag": "q7avZNOpFJb1dq9dja-b94FPaic",
       "id": "qZ60vi2H17A",
       "snippet": {
         "publishedAt": "2026-12-09T05:10:01Z",
@@ -724,7 +821,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "17",
+        "viewCount": "29",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -810,7 +907,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lWsxzIWuNvS-TojAusWyCCOJMEI",
+      "etag": "pZ30d4zQqiJNPnobugiwSV9BYBA",
       "id": "AAWlPAZIDhE",
       "snippet": {
         "publishedAt": "2026-12-09T08:18:10Z",
@@ -870,7 +967,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
+        "viewCount": "23",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -880,90 +977,28 @@
         "actualEndTime": "2026-12-08T19:55:18Z",
         "scheduledStartTime": "2026-12-08T18:11:40Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "9hooGqL-MsYisDz33Du6Rdwbffw",
-      "id": "7W1rCixDOgE",
-      "snippet": {
-        "publishedAt": "2026-12-08T18:28:42Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Sal plays Wing Commander! Now on Steam :D",
-        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/7W1rCixDOgE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/7W1rCixDOgE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/7W1rCixDOgE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/7W1rCixDOgE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "gameplay",
-          "games",
-          "vtuber",
-          "png tuber",
-          "Oldies",
-          "classic",
-          "wing commander",
-          "origin"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Sal plays Wing Commander! Now on Steam :D",
-          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H29M13S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "69",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-08T02:22:52Z",
-        "actualEndTime": "2026-12-08T04:55:17Z"
-      }
     }
   ],
   "live": null,
   "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "QmhXfXwp2eY",
+      "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
+      "label": "YouTube",
+      "publishedAt": "2026-12-10T18:41:09Z",
+      "startedAt": "2026-12-10T02:05:25Z",
+      "endedAt": "2026-12-10T04:37:26Z",
+      "scheduledAt": null,
+      "duration": "PT2H31M53S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=QmhXfXwp2eY",
+      "views": "133",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "cfHzJL2NRvU",
       "title": "(Portrait) There's no pathetic card in our deck! - Lumen's call, a Yu-Gi-Oh! rougelike",
@@ -977,9 +1012,26 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/cfHzJL2NRvU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=cfHzJL2NRvU",
-      "views": "2",
+      "views": "6",
       "live": false,
       "wasLive": false
+    },
+    {
+      "id": "FFGfVXtd5fM",
+      "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+      "label": "YouTube",
+      "publishedAt": "2026-12-10T04:37:46Z",
+      "startedAt": "2026-12-11T02:15:49Z",
+      "endedAt": "2026-12-11T04:16:50Z",
+      "scheduledAt": null,
+      "duration": "PT2H1M",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
+      "url": "https://www.youtube.com/watch?v=FFGfVXtd5fM",
+      "views": "13",
+      "live": false,
+      "wasLive": true
     },
     {
       "id": "AAWlPAZIDhE",
@@ -994,7 +1046,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/AAWlPAZIDhE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AAWlPAZIDhE",
-      "views": "22",
+      "views": "23",
       "live": false,
       "wasLive": true
     },
@@ -1028,60 +1080,43 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/F9KLOSrjgcc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=F9KLOSrjgcc",
-      "views": "558",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "qZ60vi2H17A",
-      "title": "Who's the best Dressmaker?",
-      "label": "YouTube",
-      "publishedAt": "2026-12-09T05:10:01Z",
-      "startedAt": "2026-12-09T02:11:15Z",
-      "endedAt": "2026-12-09T04:48:18Z",
-      "scheduledAt": "2026-12-09T02:07:39Z",
-      "duration": "PT2H37M10S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/qZ60vi2H17A/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qZ60vi2H17A",
-      "views": "17",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "7W1rCixDOgE",
-      "title": "Sal plays Wing Commander! Now on Steam :D",
-      "label": "YouTube",
-      "publishedAt": "2026-12-08T18:28:42Z",
-      "startedAt": "2026-12-08T02:22:52Z",
-      "endedAt": "2026-12-08T04:55:17Z",
-      "scheduledAt": null,
-      "duration": "PT2H29M13S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/7W1rCixDOgE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7W1rCixDOgE",
-      "views": "69",
+      "views": "560",
       "live": false,
       "wasLive": true
     }
   ],
   "latestLivestreams": [
     {
+      "id": "FFGfVXtd5fM",
+      "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+      "label": "Livestream",
+      "publishedAt": "2026-12-10T04:37:46Z",
+      "startedAt": "2026-12-11T02:15:49Z",
+      "endedAt": "2026-12-11T04:16:50Z",
+      "scheduledAt": null,
+      "duration": "PT2H1M",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
+      "url": "https://www.youtube.com/watch?v=FFGfVXtd5fM",
+      "views": "13",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "QmhXfXwp2eY",
       "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
       "label": "Livestream",
-      "publishedAt": "2026-12-08T17:55:03Z",
+      "publishedAt": "2026-12-10T18:41:09Z",
       "startedAt": "2026-12-10T02:05:25Z",
       "endedAt": "2026-12-10T04:37:26Z",
       "scheduledAt": null,
-      "duration": "PT2H32M",
+      "duration": "PT2H31M53S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg?v=6b1a082e",
+      "thumbnail": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QmhXfXwp2eY",
-      "views": "121",
+      "views": "133",
       "live": false,
       "wasLive": true
     },
@@ -1098,7 +1133,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/F9KLOSrjgcc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=F9KLOSrjgcc",
-      "views": "558",
+      "views": "560",
       "live": false,
       "wasLive": true
     },
@@ -1115,7 +1150,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qZ60vi2H17A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qZ60vi2H17A",
-      "views": "17",
+      "views": "29",
       "live": false,
       "wasLive": true
     },
@@ -1149,43 +1184,43 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/AAWlPAZIDhE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AAWlPAZIDhE",
-      "views": "22",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "7W1rCixDOgE",
-      "title": "Sal plays Wing Commander! Now on Steam :D",
-      "label": "Livestream",
-      "publishedAt": "2026-12-08T18:28:42Z",
-      "startedAt": "2026-12-08T02:22:52Z",
-      "endedAt": "2026-12-08T04:55:17Z",
-      "scheduledAt": null,
-      "duration": "PT2H29M13S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/7W1rCixDOgE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7W1rCixDOgE",
-      "views": "69",
+      "views": "23",
       "live": false,
       "wasLive": true
     }
   ],
   "latestReplays": [
     {
+      "id": "FFGfVXtd5fM",
+      "title": "Sal's a 1st Lieutenant now in Wing Commander?",
+      "label": "Replay",
+      "publishedAt": "2026-12-10T04:37:46Z",
+      "startedAt": "2026-12-11T02:15:49Z",
+      "endedAt": "2026-12-11T04:16:50Z",
+      "scheduledAt": null,
+      "duration": "PT2H1M",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
+      "url": "https://www.youtube.com/watch?v=FFGfVXtd5fM",
+      "views": "13",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "QmhXfXwp2eY",
       "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
       "label": "Replay",
-      "publishedAt": "2026-12-08T17:55:03Z",
+      "publishedAt": "2026-12-10T18:41:09Z",
       "startedAt": "2026-12-10T02:05:25Z",
       "endedAt": "2026-12-10T04:37:26Z",
       "scheduledAt": null,
-      "duration": "PT2H32M",
+      "duration": "PT2H31M53S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg?v=6b1a082e",
+      "thumbnail": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QmhXfXwp2eY",
-      "views": "121",
+      "views": "133",
       "live": false,
       "wasLive": true
     },
@@ -1202,7 +1237,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/F9KLOSrjgcc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=F9KLOSrjgcc",
-      "views": "558",
+      "views": "560",
       "live": false,
       "wasLive": true
     },
@@ -1219,7 +1254,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/qZ60vi2H17A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=qZ60vi2H17A",
-      "views": "17",
+      "views": "29",
       "live": false,
       "wasLive": true
     },
@@ -1253,24 +1288,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/AAWlPAZIDhE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=AAWlPAZIDhE",
-      "views": "22",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "7W1rCixDOgE",
-      "title": "Sal plays Wing Commander! Now on Steam :D",
-      "label": "Replay",
-      "publishedAt": "2026-12-08T18:28:42Z",
-      "startedAt": "2026-12-08T02:22:52Z",
-      "endedAt": "2026-12-08T04:55:17Z",
-      "scheduledAt": null,
-      "duration": "PT2H29M13S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/7W1rCixDOgE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7W1rCixDOgE",
-      "views": "69",
+      "views": "23",
       "live": false,
       "wasLive": true
     }
@@ -1278,8 +1296,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-10T10:50:37.606Z",
-    "expiresAt": "2026-12-10T11:35:37.606Z",
+    "checkedAt": "2026-12-11T04:24:23.426Z",
+    "expiresAt": "2026-12-11T05:09:23.426Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1290,7 +1308,96 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "SzzY576Z5QiSgufV2zR8PUOx5ig",
+      "etag": "uI9iKpvB8p2NHxuRdh1aGlTEE68",
+      "id": "QmhXfXwp2eY",
+      "snippet": {
+        "publishedAt": "2026-12-10T18:41:09Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
+        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/fhddefault.jpg",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "vtuber",
+          "png tuber",
+          "Yu-Gi-Oh!",
+          "Lumen's Call",
+          "itch.io",
+          "indie"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
+          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT2H31M53S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "133",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-10T02:05:25Z",
+        "actualEndTime": "2026-12-10T04:37:26Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "q7ooMG6wga-Ugik2jM-5Yvhg_jg",
       "id": "cfHzJL2NRvU",
       "snippet": {
         "publishedAt": "2026-12-10T05:37:56Z",
@@ -1357,51 +1464,41 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
+        "viewCount": "6",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "e3BcwQHIr9_-b8rulTrJPaRnimg",
+      "etag": "N1uF5Kd0ogOCt-aHkFrzL1B4VCk",
       "id": "FFGfVXtd5fM",
       "snippet": {
         "publishedAt": "2026-12-10T04:37:46Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
+        "title": "Sal's a 1st Lieutenant now in Wing Commander?",
         "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg?v=6b1a2c9a",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/default.jpg?v=6b1b5c7b",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1a2c9a",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/mqdefault.jpg?v=6b1b5c7b",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg?v=6b1a2c9a",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/hqdefault.jpg?v=6b1b5c7b",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg?v=6b1a2c9a",
+            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/sddefault.jpg?v=6b1b5c7b",
             "width": 640,
             "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/maxresdefault.jpg?v=6b1a2c9a",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/FFGfVXtd5fM/fhddefault.jpg?v=6b1a2c9a",
-            "width": 1920,
-            "height": 1080
           }
         },
         "channelTitle": "Dream Drops Crew",
@@ -1410,22 +1507,22 @@
           "games",
           "vtuber",
           "png tuber",
-          "Yu-Gi-Oh!",
-          "Lumen's Call",
-          "itch.io",
-          "indie"
+          "space sim",
+          "kilrathi",
+          "flight",
+          "fighter"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "upcoming",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
-          "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
+          "title": "Sal's a 1st Lieutenant now in Wing Commander?",
           "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
         },
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT2H1M",
         "dimension": "2d",
         "definition": "sd",
         "caption": "false",
@@ -1442,18 +1539,19 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "13",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
-        "activeLiveChatId": "Cg0KC0ZGR2ZWWHRkNWZNKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILRkZHZlZYdGQ1Zk0"
+        "actualStartTime": "2026-12-11T02:15:49Z",
+        "actualEndTime": "2026-12-11T04:16:50Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "lWsxzIWuNvS-TojAusWyCCOJMEI",
+      "etag": "pZ30d4zQqiJNPnobugiwSV9BYBA",
       "id": "AAWlPAZIDhE",
       "snippet": {
         "publishedAt": "2026-12-09T08:18:10Z",
@@ -1513,7 +1611,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
+        "viewCount": "23",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1599,7 +1697,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XqTKHpZ_BuCas1ytUZGpXJpEOOQ",
+      "etag": "7ZtSjgTLtHsZlXVbEM8G04eIhe0",
       "id": "F9KLOSrjgcc",
       "snippet": {
         "publishedAt": "2026-12-09T05:10:55Z",
@@ -1657,7 +1755,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "558",
+        "viewCount": "560",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1670,7 +1768,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "OuJhuY8Af2cZUaFJ2zooDkGD41U",
+      "etag": "q7avZNOpFJb1dq9dja-b94FPaic",
       "id": "qZ60vi2H17A",
       "snippet": {
         "publishedAt": "2026-12-09T05:10:01Z",
@@ -1728,7 +1826,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "17",
+        "viewCount": "29",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1741,7 +1839,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9hooGqL-MsYisDz33Du6Rdwbffw",
+      "etag": "XlemtAHyw9ZnI8vIkG3l82VNtO4",
       "id": "7W1rCixDOgE",
       "snippet": {
         "publishedAt": "2026-12-08T18:28:42Z",
@@ -1808,7 +1906,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "69",
+        "viewCount": "81",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1816,95 +1914,6 @@
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-08T02:22:52Z",
         "actualEndTime": "2026-12-08T04:55:17Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "o_lQrD2iHb21GQIOjT1njE6u8qo",
-      "id": "QmhXfXwp2eY",
-      "snippet": {
-        "publishedAt": "2026-12-08T17:55:03Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
-        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/default.jpg?v=6b1a082e",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/mqdefault.jpg?v=6b1a082e",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/hqdefault.jpg?v=6b1a082e",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/sddefault.jpg?v=6b1a082e",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/maxresdefault.jpg?v=6b1a082e",
-            "width": 1280,
-            "height": 720
-          },
-          "fhd": {
-            "url": "https://i.ytimg.com/vi/QmhXfXwp2eY/fhddefault.jpg?v=6b1a082e",
-            "width": 1920,
-            "height": 1080
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "gameplay",
-          "games",
-          "vtuber",
-          "png tuber",
-          "Yu-Gi-Oh!",
-          "Lumen's Call",
-          "itch.io",
-          "indie"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "There's no pathetic cards on our deck! - Lumen's call a Yu-Gi-Oh! roguelike",
-          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H32M",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "121",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-10T02:05:25Z",
-        "actualEndTime": "2026-12-10T04:37:26Z"
       }
     },
     {
@@ -2971,7 +2980,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8kcyrb7W8LjADJFWJ02xvbdBuQ4",
+      "etag": "kBnzzww9AUtP4PuwQiWeMQUGX7g",
       "id": "K0GtgIcNNB0",
       "snippet": {
         "publishedAt": "2026-11-27T18:15:32Z",
@@ -3049,7 +3058,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "474",
+        "viewCount": "478",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3061,7 +3070,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pYvp2QL1-_dvUXQArm2gqKRQGJQ",
+      "etag": "3nzvNyoTxmAYfIt_1Y0cCzwlhWE",
       "id": "uOKqIUcIgO0",
       "snippet": {
         "publishedAt": "2026-11-27T06:05:06Z",
@@ -3128,7 +3137,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "91",
+        "viewCount": "94",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5856,7 +5865,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4MsRBux1tZElcgYn9LAroM18YVY",
+      "etag": "0omoYiJSli_D3C8_KFhbb0ldYqc",
       "id": "aWKhfYLJ6bY",
       "snippet": {
         "publishedAt": "2026-10-27T04:50:55Z",
@@ -5912,7 +5921,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "70",
+        "viewCount": "71",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6600,7 +6609,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "t0LgGQNvk2L1vCpnl9lL1_TfIi4",
+      "etag": "NXVh32BzLUzQ_2kIcioAj5RGI0s",
       "id": "TI-m5wwNmLo",
       "snippet": {
         "publishedAt": "2026-10-16T04:53:40Z",
@@ -6658,7 +6667,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "142",
+        "viewCount": "143",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6967,7 +6976,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "x2yo3QAlFiec3tBQBh9Vb8jlWwE",
+      "etag": "fSoBKFIib505fCXUVHTj6GZPkCQ",
       "id": "29LW8oNeRu0",
       "snippet": {
         "publishedAt": "2026-10-13T04:38:44Z",
@@ -7025,7 +7034,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "49",
+        "viewCount": "50",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7874,7 +7883,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "85ioPVBqr1X3l4yH29fzGwMlBnU",
+      "etag": "VxcNzwVf-sgsld4MxHxCNqi5co0",
       "id": "oc9ObBVcTPk",
       "snippet": {
         "publishedAt": "2026-10-03T04:54:58Z",
@@ -11855,7 +11864,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "wZr_f6X3WVM0_CSYzXUGb7nWn7o",
+      "etag": "GK4clHHpW0LH3-0ViC_EHLi8ynA",
       "id": "1AhAP6cc3Yw",
       "snippet": {
         "publishedAt": "2026-08-11T04:15:05Z",
@@ -18136,7 +18145,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zg02fUP4_mNZ5x5-jCEbqHUYelc",
+      "etag": "-eHx9PRgwbqs9UYB1kkVds-km_k",
       "id": "WrPDdHEnXLg",
       "snippet": {
         "publishedAt": "2026-03-12T05:02:07Z",
@@ -18221,7 +18230,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1524",
+        "viewCount": "1528",
         "likeCount": "48",
         "favoriteCount": "0",
         "commentCount": "9"
@@ -28337,7 +28346,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "WpuQsbvjmKt45aM02GyojXNZl3U",
+      "etag": "hlP2cNcCJ57F07mcaavJi_G0YJw",
       "id": "WsdRksxHOzg",
       "snippet": {
         "publishedAt": "2025-08-09T04:24:41Z",
@@ -28423,8 +28432,7 @@
         "localized": {
           "title": "Scary Sushi 2, 99 nights at the forest, and more!",
           "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT3H10M",
@@ -29546,7 +29554,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TKOkGtJyhPk6UhswuWWoq1_jEYE",
+      "etag": "6S1w_CoZZ8S5z_EXSUF_NghYY6c",
       "id": "OPb0kHpDrmM",
       "snippet": {
         "publishedAt": "2025-07-29T16:27:14Z",
@@ -29655,7 +29663,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "33",
+        "viewCount": "32",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -29788,7 +29796,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "23jelH8BkDA_4V-7BViDRGLQjHg",
+      "etag": "xmILfB5hwEGV9_qeDaoeewrvwXE",
       "id": "9Xe0Ipkmazg",
       "snippet": {
         "publishedAt": "2025-07-26T04:10:21Z",
@@ -29877,7 +29885,8 @@
         "localized": {
           "title": "So many games!",
           "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H58M42S",
@@ -38276,21 +38285,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-10T10:50:37.606Z"
+      "updatedAt": "2026-12-11T04:24:23.426Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-10T10:50:37.606Z"
+      "updatedAt": "2026-12-11T04:24:23.426Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-10T10:50:37.606Z"
+      "updatedAt": "2026-12-11T04:24:23.426Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-10T10:50:37.606Z",
-    "evaluatedAt": "2026-12-10T10:50:40.663Z"
+    "observedAt": "2026-12-11T04:24:23.426Z",
+    "evaluatedAt": "2026-12-11T04:24:26.703Z"
   }
 }

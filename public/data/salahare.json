@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-11T21:27:41.420Z",
+  "updatedAt": "2026-12-12T11:30:49.890Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-11T21:27:41.420Z",
-    "expiresAt": "2026-12-11T22:12:41.420Z",
+    "checkedAt": "2026-12-12T11:30:49.890Z",
+    "expiresAt": "2026-12-12T12:15:49.890Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -5501,7 +5501,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "xuMbSZn3Ny_S4CBEo2tkJ68V2cA",
+      "etag": "LYLO14mu8x1OLo7-r5eV9c7NSlI",
       "id": "BCpSfqmWslA",
       "snippet": {
         "publishedAt": "2013-02-17T08:21:49Z",
@@ -5562,8 +5562,7 @@
         "localized": {
           "title": "Timelapse of 2/14/2013 livestream",
           "description": "Here is a sped up version of me drawing on livestream during Valentine's night.\n\nI worked on a quick comic for http://kowai2kawaii.tumblr.com/ in preperation for Animeland Wasabi this year. I'll be in Artist Alley with crystalblackrose of http://chibizodiacs.tumblr.com/ !!!\n\nPrograms Used:\nLivestream Procaster\nMyPaint\nGIMP\nMS Paint"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT5M1S",
@@ -5591,7 +5590,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FPBEU8ZLn_0v2nlukL0MxxCmWtM",
+      "etag": "nPS-b9wHndkIIF7mMsWZ8v_zRS4",
       "id": "D66bMYseftA",
       "snippet": {
         "publishedAt": "2012-08-07T05:41:16Z",
@@ -5634,8 +5633,7 @@
         "localized": {
           "title": "Rainekitty's Yukata Progress",
           "description": "I've been spending a lot of time at Rainekitty's house working on her Vriska Yukata!Stuck cosplay. It's looking awesome so far!\n\nI'm holding the camera the entire time.\n\nHomestuck belongs to Andrew Hussie"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT2M16S",
@@ -5826,7 +5824,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BiztxDFk_SFJXDrf2LMtuR5WDLQ",
+      "etag": "JJcADXcqL36ZjDVvPupTDRcqqdI",
       "id": "zyRJKF81E_c",
       "snippet": {
         "publishedAt": "2012-06-19T11:16:36Z",
@@ -5877,8 +5875,7 @@
         "localized": {
           "title": "Sped Up Drawing: Mugen (Samurai Champloo)",
           "description": "Here's a sped up video of the Mugen illustration I did for Kowai-Kawaii this year. It's one of the many illustrations from me and my friends compiled in an art book we sold at Animeland Wasabi.\n\nTotal Time: 12 hours\nPrograms Used: MyPaint, Gimp, Blender (for video editing), Debut (for screencapture)"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT8M30S",
@@ -6136,7 +6133,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vBI03qcMe6q6JCeIZobCeQVgWcc",
+      "etag": "6Q4ee386e3wd_8ejcl73BZxm4Jw",
       "id": "7m9rKVrw7CI",
       "snippet": {
         "publishedAt": "2011-01-25T05:47:57Z",
@@ -6181,7 +6178,8 @@
         "localized": {
           "title": "Forever Love [really old High School project]",
           "description": "So I was scrummaging through my old files when I found this gem I helped create back in 2006 with my Video Editing class. This is the final project, ripped from the class collective DVD. Juli has the original DV tape, so I don't have access to the best quality, but I thought this would be a nice video to share and maybe catch the attention of the staff who helped work on it!\n\nWe really did film in the snow, those poor kids. Looking back, it was amazing how they put up with what Juli and I made them go through the entire semester! I usually ended up taking over ALL the story ideas and then Juli would be the mean boss/cameraman/director. Haha, good times.\n\nCredits:\nStoryboard, Music and Art Direction: Salahare (aka Czarina aka ME), never seen\nDirector and Editor: Juli, never seen, contributed props\nActors: Scott (as Knight), Wiedow (as Maiden/Princess), Bryan (as Evil Mage, aka \"the evil one\"), and Aimee (Fairy in Homecoming Dress)\n\nIf you were in my group for this project, hope this brings back memories!"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT3M48S",
@@ -6436,21 +6434,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T21:27:41.420Z"
+      "updatedAt": "2026-12-12T11:30:49.890Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T21:27:41.420Z"
+      "updatedAt": "2026-12-12T11:30:49.890Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T21:27:41.420Z"
+      "updatedAt": "2026-12-12T11:30:49.890Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-11T21:27:41.420Z",
-    "evaluatedAt": "2026-12-11T21:27:42.176Z"
+    "observedAt": "2026-12-12T11:30:49.890Z",
+    "evaluatedAt": "2026-12-12T11:30:50.627Z"
   }
 }

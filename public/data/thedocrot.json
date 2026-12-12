@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-11T21:27:27.224Z",
+  "updatedAt": "2026-12-12T11:30:35.637Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "k8bC1FxEplaFqK4pZ6zYPcWmW_U",
+    "etag": "Jm5Owlu8nAyJwem2cTRPDGkBMLE",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1228555",
+      "viewCount": "1229621",
       "subscriberCount": "743",
       "hiddenSubscriberCount": false,
-      "videoCount": "3111"
+      "videoCount": "3115"
     },
     "brandingSettings": {
       "channel": {
@@ -61,127 +61,36 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "KZ-l6Mo19vXKKthJ2CKCMwlELLM",
+      "etag": "q2r9jLSqmkgvoAkpmLjhExTfnDQ",
       "id": "YdWGD82dE08",
       "snippet": {
-        "publishedAt": "2026-12-11T20:40:16Z",
+        "publishedAt": "2026-12-12T10:26:46Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/default.jpg?v=6b1c603b",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg?v=6b1c603b",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/hqdefault.jpg?v=6b1c603b",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/sddefault.jpg?v=6b1c603b",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/maxresdefault.jpg?v=6b1c603b",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "8",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-11T20:40:31Z",
-        "scheduledStartTime": "2026-12-11T20:40:14Z",
-        "scheduledEndTime": "2026-12-11T21:42:22Z",
-        "concurrentViewers": "4",
-        "activeLiveChatId": "Cg0KC1lkV0dEODJkRTA4KicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILWWRXR0Q4MmRFMDg"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "AxKjlH9PgMgjPCXNzt7cy005o5M",
-      "id": "aH-M3WguWnA",
-      "snippet": {
-        "publishedAt": "2026-12-11T19:56:03Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/default.jpg?v=6b1c556d",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg?v=6b1c556d",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/hqdefault.jpg?v=6b1c556d",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/sddefault.jpg?v=6b1c556d",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/maxresdefault.jpg?v=6b1c556d",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -211,16 +120,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT42M47S",
+        "duration": "PT1H27M47S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -228,10 +137,240 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "8",
-        "likeCount": "2",
+        "viewCount": "30",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-11T20:40:31Z",
+        "actualEndTime": "2026-12-11T22:08:16Z",
+        "scheduledStartTime": "2026-12-11T20:40:14Z",
+        "scheduledEndTime": "2026-12-11T22:22:22Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "5GWdxNnbqYpGJ0Pi7YE2kE4zQhE",
+      "id": "PwBsApFs-60",
+      "snippet": {
+        "publishedAt": "2026-12-12T10:18:54Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "YOU KNOW WHAT'S COMING!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
+        "description": "PIGEON!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "YOU KNOW WHAT'S COMING!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
+          "description": "PIGEON!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "240",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "6ehksqwZeTQoUP-R0Rz3-6fQyXI",
+      "id": "gGZ8J-mY4Fg",
+      "snippet": {
+        "publishedAt": "2026-12-12T10:16:49Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "DID THE WINDOW DO ME DIRTY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight",
+        "description": "I think it did!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "DID THE WINDOW DO ME DIRTY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight",
+          "description": "I think it did!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT46S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "672",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "YDO22Kycyv4V7-8EKXLhG0JLXXU",
+      "id": "aH-M3WguWnA",
+      "snippet": {
+        "publishedAt": "2026-12-12T08:53:52Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT42M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "23",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-11T19:56:16Z",
@@ -242,7 +381,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UCT08hGszEjfGDf03ms1_USG2V0",
+      "etag": "nG6UejmHcTU9QvsVRgJwlG8zeis",
       "id": "XA5Zh4WjLxs",
       "snippet": {
         "publishedAt": "2026-12-11T10:28:22Z",
@@ -304,15 +443,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "qsllJFeRxSR-CsU58k48flOvSRU",
+      "etag": "8p0PpFbd7J1CyjSLk1tpab25Ceg",
       "id": "F-jWb4QAtcs",
       "snippet": {
         "publishedAt": "2026-12-11T09:41:45Z",
@@ -374,7 +513,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "75",
+        "viewCount": "80",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -382,7 +521,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8gsxPEY9ekUb70A_s58HcLNtpAA",
+      "etag": "WXi3VWpBb5CfJqQ6_B_xiPHUSMA",
       "id": "a6wwqBsjVYk",
       "snippet": {
         "publishedAt": "2026-12-11T09:39:40Z",
@@ -444,15 +583,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "835",
+        "viewCount": "904",
         "likeCount": "5",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "HtSTKeBDxyruV4NW39ZMvG3BW1E",
+      "etag": "KPLhgacxq_ZS9FiHPlnbycjHhH4",
       "id": "CGafZJCQQIM",
       "snippet": {
         "publishedAt": "2026-12-10T10:10:44Z",
@@ -514,15 +653,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "25",
+        "viewCount": "31",
         "likeCount": "1",
         "favoriteCount": "0",
-        "commentCount": "7"
+        "commentCount": "8"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "J57R2f8zqNR9x6uXe1FMQa_fWho",
+      "etag": "3n6QN5IwWv2bPn6f-JXOVUJ3Cyg",
       "id": "xS1xdLqIRMA",
       "snippet": {
         "publishedAt": "2026-12-10T09:57:57Z",
@@ -584,7 +723,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "146",
+        "viewCount": "168",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -592,7 +731,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "2y05jdAl1eeTAH4w-MbkqGPMeJY",
+      "etag": "2zAY3v_NaQ7DYBeGSxdmDxaPUbE",
       "id": "5cDUJDsGKbQ",
       "snippet": {
         "publishedAt": "2026-12-10T09:56:00Z",
@@ -654,7 +793,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "84",
+        "viewCount": "91",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -752,7 +891,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QPgLGnaxIfk_SeWOhvmrnvv-RDc",
+      "etag": "4sD-LYZ-ppXKBzqdx-A1gkmunKg",
       "id": "twIv2ahR-gE",
       "snippet": {
         "publishedAt": "2026-12-09T22:13:10Z",
@@ -827,7 +966,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "130",
+        "viewCount": "133",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -841,7 +980,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kF3Ne8ar_wKvzPMT-5qnOUgCcZ0",
+      "etag": "P50UhJP_ecZUCQI3YnfX4BOMYxI",
       "id": "K-mhkUq2k2A",
       "snippet": {
         "publishedAt": "2026-12-09T09:18:34Z",
@@ -882,8 +1021,7 @@
         "localized": {
           "title": "ADEPTING IS PRETTY FUN!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
           "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT12M46S",
@@ -903,7 +1041,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "15",
+        "viewCount": "16",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -911,7 +1049,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FLRoz0WjncJ8rY3yYK4srX1yJus",
+      "etag": "nv9rqolMjfAJh-BtbOO0ps335fI",
       "id": "6IEqhxyzJQs",
       "snippet": {
         "publishedAt": "2026-12-09T09:09:59Z",
@@ -952,8 +1090,7 @@
         "localized": {
           "title": "STAY ON YOUR LINE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
           "description": "ARRRGYLE!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT32S",
@@ -981,7 +1118,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XN0wdheDTyBcHtAwZbrkXy1sX0k",
+      "etag": "Qvr7oFbG0QNd-Kh0ZVrRHGsJXi0",
       "id": "hwHO7MsbSk8",
       "snippet": {
         "publishedAt": "2026-12-09T09:08:16Z",
@@ -1022,8 +1159,7 @@
         "localized": {
           "title": "SOME DOC BALL KNOWLEDGE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
           "description": "I had a feeling that the hatch spawns inside on that map!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT23S",
@@ -1051,7 +1187,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NEoY_1a5vEi7gJoGyb1DCgsGHDI",
+      "etag": "ItfuTZxLmDDsf36Hvnq3m7hND9Q",
       "id": "G8mqf12yAFA",
       "snippet": {
         "publishedAt": "2026-12-08T22:26:41Z",
@@ -1127,7 +1263,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "60",
+        "viewCount": "78",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -1141,7 +1277,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3rzTmgFShhY2gdERH1hS2_0TBJw",
+      "etag": "zxHBsP1484olYA5K_ysxwDvpecg",
       "id": "UNGbS-xjVBE",
       "snippet": {
         "publishedAt": "2026-12-08T10:30:29Z",
@@ -1202,7 +1338,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "83",
+        "viewCount": "84",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -1755,7 +1891,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GxY2ntxYnjKAm921LKnfbZnnnWQ",
+      "etag": "WwcrZTfGHey6PIfa22_1fL5e-0A",
       "id": "KB4Ct3PJN5I",
       "snippet": {
         "publishedAt": "2026-12-06T10:33:19Z",
@@ -4471,200 +4607,41 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "UvnWBbfU3H72YYr1s33Z8W-Tjp4",
-      "id": "vdjPr6heYwc",
-      "snippet": {
-        "publishedAt": "2026-11-26T09:42:14Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "GET OVER HERE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
-        "description": "I'm not good enough to be doing all that...",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/vdjPr6heYwc/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/vdjPr6heYwc/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/vdjPr6heYwc/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/vdjPr6heYwc/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/vdjPr6heYwc/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "GET OVER HERE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
-          "description": "I'm not good enough to be doing all that..."
-        }
-      },
-      "contentDetails": {
-        "duration": "PT33S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "66",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "sGf-RtV0bBQjobKrcpozvJ6awXE",
-      "id": "_2YWtRb8zno",
-      "snippet": {
-        "publishedAt": "2026-11-25T22:42:58Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "ART THE CLOWN IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/_2YWtRb8zno/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/_2YWtRb8zno/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/_2YWtRb8zno/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/_2YWtRb8zno/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/_2YWtRb8zno/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "ART THE CLOWN IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT4H55M36S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "62",
-        "likeCount": "6",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-25T17:22:17Z",
-        "actualEndTime": "2026-11-25T22:18:03Z",
-        "scheduledStartTime": "2026-11-25T17:22:02Z",
-        "scheduledEndTime": "2026-11-25T19:24:11Z"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "AxKjlH9PgMgjPCXNzt7cy005o5M",
-      "id": "aH-M3WguWnA",
+      "etag": "q2r9jLSqmkgvoAkpmLjhExTfnDQ",
+      "id": "YdWGD82dE08",
       "snippet": {
-        "publishedAt": "2026-12-11T19:56:03Z",
+        "publishedAt": "2026-12-12T10:26:46Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/default.jpg?v=6b1c556d",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg?v=6b1c556d",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/hqdefault.jpg?v=6b1c556d",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/sddefault.jpg?v=6b1c556d",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/maxresdefault.jpg?v=6b1c556d",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -4694,16 +4671,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT42M47S",
+        "duration": "PT1H27M47S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -4711,10 +4688,100 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "8",
-        "likeCount": "2",
+        "viewCount": "30",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-11T20:40:31Z",
+        "actualEndTime": "2026-12-11T22:08:16Z",
+        "scheduledStartTime": "2026-12-11T20:40:14Z",
+        "scheduledEndTime": "2026-12-11T22:22:22Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "YDO22Kycyv4V7-8EKXLhG0JLXXU",
+      "id": "aH-M3WguWnA",
+      "snippet": {
+        "publishedAt": "2026-12-12T08:53:52Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT42M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "23",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-11T19:56:16Z",
@@ -4725,7 +4792,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QPgLGnaxIfk_SeWOhvmrnvv-RDc",
+      "etag": "4sD-LYZ-ppXKBzqdx-A1gkmunKg",
       "id": "twIv2ahR-gE",
       "snippet": {
         "publishedAt": "2026-12-09T22:13:10Z",
@@ -4800,7 +4867,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "130",
+        "viewCount": "133",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4904,7 +4971,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NEoY_1a5vEi7gJoGyb1DCgsGHDI",
+      "etag": "ItfuTZxLmDDsf36Hvnq3m7hND9Q",
       "id": "G8mqf12yAFA",
       "snippet": {
         "publishedAt": "2026-12-08T22:26:41Z",
@@ -4980,7 +5047,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "60",
+        "viewCount": "78",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -5081,222 +5148,76 @@
         "scheduledStartTime": "2026-12-07T18:25:47Z",
         "scheduledEndTime": "2026-12-07T20:27:55Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "mqrQoajK7l34BYRItID1NqFMzck",
-      "id": "qrqPOHuxJLA",
-      "snippet": {
-        "publishedAt": "2026-12-06T22:23:19Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT3H3M9S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "82",
-        "likeCount": "7",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-06T19:00:43Z",
-        "actualEndTime": "2026-12-06T22:03:56Z",
-        "scheduledStartTime": "2026-12-06T19:00:29Z",
-        "scheduledEndTime": "2026-12-06T22:22:36Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "KZ-l6Mo19vXKKthJ2CKCMwlELLM",
-    "id": "YdWGD82dE08",
-    "snippet": {
-      "publishedAt": "2026-12-11T20:40:16Z",
-      "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-      "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-      "description": "GOOD VIBES!!! :)",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/YdWGD82dE08/default.jpg?v=6b1c603b",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg?v=6b1c603b",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/YdWGD82dE08/hqdefault.jpg?v=6b1c603b",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/YdWGD82dE08/sddefault.jpg?v=6b1c603b",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/YdWGD82dE08/maxresdefault.jpg?v=6b1c603b",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "the docrot",
-      "tags": [
-        "#DBD",
-        "#DEADBYDAYLIGHT",
-        "#ENTERTAINMENT",
-        "#FORYOU",
-        "#FUNNY",
-        "#GAMING",
-        "#HORROR",
-        "#PS5Live",
-        "#SCARY",
-        "Dead by Daylight",
-        "PlayStation 5",
-        "Sony Interactive Entertainment"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-GB",
-      "localized": {
-        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)"
-      },
-      "defaultAudioLanguage": "en-GB"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "8",
-      "likeCount": "2",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-11T20:40:31Z",
-      "scheduledStartTime": "2026-12-11T20:40:14Z",
-      "scheduledEndTime": "2026-12-11T21:42:22Z",
-      "concurrentViewers": "4",
-      "activeLiveChatId": "Cg0KC1lkV0dEODJkRTA4KicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILWWRXR0Q4MmRFMDg"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
     {
       "id": "YdWGD82dE08",
       "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
       "label": "YouTube",
-      "publishedAt": "2026-12-11T20:40:16Z",
+      "publishedAt": "2026-12-12T10:26:46Z",
       "startedAt": "2026-12-11T20:40:31Z",
-      "endedAt": null,
+      "endedAt": "2026-12-11T22:08:16Z",
       "scheduledAt": "2026-12-11T20:40:14Z",
-      "duration": "P0D",
+      "duration": "PT1H27M47S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg?v=6b1c603b",
+      "thumbnail": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=YdWGD82dE08",
-      "views": "8",
-      "live": true,
+      "views": "30",
+      "live": false,
       "wasLive": true
+    },
+    {
+      "id": "PwBsApFs-60",
+      "title": "YOU KNOW WHAT'S COMING!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
+      "label": "YouTube",
+      "publishedAt": "2026-12-12T10:18:54Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT21S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/PwBsApFs-60/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PwBsApFs-60",
+      "views": "240",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "gGZ8J-mY4Fg",
+      "title": "DID THE WINDOW DO ME DIRTY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight",
+      "label": "YouTube",
+      "publishedAt": "2026-12-12T10:16:49Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT46S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gGZ8J-mY4Fg",
+      "views": "672",
+      "live": false,
+      "wasLive": false
     },
     {
       "id": "aH-M3WguWnA",
       "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
       "label": "YouTube",
-      "publishedAt": "2026-12-11T19:56:03Z",
+      "publishedAt": "2026-12-12T08:53:52Z",
       "startedAt": "2026-12-11T19:56:16Z",
       "endedAt": "2026-12-11T20:39:03Z",
       "scheduledAt": "2026-12-11T19:56:02Z",
-      "duration": "PT42M47S",
+      "duration": "PT42M40S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg?v=6b1c556d",
+      "thumbnail": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=aH-M3WguWnA",
-      "views": "8",
+      "views": "23",
       "live": false,
       "wasLive": true
     },
@@ -5313,7 +5234,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/XA5Zh4WjLxs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=XA5Zh4WjLxs",
-      "views": "4",
+      "views": "7",
       "live": false,
       "wasLive": false
     },
@@ -5330,7 +5251,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/F-jWb4QAtcs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=F-jWb4QAtcs",
-      "views": "75",
+      "views": "80",
       "live": false,
       "wasLive": false
     },
@@ -5347,7 +5268,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/a6wwqBsjVYk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=a6wwqBsjVYk",
-      "views": "835",
+      "views": "904",
       "live": false,
       "wasLive": false
     },
@@ -5364,7 +5285,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/CGafZJCQQIM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=CGafZJCQQIM",
-      "views": "25",
+      "views": "31",
       "live": false,
       "wasLive": false
     },
@@ -5381,7 +5302,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/xS1xdLqIRMA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xS1xdLqIRMA",
-      "views": "146",
+      "views": "168",
       "live": false,
       "wasLive": false
     },
@@ -5398,7 +5319,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/5cDUJDsGKbQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=5cDUJDsGKbQ",
-      "views": "84",
+      "views": "91",
       "live": false,
       "wasLive": false
     },
@@ -5432,7 +5353,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/twIv2ahR-gE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=twIv2ahR-gE",
-      "views": "130",
+      "views": "133",
       "live": false,
       "wasLive": true
     },
@@ -5449,7 +5370,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/K-mhkUq2k2A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=K-mhkUq2k2A",
-      "views": "15",
+      "views": "16",
       "live": false,
       "wasLive": false
     },
@@ -5500,7 +5421,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
-      "views": "60",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -5517,7 +5438,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/UNGbS-xjVBE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UNGbS-xjVBE",
-      "views": "83",
+      "views": "84",
       "live": false,
       "wasLive": false
     },
@@ -6251,40 +6172,6 @@
       "views": "378",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "vdjPr6heYwc",
-      "title": "GET OVER HERE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
-      "label": "YouTube",
-      "publishedAt": "2026-11-26T09:42:14Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT33S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/vdjPr6heYwc/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=vdjPr6heYwc",
-      "views": "66",
-      "live": false,
-      "wasLive": false
-    },
-    {
-      "id": "_2YWtRb8zno",
-      "title": "ART THE CLOWN IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-      "label": "YouTube",
-      "publishedAt": "2026-11-25T22:42:58Z",
-      "startedAt": "2026-11-25T17:22:17Z",
-      "endedAt": "2026-11-25T22:18:03Z",
-      "scheduledAt": "2026-11-25T17:22:02Z",
-      "duration": "PT4H55M36S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/_2YWtRb8zno/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=_2YWtRb8zno",
-      "views": "62",
-      "live": false,
-      "wasLive": true
     }
   ],
   "latestLivestreams": [
@@ -6292,33 +6179,33 @@
       "id": "YdWGD82dE08",
       "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
       "label": "Livestream",
-      "publishedAt": "2026-12-11T20:40:16Z",
+      "publishedAt": "2026-12-12T10:26:46Z",
       "startedAt": "2026-12-11T20:40:31Z",
-      "endedAt": null,
+      "endedAt": "2026-12-11T22:08:16Z",
       "scheduledAt": "2026-12-11T20:40:14Z",
-      "duration": "P0D",
+      "duration": "PT1H27M47S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg?v=6b1c603b",
+      "thumbnail": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=YdWGD82dE08",
-      "views": "8",
-      "live": true,
+      "views": "30",
+      "live": false,
       "wasLive": true
     },
     {
       "id": "aH-M3WguWnA",
       "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
       "label": "Livestream",
-      "publishedAt": "2026-12-11T19:56:03Z",
+      "publishedAt": "2026-12-12T08:53:52Z",
       "startedAt": "2026-12-11T19:56:16Z",
       "endedAt": "2026-12-11T20:39:03Z",
       "scheduledAt": "2026-12-11T19:56:02Z",
-      "duration": "PT42M47S",
+      "duration": "PT42M40S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg?v=6b1c556d",
+      "thumbnail": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=aH-M3WguWnA",
-      "views": "8",
+      "views": "23",
       "live": false,
       "wasLive": true
     },
@@ -6335,7 +6222,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/twIv2ahR-gE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=twIv2ahR-gE",
-      "views": "130",
+      "views": "133",
       "live": false,
       "wasLive": true
     },
@@ -6369,7 +6256,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
-      "views": "60",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -6393,19 +6280,36 @@
   ],
   "latestReplays": [
     {
+      "id": "YdWGD82dE08",
+      "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+      "label": "Replay",
+      "publishedAt": "2026-12-12T10:26:46Z",
+      "startedAt": "2026-12-11T20:40:31Z",
+      "endedAt": "2026-12-11T22:08:16Z",
+      "scheduledAt": "2026-12-11T20:40:14Z",
+      "duration": "PT1H27M47S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=YdWGD82dE08",
+      "views": "30",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "aH-M3WguWnA",
       "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
       "label": "Replay",
-      "publishedAt": "2026-12-11T19:56:03Z",
+      "publishedAt": "2026-12-12T08:53:52Z",
       "startedAt": "2026-12-11T19:56:16Z",
       "endedAt": "2026-12-11T20:39:03Z",
       "scheduledAt": "2026-12-11T19:56:02Z",
-      "duration": "PT42M47S",
+      "duration": "PT42M40S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg?v=6b1c556d",
+      "thumbnail": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=aH-M3WguWnA",
-      "views": "8",
+      "views": "23",
       "live": false,
       "wasLive": true
     },
@@ -6422,7 +6326,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/twIv2ahR-gE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=twIv2ahR-gE",
-      "views": "130",
+      "views": "133",
       "live": false,
       "wasLive": true
     },
@@ -6456,7 +6360,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/G8mqf12yAFA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=G8mqf12yAFA",
-      "views": "60",
+      "views": "78",
       "live": false,
       "wasLive": true
     },
@@ -6476,46 +6380,13 @@
       "views": "87",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "qrqPOHuxJLA",
-      "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
-      "label": "Replay",
-      "publishedAt": "2026-12-06T22:23:19Z",
-      "startedAt": "2026-12-06T19:00:43Z",
-      "endedAt": "2026-12-06T22:03:56Z",
-      "scheduledAt": "2026-12-06T19:00:29Z",
-      "duration": "PT3H3M9S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "82",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "YdWGD82dE08",
-      "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-      "label": "Live now",
-      "publishedAt": "2026-12-11T20:40:16Z",
-      "startedAt": "2026-12-11T20:40:31Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-11T20:40:14Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg?v=6b1c603b",
-      "url": "https://www.youtube.com/watch?v=YdWGD82dE08",
-      "views": "8",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-11T21:27:27.224Z",
-    "expiresAt": "2026-12-11T22:12:27.224Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-12T11:30:35.637Z",
+    "expiresAt": "2026-12-12T12:15:35.637Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6526,127 +6397,36 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "KZ-l6Mo19vXKKthJ2CKCMwlELLM",
+      "etag": "q2r9jLSqmkgvoAkpmLjhExTfnDQ",
       "id": "YdWGD82dE08",
       "snippet": {
-        "publishedAt": "2026-12-11T20:40:16Z",
+        "publishedAt": "2026-12-12T10:26:46Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/default.jpg?v=6b1c603b",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg?v=6b1c603b",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/hqdefault.jpg?v=6b1c603b",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/sddefault.jpg?v=6b1c603b",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/maxresdefault.jpg?v=6b1c603b",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "8",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-11T20:40:31Z",
-        "scheduledStartTime": "2026-12-11T20:40:14Z",
-        "scheduledEndTime": "2026-12-11T21:42:22Z",
-        "concurrentViewers": "4",
-        "activeLiveChatId": "Cg0KC1lkV0dEODJkRTA4KicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILWWRXR0Q4MmRFMDg"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "AxKjlH9PgMgjPCXNzt7cy005o5M",
-      "id": "aH-M3WguWnA",
-      "snippet": {
-        "publishedAt": "2026-12-11T19:56:03Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/default.jpg?v=6b1c556d",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg?v=6b1c556d",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/hqdefault.jpg?v=6b1c556d",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/sddefault.jpg?v=6b1c556d",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/maxresdefault.jpg?v=6b1c556d",
+            "url": "https://i.ytimg.com/vi/YdWGD82dE08/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -6676,16 +6456,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT42M47S",
+        "duration": "PT1H27M47S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -6693,10 +6473,240 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "8",
-        "likeCount": "2",
+        "viewCount": "30",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-11T20:40:31Z",
+        "actualEndTime": "2026-12-11T22:08:16Z",
+        "scheduledStartTime": "2026-12-11T20:40:14Z",
+        "scheduledEndTime": "2026-12-11T22:22:22Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "5GWdxNnbqYpGJ0Pi7YE2kE4zQhE",
+      "id": "PwBsApFs-60",
+      "snippet": {
+        "publishedAt": "2026-12-12T10:18:54Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "YOU KNOW WHAT'S COMING!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
+        "description": "PIGEON!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PwBsApFs-60/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "YOU KNOW WHAT'S COMING!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
+          "description": "PIGEON!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "240",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "6ehksqwZeTQoUP-R0Rz3-6fQyXI",
+      "id": "gGZ8J-mY4Fg",
+      "snippet": {
+        "publishedAt": "2026-12-12T10:16:49Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "DID THE WINDOW DO ME DIRTY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight",
+        "description": "I think it did!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gGZ8J-mY4Fg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "DID THE WINDOW DO ME DIRTY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight",
+          "description": "I think it did!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT46S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "672",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "YDO22Kycyv4V7-8EKXLhG0JLXXU",
+      "id": "aH-M3WguWnA",
+      "snippet": {
+        "publishedAt": "2026-12-12T08:53:52Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT42M40S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "23",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-11T19:56:16Z",
@@ -6707,7 +6717,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UCT08hGszEjfGDf03ms1_USG2V0",
+      "etag": "nG6UejmHcTU9QvsVRgJwlG8zeis",
       "id": "XA5Zh4WjLxs",
       "snippet": {
         "publishedAt": "2026-12-11T10:28:22Z",
@@ -6769,15 +6779,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "qsllJFeRxSR-CsU58k48flOvSRU",
+      "etag": "8p0PpFbd7J1CyjSLk1tpab25Ceg",
       "id": "F-jWb4QAtcs",
       "snippet": {
         "publishedAt": "2026-12-11T09:41:45Z",
@@ -6839,7 +6849,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "75",
+        "viewCount": "80",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6847,7 +6857,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8gsxPEY9ekUb70A_s58HcLNtpAA",
+      "etag": "WXi3VWpBb5CfJqQ6_B_xiPHUSMA",
       "id": "a6wwqBsjVYk",
       "snippet": {
         "publishedAt": "2026-12-11T09:39:40Z",
@@ -6909,15 +6919,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "835",
+        "viewCount": "904",
         "likeCount": "5",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "HtSTKeBDxyruV4NW39ZMvG3BW1E",
+      "etag": "KPLhgacxq_ZS9FiHPlnbycjHhH4",
       "id": "CGafZJCQQIM",
       "snippet": {
         "publishedAt": "2026-12-10T10:10:44Z",
@@ -6979,15 +6989,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "25",
+        "viewCount": "31",
         "likeCount": "1",
         "favoriteCount": "0",
-        "commentCount": "7"
+        "commentCount": "8"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "J57R2f8zqNR9x6uXe1FMQa_fWho",
+      "etag": "3n6QN5IwWv2bPn6f-JXOVUJ3Cyg",
       "id": "xS1xdLqIRMA",
       "snippet": {
         "publishedAt": "2026-12-10T09:57:57Z",
@@ -7049,7 +7059,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "146",
+        "viewCount": "168",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -7057,7 +7067,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "2y05jdAl1eeTAH4w-MbkqGPMeJY",
+      "etag": "2zAY3v_NaQ7DYBeGSxdmDxaPUbE",
       "id": "5cDUJDsGKbQ",
       "snippet": {
         "publishedAt": "2026-12-10T09:56:00Z",
@@ -7119,7 +7129,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "84",
+        "viewCount": "91",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7217,7 +7227,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QPgLGnaxIfk_SeWOhvmrnvv-RDc",
+      "etag": "4sD-LYZ-ppXKBzqdx-A1gkmunKg",
       "id": "twIv2ahR-gE",
       "snippet": {
         "publishedAt": "2026-12-09T22:13:10Z",
@@ -7292,7 +7302,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "130",
+        "viewCount": "133",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7306,7 +7316,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kF3Ne8ar_wKvzPMT-5qnOUgCcZ0",
+      "etag": "P50UhJP_ecZUCQI3YnfX4BOMYxI",
       "id": "K-mhkUq2k2A",
       "snippet": {
         "publishedAt": "2026-12-09T09:18:34Z",
@@ -7347,8 +7357,7 @@
         "localized": {
           "title": "ADEPTING IS PRETTY FUN!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
           "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT12M46S",
@@ -7368,7 +7377,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "15",
+        "viewCount": "16",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -7376,7 +7385,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FLRoz0WjncJ8rY3yYK4srX1yJus",
+      "etag": "nv9rqolMjfAJh-BtbOO0ps335fI",
       "id": "6IEqhxyzJQs",
       "snippet": {
         "publishedAt": "2026-12-09T09:09:59Z",
@@ -7417,8 +7426,7 @@
         "localized": {
           "title": "STAY ON YOUR LINE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
           "description": "ARRRGYLE!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT32S",
@@ -7446,7 +7454,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "XN0wdheDTyBcHtAwZbrkXy1sX0k",
+      "etag": "Qvr7oFbG0QNd-Kh0ZVrRHGsJXi0",
       "id": "hwHO7MsbSk8",
       "snippet": {
         "publishedAt": "2026-12-09T09:08:16Z",
@@ -7487,8 +7495,7 @@
         "localized": {
           "title": "SOME DOC BALL KNOWLEDGE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
           "description": "I had a feeling that the hatch spawns inside on that map!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT23S",
@@ -7516,7 +7523,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NEoY_1a5vEi7gJoGyb1DCgsGHDI",
+      "etag": "ItfuTZxLmDDsf36Hvnq3m7hND9Q",
       "id": "G8mqf12yAFA",
       "snippet": {
         "publishedAt": "2026-12-08T22:26:41Z",
@@ -7592,7 +7599,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "60",
+        "viewCount": "78",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -7606,7 +7613,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3rzTmgFShhY2gdERH1hS2_0TBJw",
+      "etag": "zxHBsP1484olYA5K_ysxwDvpecg",
       "id": "UNGbS-xjVBE",
       "snippet": {
         "publishedAt": "2026-12-08T10:30:29Z",
@@ -7667,7 +7674,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "83",
+        "viewCount": "84",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -8220,7 +8227,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "GxY2ntxYnjKAm921LKnfbZnnnWQ",
+      "etag": "WwcrZTfGHey6PIfa22_1fL5e-0A",
       "id": "KB4Ct3PJN5I",
       "snippet": {
         "publishedAt": "2026-12-06T10:33:19Z",
@@ -12215,7 +12222,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hLczIY7_skWxRnzDYff_RExFtDY",
+      "etag": "4FPOjywXI4ykMp_p-YKon0whhYY",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -12276,7 +12283,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "172",
+        "viewCount": "173",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -15086,7 +15093,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "2vQjfQ528SjXNLH-AJT-pMETf-E",
+      "etag": "hAILPxw8gUni31QhrBodziS6YqI",
       "id": "u6cOFmZ6PD8",
       "snippet": {
         "publishedAt": "2026-11-10T10:05:57Z",
@@ -15155,7 +15162,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "M6ZwjgKfebEF1eIXbKm7Ho3InGY",
+      "etag": "GPrUTgwMLuwSaA9ejaYA6X9Nt3k",
       "id": "MpFIqYbTRqA",
       "snippet": {
         "publishedAt": "2026-11-10T10:03:06Z",
@@ -15224,7 +15231,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "gOTuKQx3qrUUNswm0mcFc7KW7wA",
+      "etag": "6RiO84nq3KV-NNsovOlkFL76CvE",
       "id": "8nWlqyw_b9I",
       "snippet": {
         "publishedAt": "2026-11-09T22:55:14Z",
@@ -15542,7 +15549,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "sbjnr3_n3Vw3GX526wqSFSYGyOU",
+      "etag": "B64yaYe6xplRXxALWYbtE2FGQWo",
       "id": "enbkJI1_yxo",
       "snippet": {
         "publishedAt": "2026-11-08T10:12:48Z",
@@ -15603,7 +15610,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "437",
+        "viewCount": "438",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -17116,7 +17123,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Cp8pm5XXUPaRDDD-nn3vyNa_RWE",
+      "etag": "cjmvrX0L9mOYEWqG5XW8uOP2PaQ",
       "id": "gSVhAvFAqqc",
       "snippet": {
         "publishedAt": "2026-11-02T09:47:01Z",
@@ -17177,7 +17184,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1052",
+        "viewCount": "1054",
         "likeCount": "11",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17749,165 +17756,6 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "OjNJBp8ZXxvWa70PlhyC0WoEpt4",
-      "id": "x8TqZpTPi00",
-      "snippet": {
-        "publishedAt": "2026-11-01T09:06:45Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "HALLOWEEN SPECIAL!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/x8TqZpTPi00/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/x8TqZpTPi00/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/x8TqZpTPi00/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/x8TqZpTPi00/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/x8TqZpTPi00/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "HALLOWEEN SPECIAL!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H44M41S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "122",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-10-31T18:59:53Z",
-        "actualEndTime": "2026-10-31T20:44:31Z",
-        "scheduledStartTime": "2026-10-31T18:59:39Z",
-        "scheduledEndTime": "2026-10-31T21:01:47Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "xpNkPIYOlDi-FB10d6NexYmyL4Q",
-      "id": "DAIi6ij0WBg",
-      "snippet": {
-        "publishedAt": "2026-10-31T10:08:45Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "WHO SPAMMED JUMPSCARES!?! #fortnite #foryou #gaming #shorts #reels #entertainment #horror #halloween",
-        "description": "Happy Halloween!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/DAIi6ij0WBg/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/DAIi6ij0WBg/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/DAIi6ij0WBg/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/DAIi6ij0WBg/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/DAIi6ij0WBg/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "WHO SPAMMED JUMPSCARES!?! #fortnite #foryou #gaming #shorts #reels #entertainment #horror #halloween",
-          "description": "Happy Halloween!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT57S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "46",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "5"
-      }
     }
   ],
   "playlists": [],
@@ -17916,21 +17764,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T21:27:27.224Z"
+      "updatedAt": "2026-12-12T11:30:35.637Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T21:27:27.224Z"
+      "updatedAt": "2026-12-12T11:30:35.637Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-11T21:27:27.224Z"
+      "updatedAt": "2026-12-12T11:30:35.637Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-11T21:27:27.224Z",
-    "evaluatedAt": "2026-12-11T21:27:29.999Z"
+    "observedAt": "2026-12-12T11:30:35.637Z",
+    "evaluatedAt": "2026-12-12T11:30:38.178Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-13T03:19:26.701Z",
+  "updatedAt": "2026-12-13T18:29:38.430Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "qgKjXozHpRsZOC9G4Y_4Vu-Cbx8",
+    "etag": "gnJhVyD8WF70j7UI6UNAY37SA7Y",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,8 +43,8 @@
       }
     },
     "statistics": {
-      "viewCount": "69671",
-      "subscriberCount": "102",
+      "viewCount": "70472",
+      "subscriberCount": "103",
       "hiddenSubscriberCount": false,
       "videoCount": "213"
     },
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "Eau_dtLJl0bFfRCZsCwGJSUdCbg",
+      "etag": "A_FSeVZI9amXPCq0dXEy1Ylfk0U",
       "id": "z_GXUpdnNhk",
       "snippet": {
         "publishedAt": "2026-12-12T14:52:33Z",
@@ -131,7 +131,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "729",
+        "viewCount": "817",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -958,7 +958,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/z_GXUpdnNhk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=z_GXUpdnNhk",
-      "views": "729",
+      "views": "817",
       "live": false,
       "wasLive": false
     },
@@ -1259,8 +1259,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-13T03:19:26.701Z",
-    "expiresAt": "2026-12-13T04:04:26.701Z",
+    "checkedAt": "2026-12-13T18:29:38.430Z",
+    "expiresAt": "2026-12-13T19:14:38.430Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1271,7 +1271,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "Eau_dtLJl0bFfRCZsCwGJSUdCbg",
+      "etag": "A_FSeVZI9amXPCq0dXEy1Ylfk0U",
       "id": "z_GXUpdnNhk",
       "snippet": {
         "publishedAt": "2026-12-12T14:52:33Z",
@@ -1338,7 +1338,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "729",
+        "viewCount": "817",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2737,7 +2737,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Ti_skj0us6oCqjleBKEuKQfC_n8",
+      "etag": "S8udRCgLlNh9EQ7Gy5NqsKDko7Y",
       "id": "sdWD4pR-srA",
       "snippet": {
         "publishedAt": "2026-11-03T13:19:46Z",
@@ -2778,7 +2778,8 @@
         "localized": {
           "title": "trying to not suck at the game #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H36M33S",
@@ -8588,21 +8589,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-13T03:19:26.701Z"
+      "updatedAt": "2026-12-13T18:29:38.430Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-13T03:19:26.701Z"
+      "updatedAt": "2026-12-13T18:29:38.430Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-13T03:19:26.701Z"
+      "updatedAt": "2026-12-13T18:29:38.430Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-13T03:19:26.701Z",
-    "evaluatedAt": "2026-12-13T03:19:27.365Z"
+    "observedAt": "2026-12-13T18:29:38.430Z",
+    "evaluatedAt": "2026-12-13T18:29:39.562Z"
   }
 }

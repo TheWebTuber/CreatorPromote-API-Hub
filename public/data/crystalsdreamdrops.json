@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "crystalsdreamdrops",
   "label": "Crystalsdreamdrops",
-  "updatedAt": "2026-12-12T11:30:49.406Z",
+  "updatedAt": "2026-12-13T03:19:31.194Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -294,7 +294,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "1Xsc46SvYTij8-An07TVnkV63Rs",
+      "etag": "DS5tyU5V4uIoY4VscidIvOJei5A",
       "id": "dSpW4gBhgWw",
       "snippet": {
         "publishedAt": "2026-06-17T04:04:40Z",
@@ -337,7 +337,8 @@
         "localized": {
           "title": "Resident evil 0 ep 1",
           "description": ""
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H44M40S",
@@ -754,7 +755,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "1Xsc46SvYTij8-An07TVnkV63Rs",
+      "etag": "DS5tyU5V4uIoY4VscidIvOJei5A",
       "id": "dSpW4gBhgWw",
       "snippet": {
         "publishedAt": "2026-06-17T04:04:40Z",
@@ -797,7 +798,8 @@
         "localized": {
           "title": "Resident evil 0 ep 1",
           "description": ""
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H44M40S",
@@ -1295,8 +1297,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-12T11:30:49.406Z",
-    "expiresAt": "2026-12-12T12:15:49.406Z",
+    "checkedAt": "2026-12-13T03:19:31.194Z",
+    "expiresAt": "2026-12-13T04:04:31.194Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1618,7 +1620,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "1Xsc46SvYTij8-An07TVnkV63Rs",
+      "etag": "DS5tyU5V4uIoY4VscidIvOJei5A",
       "id": "dSpW4gBhgWw",
       "snippet": {
         "publishedAt": "2026-06-17T04:04:40Z",
@@ -1661,7 +1663,8 @@
         "localized": {
           "title": "Resident evil 0 ep 1",
           "description": ""
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H44M40S",
@@ -3211,21 +3214,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:49.406Z"
+      "updatedAt": "2026-12-13T03:19:31.194Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:49.406Z"
+      "updatedAt": "2026-12-13T03:19:31.194Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:49.406Z"
+      "updatedAt": "2026-12-13T03:19:31.194Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-12T11:30:49.406Z",
-    "evaluatedAt": "2026-12-12T11:30:49.889Z"
+    "observedAt": "2026-12-13T03:19:31.194Z",
+    "evaluatedAt": "2026-12-13T03:19:31.564Z"
   }
 }

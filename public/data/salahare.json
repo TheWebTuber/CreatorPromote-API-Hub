@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-12T11:30:49.890Z",
+  "updatedAt": "2026-12-13T03:19:31.566Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-12T11:30:49.890Z",
-    "expiresAt": "2026-12-12T12:15:49.890Z",
+    "checkedAt": "2026-12-13T03:19:31.566Z",
+    "expiresAt": "2026-12-13T04:04:31.566Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -4449,7 +4449,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Etm4xhn2Cljvz7fgTB-SQAyRJNw",
+      "etag": "4_NRIJ9cJWHvxsyceiCqTCVqntg",
       "id": "aXHHpvNTqEA",
       "snippet": {
         "publishedAt": "2019-11-05T06:53:22Z",
@@ -5903,7 +5903,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MRc3yDhpwiV9ofSZstugy3JG2xg",
+      "etag": "reSmQL6se3UNvSJE6F75uxUs7L8",
       "id": "dv52mKIa40Q",
       "snippet": {
         "publishedAt": "2012-06-17T05:54:21Z",
@@ -5952,8 +5952,7 @@
         "localized": {
           "title": "Livestream 06.15.2012",
           "description": "The unedited (except for speed-up) result of last night's stream."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT4M10S",
@@ -6434,21 +6433,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:49.890Z"
+      "updatedAt": "2026-12-13T03:19:31.566Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:49.890Z"
+      "updatedAt": "2026-12-13T03:19:31.566Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:49.890Z"
+      "updatedAt": "2026-12-13T03:19:31.566Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-12T11:30:49.890Z",
-    "evaluatedAt": "2026-12-12T11:30:50.627Z"
+    "observedAt": "2026-12-13T03:19:31.566Z",
+    "evaluatedAt": "2026-12-13T03:19:32.130Z"
   }
 }

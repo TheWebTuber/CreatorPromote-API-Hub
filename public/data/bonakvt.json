@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-12T11:30:42.894Z",
+  "updatedAt": "2026-12-13T03:19:26.701Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "DO0GcGTCFQeWZv0fbo83SHxT9YU",
+    "etag": "qgKjXozHpRsZOC9G4Y_4Vu-Cbx8",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,10 +43,10 @@
       }
     },
     "statistics": {
-      "viewCount": "69668",
-      "subscriberCount": "100",
+      "viewCount": "69671",
+      "subscriberCount": "102",
       "hiddenSubscriberCount": false,
-      "videoCount": "212"
+      "videoCount": "213"
     },
     "brandingSettings": {
       "channel": {
@@ -64,7 +64,82 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "f9_A0AVGobScHxUkdOKfMhxRmn0",
+      "etag": "Eau_dtLJl0bFfRCZsCwGJSUdCbg",
+      "id": "z_GXUpdnNhk",
+      "snippet": {
+        "publishedAt": "2026-12-12T14:52:33Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "POV: two nerds meet  #vtuber #mtg #shorts #fyp",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "POV: two nerds meet  #vtuber #mtg #shorts #fyp",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT17S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "729",
+        "likeCount": "7",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "np8eqimS1irUuhsoP_yM35BNUgs",
       "id": "s8RxIuDe0KA",
       "snippet": {
         "publishedAt": "2026-12-11T18:32:53Z",
@@ -126,7 +201,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "8",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -424,86 +499,12 @@
         "actualStartTime": "2026-11-28T05:19:15Z",
         "actualEndTime": "2026-11-28T05:29:51Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "_3FbTz42HmkdanCSW8V9WQJ6xi4",
-      "id": "3NmDr6lSf2c",
-      "snippet": {
-        "publishedAt": "2026-11-22T13:59:33Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "my first game with voice chat..  #vtuber #leagueoflegends #fyp",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/3NmDr6lSf2c/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/3NmDr6lSf2c/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/3NmDr6lSf2c/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/3NmDr6lSf2c/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/3NmDr6lSf2c/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "leagueoflegends",
-          "twitch"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "my first game with voice chat..  #vtuber #leagueoflegends #fyp",
-          "description": ""
-        }
-      },
-      "contentDetails": {
-        "duration": "PT27S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "1219",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "f9_A0AVGobScHxUkdOKfMhxRmn0",
+      "etag": "np8eqimS1irUuhsoP_yM35BNUgs",
       "id": "s8RxIuDe0KA",
       "snippet": {
         "publishedAt": "2026-12-11T18:32:53Z",
@@ -565,7 +566,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "8",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -945,6 +946,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "z_GXUpdnNhk",
+      "title": "POV: two nerds meet  #vtuber #mtg #shorts #fyp",
+      "label": "YouTube",
+      "publishedAt": "2026-12-12T14:52:33Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT17S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/z_GXUpdnNhk/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=z_GXUpdnNhk",
+      "views": "729",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "s8RxIuDe0KA",
       "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
       "label": "YouTube",
@@ -957,7 +975,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "5",
+      "views": "8",
       "live": false,
       "wasLive": true
     },
@@ -1028,23 +1046,6 @@
       "views": "7",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "3NmDr6lSf2c",
-      "title": "my first game with voice chat..  #vtuber #leagueoflegends #fyp",
-      "label": "YouTube",
-      "publishedAt": "2026-11-22T13:59:33Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT27S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/3NmDr6lSf2c/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=3NmDr6lSf2c",
-      "views": "1219",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -1061,7 +1062,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "5",
+      "views": "8",
       "live": false,
       "wasLive": true
     },
@@ -1165,7 +1166,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "5",
+      "views": "8",
       "live": false,
       "wasLive": true
     },
@@ -1258,8 +1259,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-12T11:30:42.894Z",
-    "expiresAt": "2026-12-12T12:15:42.894Z",
+    "checkedAt": "2026-12-13T03:19:26.701Z",
+    "expiresAt": "2026-12-13T04:04:26.701Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1270,7 +1271,82 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "f9_A0AVGobScHxUkdOKfMhxRmn0",
+      "etag": "Eau_dtLJl0bFfRCZsCwGJSUdCbg",
+      "id": "z_GXUpdnNhk",
+      "snippet": {
+        "publishedAt": "2026-12-12T14:52:33Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "POV: two nerds meet  #vtuber #mtg #shorts #fyp",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/z_GXUpdnNhk/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "POV: two nerds meet  #vtuber #mtg #shorts #fyp",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT17S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "729",
+        "likeCount": "7",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "np8eqimS1irUuhsoP_yM35BNUgs",
       "id": "s8RxIuDe0KA",
       "snippet": {
         "publishedAt": "2026-12-11T18:32:53Z",
@@ -1332,7 +1408,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "8",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8504,65 +8580,6 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "N245iOOVx_zuiJBgMGxXxke3wEE",
-      "id": "_phZ784WEec",
-      "snippet": {
-        "publishedAt": "2026-07-14T09:12:59Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "I ACTUALLY CARRIED FOR ONCE #vtuber #twitchstreamer #leagueoflegends",
-        "description": "A rare occurence indeed\n\nFollow me at twitch.tv/BonakVT",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/_phZ784WEec/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/_phZ784WEec/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/_phZ784WEec/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          }
-        },
-        "channelTitle": "BonakVT",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "I ACTUALLY CARRIED FOR ONCE #vtuber #twitchstreamer #leagueoflegends",
-          "description": "A rare occurence indeed\n\nFollow me at twitch.tv/BonakVT"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT25M6S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "5",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -8571,21 +8588,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:42.894Z"
+      "updatedAt": "2026-12-13T03:19:26.701Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:42.894Z"
+      "updatedAt": "2026-12-13T03:19:26.701Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-12T11:30:42.894Z"
+      "updatedAt": "2026-12-13T03:19:26.701Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-12T11:30:42.894Z",
-    "evaluatedAt": "2026-12-12T11:30:44.110Z"
+    "observedAt": "2026-12-13T03:19:26.701Z",
+    "evaluatedAt": "2026-12-13T03:19:27.365Z"
   }
 }

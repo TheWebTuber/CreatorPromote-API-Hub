@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-13T18:29:45.428Z",
+  "updatedAt": "2026-12-14T08:17:58.653Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-13T18:29:45.428Z",
-    "expiresAt": "2026-12-13T19:14:45.428Z",
+    "checkedAt": "2026-12-14T08:17:58.653Z",
+    "expiresAt": "2026-12-14T09:02:58.653Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6132,7 +6132,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6Q4ee386e3wd_8ejcl73BZxm4Jw",
+      "etag": "8c21VLKn5ORFqNhDtvmOdZnlcKY",
       "id": "7m9rKVrw7CI",
       "snippet": {
         "publishedAt": "2011-01-25T05:47:57Z",
@@ -6177,8 +6177,7 @@
         "localized": {
           "title": "Forever Love [really old High School project]",
           "description": "So I was scrummaging through my old files when I found this gem I helped create back in 2006 with my Video Editing class. This is the final project, ripped from the class collective DVD. Juli has the original DV tape, so I don't have access to the best quality, but I thought this would be a nice video to share and maybe catch the attention of the staff who helped work on it!\n\nWe really did film in the snow, those poor kids. Looking back, it was amazing how they put up with what Juli and I made them go through the entire semester! I usually ended up taking over ALL the story ideas and then Juli would be the mean boss/cameraman/director. Haha, good times.\n\nCredits:\nStoryboard, Music and Art Direction: Salahare (aka Czarina aka ME), never seen\nDirector and Editor: Juli, never seen, contributed props\nActors: Scott (as Knight), Wiedow (as Maiden/Princess), Bryan (as Evil Mage, aka \"the evil one\"), and Aimee (Fairy in Homecoming Dress)\n\nIf you were in my group for this project, hope this brings back memories!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT3M48S",
@@ -6433,21 +6432,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-13T18:29:45.428Z"
+      "updatedAt": "2026-12-14T08:17:58.653Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-13T18:29:45.428Z"
+      "updatedAt": "2026-12-14T08:17:58.653Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-13T18:29:45.428Z"
+      "updatedAt": "2026-12-14T08:17:58.653Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-13T18:29:45.428Z",
-    "evaluatedAt": "2026-12-13T18:29:46.168Z"
+    "observedAt": "2026-12-14T08:17:58.653Z",
+    "evaluatedAt": "2026-12-14T08:17:59.389Z"
   }
 }

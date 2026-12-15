@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-14T08:17:52.657Z",
+  "updatedAt": "2026-12-15T05:41:42.761Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "VK9Zy_abE_batF7IONfeeQCjUVE",
+    "etag": "d0AKlA0KE2A83s7QOvFWmkLlI6w",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "70497",
+      "viewCount": "70505",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
       "videoCount": "213"
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "iIqPOuSAFRBK0kYGZx20FhzIIrE",
+      "etag": "qHQwmPX22oJUhGPiPCHpIl2QqCA",
       "id": "z_GXUpdnNhk",
       "snippet": {
         "publishedAt": "2026-12-12T14:52:33Z",
@@ -130,7 +130,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "830",
+        "viewCount": "835",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -955,7 +955,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/z_GXUpdnNhk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=z_GXUpdnNhk",
-      "views": "830",
+      "views": "835",
       "live": false,
       "wasLive": false
     },
@@ -1256,8 +1256,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-14T08:17:52.657Z",
-    "expiresAt": "2026-12-14T09:02:52.657Z",
+    "checkedAt": "2026-12-15T05:41:42.761Z",
+    "expiresAt": "2026-12-15T06:26:42.761Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1268,7 +1268,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "iIqPOuSAFRBK0kYGZx20FhzIIrE",
+      "etag": "qHQwmPX22oJUhGPiPCHpIl2QqCA",
       "id": "z_GXUpdnNhk",
       "snippet": {
         "publishedAt": "2026-12-12T14:52:33Z",
@@ -1334,7 +1334,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "830",
+        "viewCount": "835",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2732,7 +2732,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "S8udRCgLlNh9EQ7Gy5NqsKDko7Y",
+      "etag": "8Qqu6qsIBXxqjj3hdlS1Z_0fXPU",
       "id": "sdWD4pR-srA",
       "snippet": {
         "publishedAt": "2026-11-03T13:19:46Z",
@@ -2773,8 +2773,7 @@
         "localized": {
           "title": "trying to not suck at the game #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT2H36M33S",
@@ -7502,7 +7501,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "T_1ZI8QPdDw-OnbueSr8GMTY3u4",
+      "etag": "Qw5aDQiC4R8Heu14_Wwd5pb7XV0",
       "id": "tbtGAgafOzI",
       "snippet": {
         "publishedAt": "2026-07-26T12:41:46Z",
@@ -7568,7 +7567,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "112",
+        "viewCount": "113",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8584,21 +8583,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-14T08:17:52.657Z"
+      "updatedAt": "2026-12-15T05:41:42.761Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-14T08:17:52.657Z"
+      "updatedAt": "2026-12-15T05:41:42.761Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-14T08:17:52.657Z"
+      "updatedAt": "2026-12-15T05:41:42.761Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-14T08:17:52.657Z",
-    "evaluatedAt": "2026-12-14T08:17:53.513Z"
+    "observedAt": "2026-12-15T05:41:42.761Z",
+    "evaluatedAt": "2026-12-15T05:41:43.705Z"
   }
 }

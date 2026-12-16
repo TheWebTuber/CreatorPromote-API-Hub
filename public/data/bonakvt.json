@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-15T05:41:42.761Z",
+  "updatedAt": "2026-12-16T01:34:50.154Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "d0AKlA0KE2A83s7QOvFWmkLlI6w",
+    "etag": "9W1u1VgUNja0Z9TvHLG_N--epxw",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,10 +43,10 @@
       }
     },
     "statistics": {
-      "viewCount": "70505",
+      "viewCount": "70511",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
-      "videoCount": "213"
+      "videoCount": "214"
     },
     "brandingSettings": {
       "channel": {
@@ -62,6 +62,81 @@
     "url": "https://www.youtube.com/channel/UCKE1MnwHQBM8i7Or5K_zcmA"
   },
   "uploads": [
+    {
+      "kind": "youtube#video",
+      "etag": "QB8Geg_6vH4tZVNiz07rNDGBXEU",
+      "id": "jcRvLNXcBX4",
+      "snippet": {
+        "publishedAt": "2026-12-15T16:12:17Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "rule no.1: don't gank yone  #vtuber #leagueoflegends #fyp",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "rule no.1: don't gank yone  #vtuber #leagueoflegends #fyp",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT30S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "276",
+        "likeCount": "5",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "kind": "youtube#video",
       "etag": "qHQwmPX22oJUhGPiPCHpIl2QqCA",
@@ -138,7 +213,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qeTWFBq7PXsG95DIxrQQKesT97A",
+      "etag": "m1sXHOHsi6ANe8JCsx56zUpR3dM",
       "id": "s8RxIuDe0KA",
       "snippet": {
         "publishedAt": "2026-12-11T18:32:53Z",
@@ -199,7 +274,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "7",
+        "viewCount": "8",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -424,85 +499,12 @@
         "actualStartTime": "2026-11-29T09:04:33Z",
         "actualEndTime": "2026-11-29T10:39:00Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "Ajg68NBJj4bfnHBoo8WxWWYHCVg",
-      "id": "MY-5TLy6y38",
-      "snippet": {
-        "publishedAt": "2026-11-28T17:36:41Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
-        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/MY-5TLy6y38/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
-          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT10M34S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "7",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-28T05:19:15Z",
-        "actualEndTime": "2026-11-28T05:29:51Z"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "qeTWFBq7PXsG95DIxrQQKesT97A",
+      "etag": "m1sXHOHsi6ANe8JCsx56zUpR3dM",
       "id": "s8RxIuDe0KA",
       "snippet": {
         "publishedAt": "2026-12-11T18:32:53Z",
@@ -563,7 +565,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "7",
+        "viewCount": "8",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -943,6 +945,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "jcRvLNXcBX4",
+      "title": "rule no.1: don't gank yone  #vtuber #leagueoflegends #fyp",
+      "label": "YouTube",
+      "publishedAt": "2026-12-15T16:12:17Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT30S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/jcRvLNXcBX4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jcRvLNXcBX4",
+      "views": "276",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "z_GXUpdnNhk",
       "title": "POV: two nerds meet  #vtuber #mtg #shorts #fyp",
       "label": "YouTube",
@@ -972,7 +991,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "7",
+      "views": "8",
       "live": false,
       "wasLive": true
     },
@@ -1026,23 +1045,6 @@
       "views": "28",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "MY-5TLy6y38",
-      "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
-      "label": "YouTube",
-      "publishedAt": "2026-11-28T17:36:41Z",
-      "startedAt": "2026-11-28T05:19:15Z",
-      "endedAt": "2026-11-28T05:29:51Z",
-      "scheduledAt": null,
-      "duration": "PT10M34S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/MY-5TLy6y38/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=MY-5TLy6y38",
-      "views": "7",
-      "live": false,
-      "wasLive": true
     }
   ],
   "latestLivestreams": [
@@ -1059,7 +1061,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "7",
+      "views": "8",
       "live": false,
       "wasLive": true
     },
@@ -1163,7 +1165,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/s8RxIuDe0KA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=s8RxIuDe0KA",
-      "views": "7",
+      "views": "8",
       "live": false,
       "wasLive": true
     },
@@ -1256,8 +1258,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-15T05:41:42.761Z",
-    "expiresAt": "2026-12-15T06:26:42.761Z",
+    "checkedAt": "2026-12-16T01:34:50.154Z",
+    "expiresAt": "2026-12-16T02:19:50.154Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1266,6 +1268,81 @@
   "scannedUploadCount": 100,
   "scanNote": "Only recent public uploads are scanned; some past/live broadcasts may not be indexed.",
   "catalog": [
+    {
+      "kind": "youtube#video",
+      "etag": "QB8Geg_6vH4tZVNiz07rNDGBXEU",
+      "id": "jcRvLNXcBX4",
+      "snippet": {
+        "publishedAt": "2026-12-15T16:12:17Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "rule no.1: don't gank yone  #vtuber #leagueoflegends #fyp",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jcRvLNXcBX4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "rule no.1: don't gank yone  #vtuber #leagueoflegends #fyp",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT30S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "276",
+        "likeCount": "5",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
     {
       "kind": "youtube#video",
       "etag": "qHQwmPX22oJUhGPiPCHpIl2QqCA",
@@ -1342,7 +1419,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qeTWFBq7PXsG95DIxrQQKesT97A",
+      "etag": "m1sXHOHsi6ANe8JCsx56zUpR3dM",
       "id": "s8RxIuDe0KA",
       "snippet": {
         "publishedAt": "2026-12-11T18:32:53Z",
@@ -1403,7 +1480,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "7",
+        "viewCount": "8",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8152,7 +8229,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "cknTPDxaXj0ZSRjsKYzApdC6zE8",
+      "etag": "cVaoH6QtGk9YSdro41MAa-KsmQg",
       "id": "uzA4BlG4znQ",
       "snippet": {
         "publishedAt": "2026-07-19T09:43:00Z",
@@ -8213,7 +8290,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1509",
+        "viewCount": "1510",
         "likeCount": "16",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -8506,75 +8583,6 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "K0tnWFIQO9mytY3waCuMTBdMsJM",
-      "id": "M_6HqdkjN3k",
-      "snippet": {
-        "publishedAt": "2026-07-14T09:46:38Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "league skin rant #vtuber #leagueoflegends #riotgames #twitchstreamer #twitch #clips",
-        "description": "Surely it isn't that hard to copy and paste??",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/M_6HqdkjN3k/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/M_6HqdkjN3k/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/M_6HqdkjN3k/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/M_6HqdkjN3k/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/M_6HqdkjN3k/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "BonakVT",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "league skin rant #vtuber #leagueoflegends #riotgames #twitchstreamer #twitch #clips",
-          "description": "Surely it isn't that hard to copy and paste??"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT37S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "125",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -8583,21 +8591,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-15T05:41:42.761Z"
+      "updatedAt": "2026-12-16T01:34:50.154Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-15T05:41:42.761Z"
+      "updatedAt": "2026-12-16T01:34:50.154Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-15T05:41:42.761Z"
+      "updatedAt": "2026-12-16T01:34:50.154Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-15T05:41:42.761Z",
-    "evaluatedAt": "2026-12-15T05:41:43.705Z"
+    "observedAt": "2026-12-16T01:34:50.154Z",
+    "evaluatedAt": "2026-12-16T01:34:51.277Z"
   }
 }

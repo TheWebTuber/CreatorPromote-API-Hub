@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "daddydepresso",
   "label": "Daddy Depresso",
-  "updatedAt": "2026-12-16T01:34:48.911Z",
+  "updatedAt": "2026-12-16T12:53:46.103Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -957,8 +957,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-16T01:34:48.911Z",
-    "expiresAt": "2026-12-16T02:19:48.911Z",
+    "checkedAt": "2026-12-16T12:53:46.103Z",
+    "expiresAt": "2026-12-16T13:38:46.103Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -4383,7 +4383,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "51kph81TT5apH-PcN3rXaco0CoU",
+      "etag": "t5VmuGRqKa3Y8K4JXKJ1pILHDU8",
       "id": "oiysq9MpGTw",
       "snippet": {
         "publishedAt": "2026-02-27T13:10:54Z",
@@ -4440,7 +4440,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "7",
+        "viewCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -4451,7 +4451,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "mINoLzIQAJuIaP46CPVetQ7PMUI",
+      "etag": "uMXWfKiyhwxEV7FLaUyez01VIZ8",
       "id": "XVLTcHC90h0",
       "snippet": {
         "publishedAt": "2026-02-17T09:57:20Z",
@@ -4508,7 +4508,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
+        "viewCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -4595,7 +4595,7 @@
   "collabSources": {
     "PLdqlxY9kSpe0": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z",
+      "updatedAt": "2026-12-16T12:53:46.103Z",
       "items": [
         {
           "id": "FRVmoksciRg",
@@ -4619,7 +4619,7 @@
     },
     "PL5420N1feOV-FDdE10HxclroHEqg-GqKD": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z",
+      "updatedAt": "2026-12-16T12:53:46.103Z",
       "items": [
         {
           "id": "Q7gZ-ubMTSA",
@@ -5525,7 +5525,7 @@
     },
     "PLQOAzzoGRT6s": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z",
+      "updatedAt": "2026-12-16T12:53:46.103Z",
       "items": [
         {
           "id": "TqJk7cQ72e0",
@@ -5540,7 +5540,7 @@
           "upcoming": false,
           "thumbnail": "https://i.ytimg.com/vi/TqJk7cQ72e0/mqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=TqJk7cQ72e0",
-          "views": "27",
+          "views": "28",
           "live": false,
           "wasLive": false,
           "featured": false
@@ -5804,33 +5804,33 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z"
+      "updatedAt": "2026-12-16T12:53:46.103Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z"
+      "updatedAt": "2026-12-16T12:53:46.103Z"
     },
     "collab:PLdqlxY9kSpe0": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z"
+      "updatedAt": "2026-12-16T12:53:46.103Z"
     },
     "collab:PL5420N1feOV-FDdE10HxclroHEqg-GqKD": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z"
+      "updatedAt": "2026-12-16T12:53:46.103Z"
     },
     "collab:PLQOAzzoGRT6s": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z"
+      "updatedAt": "2026-12-16T12:53:46.103Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T01:34:48.911Z"
+      "updatedAt": "2026-12-16T12:53:46.103Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-16T01:34:48.911Z",
-    "evaluatedAt": "2026-12-16T01:34:50.153Z"
+    "observedAt": "2026-12-16T12:53:46.103Z",
+    "evaluatedAt": "2026-12-16T12:53:47.373Z"
   }
 }

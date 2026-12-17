@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-16T21:44:08.408Z",
+  "updatedAt": "2026-12-17T01:56:26.965Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "eZnbL_iaqbZ49VrnIkBjl3ICANA",
+      "etag": "GThfZOKiyRBqW-Q3bGST_4QYnYY",
       "id": "jcRvLNXcBX4",
       "snippet": {
         "publishedAt": "2026-12-15T16:12:17Z",
@@ -131,7 +131,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1053",
+        "viewCount": "1116",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -957,7 +957,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/jcRvLNXcBX4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=jcRvLNXcBX4",
-      "views": "1053",
+      "views": "1116",
       "live": false,
       "wasLive": false
     },
@@ -1258,8 +1258,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-16T21:44:08.408Z",
-    "expiresAt": "2026-12-16T22:29:08.408Z",
+    "checkedAt": "2026-12-17T01:56:26.965Z",
+    "expiresAt": "2026-12-17T02:41:26.965Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1270,7 +1270,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "eZnbL_iaqbZ49VrnIkBjl3ICANA",
+      "etag": "GThfZOKiyRBqW-Q3bGST_4QYnYY",
       "id": "jcRvLNXcBX4",
       "snippet": {
         "publishedAt": "2026-12-15T16:12:17Z",
@@ -1337,7 +1337,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1053",
+        "viewCount": "1116",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7358,7 +7358,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "AEBSrzFvV49ZNCDrNI04I8M-BLg",
+      "etag": "Fs-MBiExTeSTcUGTK_JlZQYXuvU",
       "id": "g4gQ2oUMxxQ",
       "snippet": {
         "publishedAt": "2026-07-31T09:29:05Z",
@@ -7399,7 +7399,8 @@
         "localized": {
           "title": "back to the ranked grind + classic league later maybe #vtuber #leagueoflegends",
           "description": "fox plays league"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H14M26S",
@@ -8591,21 +8592,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T21:44:08.408Z"
+      "updatedAt": "2026-12-17T01:56:26.965Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T21:44:08.408Z"
+      "updatedAt": "2026-12-17T01:56:26.965Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T21:44:08.408Z"
+      "updatedAt": "2026-12-17T01:56:26.965Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-16T21:44:08.408Z",
-    "evaluatedAt": "2026-12-16T21:44:09.093Z"
+    "observedAt": "2026-12-17T01:56:26.965Z",
+    "evaluatedAt": "2026-12-17T01:56:27.797Z"
   }
 }

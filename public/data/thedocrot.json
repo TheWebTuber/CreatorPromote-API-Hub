@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-16T21:44:01.388Z",
+  "updatedAt": "2026-12-17T01:56:19.808Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "gHHZ9uHIi2cbb00j8_8iyJ6-VQE",
+    "etag": "GcV6jwxuDIuZEhfkY-zzc5SM8bA",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -45,7 +45,7 @@
       "viewCount": "1234263",
       "subscriberCount": "747",
       "hiddenSubscriberCount": false,
-      "videoCount": "3127"
+      "videoCount": "3128"
     },
     "brandingSettings": {
       "channel": {
@@ -61,36 +61,36 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "pUP-f9lFkM1TKCNbt7VGRfKnS9Q",
+      "etag": "6nwE8XZSuKOtyiIqK1eER7rqYpI",
       "id": "LkkaeZYe2wQ",
       "snippet": {
-        "publishedAt": "2026-12-16T20:15:25Z",
+        "publishedAt": "2026-12-16T23:17:16Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/default.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/hqdefault.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/sddefault.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/maxresdefault.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -113,7 +113,7 @@
           "Sony Interactive Entertainment"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
           "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
@@ -122,16 +122,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT2H1M8S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -139,22 +139,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "9",
+        "viewCount": "19",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-16T20:15:39Z",
+        "actualEndTime": "2026-12-16T22:16:44Z",
         "scheduledStartTime": "2026-12-16T20:15:23Z",
-        "scheduledEndTime": "2026-12-16T21:57:30Z",
-        "concurrentViewers": "3",
-        "activeLiveChatId": "Cg0KC0xra2FlWlllMndRKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILTGtrYWVaWWUyd1E"
+        "scheduledEndTime": "2026-12-16T22:37:30Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ZPiAZg98es4g_oJL5zV5SPIJvOE",
+      "etag": "u2LtYMhXTZ5A0xVtghaM3T_wRrg",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-16T18:07:57Z",
@@ -232,7 +231,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "17",
+        "viewCount": "34",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -246,7 +245,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9C6pTgZ4zJDjOVOIoMdnynlmkbw",
+      "etag": "O6Ijs7sNRQEBl1v9ar3r6COssmg",
       "id": "rhp0KZ_y-dU",
       "snippet": {
         "publishedAt": "2026-12-16T10:19:30Z",
@@ -308,7 +307,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "3",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -316,7 +315,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6qtigpj5ix0vSU3qSVGKT---Jok",
+      "etag": "4uQQcewQjE9TEcNvPUr29waXaJw",
       "id": "wWi8VXByrag",
       "snippet": {
         "publishedAt": "2026-12-16T09:57:49Z",
@@ -378,7 +377,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "81",
+        "viewCount": "91",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -386,7 +385,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "0R9n-mQpzEfzoF9p9_mg9XgT104",
+      "etag": "rCaZMvMVGD1SjGIS-EkELXmtQBc",
       "id": "9dhIoSAxevg",
       "snippet": {
         "publishedAt": "2026-12-16T09:55:52Z",
@@ -448,7 +447,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "132",
+        "viewCount": "161",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -456,7 +455,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "mzrycmI5NC25-2dBp82elvJUEA4",
+      "etag": "ElyPdgwfSgcpu8w9NlQdozQgn1Q",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -531,7 +530,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "87",
+        "viewCount": "90",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -685,7 +684,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "WmLdBfu4vbYYcZN2MSOEcRc5IRE",
+      "etag": "E0SmSaGiaumf2ztxOmTo1mfmlxA",
       "id": "iTCUqyQrFpw",
       "snippet": {
         "publishedAt": "2026-12-15T00:27:07Z",
@@ -761,7 +760,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "59",
+        "viewCount": "60",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -775,7 +774,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Gs0ktk3AUcQk_payiKjUCNr3C0A",
+      "etag": "EF1UmOMTnyxjCxtBi271QS8S6o4",
       "id": "XaEIBmH-u4Y",
       "snippet": {
         "publishedAt": "2026-12-14T10:04:23Z",
@@ -816,8 +815,7 @@
         "localized": {
           "title": "AN UNREAL SAVE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short #reel",
           "description": "That was very good!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT10S",
@@ -1005,7 +1003,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "n6uaMlGcp8bELpEpqmYMxdDtGQY",
+      "etag": "HJwk10ynMjkdlCObon7IxlFrDL4",
       "id": "xI9_dculFuw",
       "snippet": {
         "publishedAt": "2026-12-13T10:43:20Z",
@@ -1066,7 +1064,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1074",
+        "viewCount": "1076",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1302,7 +1300,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "41S-vkTp4tl2qpQlSj4h4yRKMBY",
+      "etag": "2qA9VVUZoNnuGuzLR_EwLceiEwM",
       "id": "gGZ8J-mY4Fg",
       "snippet": {
         "publishedAt": "2026-12-12T10:16:49Z",
@@ -4636,7 +4634,99 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "ZPiAZg98es4g_oJL5zV5SPIJvOE",
+      "etag": "6nwE8XZSuKOtyiIqK1eER7rqYpI",
+      "id": "LkkaeZYe2wQ",
+      "snippet": {
+        "publishedAt": "2026-12-16T23:17:16Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#ENTERTAINMENT",
+          "#FC",
+          "#FC27",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#MANAGERCAREER",
+          "#PS5Live",
+          "#SOCCER",
+          "#ULTIMATETEAM",
+          "Marvel Rivals",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT2H1M8S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "19",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-16T20:15:39Z",
+        "actualEndTime": "2026-12-16T22:16:44Z",
+        "scheduledStartTime": "2026-12-16T20:15:23Z",
+        "scheduledEndTime": "2026-12-16T22:37:30Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "u2LtYMhXTZ5A0xVtghaM3T_wRrg",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-16T18:07:57Z",
@@ -4714,7 +4804,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "17",
+        "viewCount": "34",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4728,7 +4818,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "mzrycmI5NC25-2dBp82elvJUEA4",
+      "etag": "ElyPdgwfSgcpu8w9NlQdozQgn1Q",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -4803,7 +4893,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "87",
+        "viewCount": "90",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4817,7 +4907,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "WmLdBfu4vbYYcZN2MSOEcRc5IRE",
+      "etag": "E0SmSaGiaumf2ztxOmTo1mfmlxA",
       "id": "iTCUqyQrFpw",
       "snippet": {
         "publishedAt": "2026-12-15T00:27:07Z",
@@ -4893,7 +4983,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "59",
+        "viewCount": "60",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5084,208 +5174,26 @@
         "scheduledStartTime": "2026-12-11T20:40:14Z",
         "scheduledEndTime": "2026-12-11T22:22:22Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "_8aHF41YTGrezEd6nYo6ZYLE4Bk",
-      "id": "aH-M3WguWnA",
-      "snippet": {
-        "publishedAt": "2026-12-12T08:53:52Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT42M40S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "37",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "2"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-11T19:56:16Z",
-        "actualEndTime": "2026-12-11T20:39:03Z",
-        "scheduledStartTime": "2026-12-11T19:56:02Z",
-        "scheduledEndTime": "2026-12-11T20:58:09Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "pUP-f9lFkM1TKCNbt7VGRfKnS9Q",
-    "id": "LkkaeZYe2wQ",
-    "snippet": {
-      "publishedAt": "2026-12-16T20:15:25Z",
-      "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-      "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
-      "description": "GOOD VIBES!!! :)",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/default.jpg?v=6b22f182",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg?v=6b22f182",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/hqdefault.jpg?v=6b22f182",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/sddefault.jpg?v=6b22f182",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/maxresdefault.jpg?v=6b22f182",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "the docrot",
-      "tags": [
-        "#ENTERTAINMENT",
-        "#FC",
-        "#FC27",
-        "#FOOTBALL",
-        "#FORYOU",
-        "#FUNNY",
-        "#GAMING",
-        "#MANAGERCAREER",
-        "#PS5Live",
-        "#SOCCER",
-        "#ULTIMATETEAM",
-        "Marvel Rivals",
-        "PlayStation 5",
-        "Sony Interactive Entertainment"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-GB",
-      "localized": {
-        "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
-        "description": "GOOD VIBES!!! :)"
-      },
-      "defaultAudioLanguage": "en-GB"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "9",
-      "likeCount": "2",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-16T20:15:39Z",
-      "scheduledStartTime": "2026-12-16T20:15:23Z",
-      "scheduledEndTime": "2026-12-16T21:57:30Z",
-      "concurrentViewers": "3",
-      "activeLiveChatId": "Cg0KC0xra2FlWlllMndRKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILTGtrYWVaWWUyd1E"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
     {
       "id": "LkkaeZYe2wQ",
       "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
       "label": "YouTube",
-      "publishedAt": "2026-12-16T20:15:25Z",
+      "publishedAt": "2026-12-16T23:17:16Z",
       "startedAt": "2026-12-16T20:15:39Z",
-      "endedAt": null,
+      "endedAt": "2026-12-16T22:16:44Z",
       "scheduledAt": "2026-12-16T20:15:23Z",
-      "duration": "P0D",
+      "duration": "PT2H1M8S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg?v=6b22f182",
+      "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=LkkaeZYe2wQ",
-      "views": "9",
-      "live": true,
+      "views": "19",
+      "live": false,
       "wasLive": true
     },
     {
@@ -5301,7 +5209,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "17",
+      "views": "34",
       "live": false,
       "wasLive": true
     },
@@ -5318,7 +5226,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/rhp0KZ_y-dU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=rhp0KZ_y-dU",
-      "views": "1",
+      "views": "3",
       "live": false,
       "wasLive": false
     },
@@ -5335,7 +5243,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wWi8VXByrag/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wWi8VXByrag",
-      "views": "81",
+      "views": "91",
       "live": false,
       "wasLive": false
     },
@@ -5352,7 +5260,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9dhIoSAxevg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9dhIoSAxevg",
-      "views": "132",
+      "views": "161",
       "live": false,
       "wasLive": false
     },
@@ -5369,7 +5277,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "87",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -5420,7 +5328,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/iTCUqyQrFpw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=iTCUqyQrFpw",
-      "views": "59",
+      "views": "60",
       "live": false,
       "wasLive": true
     },
@@ -5488,7 +5396,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/xI9_dculFuw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xI9_dculFuw",
-      "views": "1074",
+      "views": "1076",
       "live": false,
       "wasLive": false
     },
@@ -6297,17 +6205,17 @@
       "id": "LkkaeZYe2wQ",
       "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
       "label": "Livestream",
-      "publishedAt": "2026-12-16T20:15:25Z",
+      "publishedAt": "2026-12-16T23:17:16Z",
       "startedAt": "2026-12-16T20:15:39Z",
-      "endedAt": null,
+      "endedAt": "2026-12-16T22:16:44Z",
       "scheduledAt": "2026-12-16T20:15:23Z",
-      "duration": "P0D",
+      "duration": "PT2H1M8S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg?v=6b22f182",
+      "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=LkkaeZYe2wQ",
-      "views": "9",
-      "live": true,
+      "views": "19",
+      "live": false,
       "wasLive": true
     },
     {
@@ -6323,7 +6231,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "17",
+      "views": "34",
       "live": false,
       "wasLive": true
     },
@@ -6340,7 +6248,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "87",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -6357,7 +6265,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/iTCUqyQrFpw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=iTCUqyQrFpw",
-      "views": "59",
+      "views": "60",
       "live": false,
       "wasLive": true
     },
@@ -6398,6 +6306,23 @@
   ],
   "latestReplays": [
     {
+      "id": "LkkaeZYe2wQ",
+      "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
+      "label": "Replay",
+      "publishedAt": "2026-12-16T23:17:16Z",
+      "startedAt": "2026-12-16T20:15:39Z",
+      "endedAt": "2026-12-16T22:16:44Z",
+      "scheduledAt": "2026-12-16T20:15:23Z",
+      "duration": "PT2H1M8S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LkkaeZYe2wQ",
+      "views": "19",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "7fGqgkcBx08",
       "title": "FC27 HAS GROWN ON ME!?! | FC27",
       "label": "Replay",
@@ -6410,7 +6335,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "17",
+      "views": "34",
       "live": false,
       "wasLive": true
     },
@@ -6427,7 +6352,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "87",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -6444,7 +6369,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/iTCUqyQrFpw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=iTCUqyQrFpw",
-      "views": "59",
+      "views": "60",
       "live": false,
       "wasLive": true
     },
@@ -6481,46 +6406,13 @@
       "views": "43",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "aH-M3WguWnA",
-      "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-      "label": "Replay",
-      "publishedAt": "2026-12-12T08:53:52Z",
-      "startedAt": "2026-12-11T19:56:16Z",
-      "endedAt": "2026-12-11T20:39:03Z",
-      "scheduledAt": "2026-12-11T19:56:02Z",
-      "duration": "PT42M40S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=aH-M3WguWnA",
-      "views": "37",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "LkkaeZYe2wQ",
-      "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
-      "label": "Live now",
-      "publishedAt": "2026-12-16T20:15:25Z",
-      "startedAt": "2026-12-16T20:15:39Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-16T20:15:23Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg?v=6b22f182",
-      "url": "https://www.youtube.com/watch?v=LkkaeZYe2wQ",
-      "views": "9",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-16T21:44:01.388Z",
-    "expiresAt": "2026-12-16T22:29:01.388Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-17T01:56:19.808Z",
+    "expiresAt": "2026-12-17T02:41:19.808Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6531,36 +6423,36 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "pUP-f9lFkM1TKCNbt7VGRfKnS9Q",
+      "etag": "6nwE8XZSuKOtyiIqK1eER7rqYpI",
       "id": "LkkaeZYe2wQ",
       "snippet": {
-        "publishedAt": "2026-12-16T20:15:25Z",
+        "publishedAt": "2026-12-16T23:17:16Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/default.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/hqdefault.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/sddefault.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/maxresdefault.jpg?v=6b22f182",
+            "url": "https://i.ytimg.com/vi/LkkaeZYe2wQ/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -6583,7 +6475,7 @@
           "Sony Interactive Entertainment"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
           "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
@@ -6592,16 +6484,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT2H1M8S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -6609,22 +6501,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "9",
+        "viewCount": "19",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-16T20:15:39Z",
+        "actualEndTime": "2026-12-16T22:16:44Z",
         "scheduledStartTime": "2026-12-16T20:15:23Z",
-        "scheduledEndTime": "2026-12-16T21:57:30Z",
-        "concurrentViewers": "3",
-        "activeLiveChatId": "Cg0KC0xra2FlWlllMndRKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILTGtrYWVaWWUyd1E"
+        "scheduledEndTime": "2026-12-16T22:37:30Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ZPiAZg98es4g_oJL5zV5SPIJvOE",
+      "etag": "u2LtYMhXTZ5A0xVtghaM3T_wRrg",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-16T18:07:57Z",
@@ -6702,7 +6593,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "17",
+        "viewCount": "34",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6716,7 +6607,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9C6pTgZ4zJDjOVOIoMdnynlmkbw",
+      "etag": "O6Ijs7sNRQEBl1v9ar3r6COssmg",
       "id": "rhp0KZ_y-dU",
       "snippet": {
         "publishedAt": "2026-12-16T10:19:30Z",
@@ -6778,7 +6669,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "3",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6786,7 +6677,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6qtigpj5ix0vSU3qSVGKT---Jok",
+      "etag": "4uQQcewQjE9TEcNvPUr29waXaJw",
       "id": "wWi8VXByrag",
       "snippet": {
         "publishedAt": "2026-12-16T09:57:49Z",
@@ -6848,7 +6739,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "81",
+        "viewCount": "91",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6856,7 +6747,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "0R9n-mQpzEfzoF9p9_mg9XgT104",
+      "etag": "rCaZMvMVGD1SjGIS-EkELXmtQBc",
       "id": "9dhIoSAxevg",
       "snippet": {
         "publishedAt": "2026-12-16T09:55:52Z",
@@ -6918,7 +6809,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "132",
+        "viewCount": "161",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6926,7 +6817,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "mzrycmI5NC25-2dBp82elvJUEA4",
+      "etag": "ElyPdgwfSgcpu8w9NlQdozQgn1Q",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -7001,7 +6892,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "87",
+        "viewCount": "90",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7155,7 +7046,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "WmLdBfu4vbYYcZN2MSOEcRc5IRE",
+      "etag": "E0SmSaGiaumf2ztxOmTo1mfmlxA",
       "id": "iTCUqyQrFpw",
       "snippet": {
         "publishedAt": "2026-12-15T00:27:07Z",
@@ -7231,7 +7122,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "59",
+        "viewCount": "60",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7245,7 +7136,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Gs0ktk3AUcQk_payiKjUCNr3C0A",
+      "etag": "EF1UmOMTnyxjCxtBi271QS8S6o4",
       "id": "XaEIBmH-u4Y",
       "snippet": {
         "publishedAt": "2026-12-14T10:04:23Z",
@@ -7286,8 +7177,7 @@
         "localized": {
           "title": "AN UNREAL SAVE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short #reel",
           "description": "That was very good!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT10S",
@@ -7475,7 +7365,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "n6uaMlGcp8bELpEpqmYMxdDtGQY",
+      "etag": "HJwk10ynMjkdlCObon7IxlFrDL4",
       "id": "xI9_dculFuw",
       "snippet": {
         "publishedAt": "2026-12-13T10:43:20Z",
@@ -7536,7 +7426,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1074",
+        "viewCount": "1076",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7772,7 +7662,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "41S-vkTp4tl2qpQlSj4h4yRKMBY",
+      "etag": "2qA9VVUZoNnuGuzLR_EwLceiEwM",
       "id": "gGZ8J-mY4Fg",
       "snippet": {
         "publishedAt": "2026-12-12T10:16:49Z",
@@ -17881,21 +17771,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T21:44:01.388Z"
+      "updatedAt": "2026-12-17T01:56:19.808Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T21:44:01.388Z"
+      "updatedAt": "2026-12-17T01:56:19.808Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-16T21:44:01.388Z"
+      "updatedAt": "2026-12-17T01:56:19.808Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-16T21:44:01.388Z",
-    "evaluatedAt": "2026-12-16T21:44:03.951Z"
+    "observedAt": "2026-12-17T01:56:19.808Z",
+    "evaluatedAt": "2026-12-17T01:56:22.558Z"
   }
 }

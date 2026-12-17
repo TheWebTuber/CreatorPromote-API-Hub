@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-17T01:56:19.808Z",
+  "updatedAt": "2026-12-17T08:26:44.887Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "GcV6jwxuDIuZEhfkY-zzc5SM8bA",
+    "etag": "CG6DeyB8K8FuT-VsGRDI11UFAuw",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,7 +42,7 @@
       }
     },
     "statistics": {
-      "viewCount": "1234263",
+      "viewCount": "1234561",
       "subscriberCount": "747",
       "hiddenSubscriberCount": false,
       "videoCount": "3128"
@@ -61,7 +61,99 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "6nwE8XZSuKOtyiIqK1eER7rqYpI",
+      "etag": "maZYsXDj_u2apbFmmgo7NaypQR0",
+      "id": "7fGqgkcBx08",
+      "snippet": {
+        "publishedAt": "2026-12-17T08:17:28Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "FC27 HAS GROWN ON ME!?! | FC27",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#ENTERTAINMENT",
+          "#FC",
+          "#FC27",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#MANAGERCAREER",
+          "#PS5Live",
+          "#SOCCER",
+          "#ULTIMATETEAM",
+          "EA SPORTS FC 27",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "FC27 HAS GROWN ON ME!?! | FC27",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT1H52M28S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "34",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-16T18:08:13Z",
+        "actualEndTime": "2026-12-16T20:01:11Z",
+        "scheduledStartTime": "2026-12-16T18:07:55Z",
+        "scheduledEndTime": "2026-12-16T19:50:04Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "IkQGgTnuEYs7lTEKaKgLHFwy5yc",
       "id": "LkkaeZYe2wQ",
       "snippet": {
         "publishedAt": "2026-12-16T23:17:16Z",
@@ -153,99 +245,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "u2LtYMhXTZ5A0xVtghaM3T_wRrg",
-      "id": "7fGqgkcBx08",
-      "snippet": {
-        "publishedAt": "2026-12-16T18:07:57Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "FC27 HAS GROWN ON ME!?! | FC27",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/default.jpg?v=6b22d39a",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/hqdefault.jpg?v=6b22d39a",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/sddefault.jpg?v=6b22d39a",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/maxresdefault.jpg?v=6b22d39a",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#ENTERTAINMENT",
-          "#FC",
-          "#FC27",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#MANAGERCAREER",
-          "#PS5Live",
-          "#SOCCER",
-          "#ULTIMATETEAM",
-          "EA SPORTS FC 27",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "FC27 HAS GROWN ON ME!?! | FC27",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H52M58S",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "34",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-16T18:08:13Z",
-        "actualEndTime": "2026-12-16T20:01:11Z",
-        "scheduledStartTime": "2026-12-16T18:07:55Z",
-        "scheduledEndTime": "2026-12-16T19:50:04Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "O6Ijs7sNRQEBl1v9ar3r6COssmg",
+      "etag": "fWPUZM5re-s4sXcQJdhpoO_T0mw",
       "id": "rhp0KZ_y-dU",
       "snippet": {
         "publishedAt": "2026-12-16T10:19:30Z",
@@ -385,7 +385,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rCaZMvMVGD1SjGIS-EkELXmtQBc",
+      "etag": "M1EO7WwnEU29IqMtoYM2cvNOoPg",
       "id": "9dhIoSAxevg",
       "snippet": {
         "publishedAt": "2026-12-16T09:55:52Z",
@@ -447,15 +447,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "161",
-        "likeCount": "1",
+        "viewCount": "240",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ElyPdgwfSgcpu8w9NlQdozQgn1Q",
+      "etag": "RAkbJ7t35vOoIxuMkqS1omP5lCI",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -530,7 +530,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
+        "viewCount": "92",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -913,7 +913,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "_qMWxnPEDeebAhr_8UVRdZHPmxw",
+      "etag": "bRblHQi8JV17iHiuuY8dV4B71ug",
       "id": "i2c8YuPAocc",
       "snippet": {
         "publishedAt": "2026-12-13T22:36:04Z",
@@ -989,7 +989,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "74",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4634,7 +4634,7 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "6nwE8XZSuKOtyiIqK1eER7rqYpI",
+      "etag": "IkQGgTnuEYs7lTEKaKgLHFwy5yc",
       "id": "LkkaeZYe2wQ",
       "snippet": {
         "publishedAt": "2026-12-16T23:17:16Z",
@@ -4726,36 +4726,36 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "u2LtYMhXTZ5A0xVtghaM3T_wRrg",
+      "etag": "maZYsXDj_u2apbFmmgo7NaypQR0",
       "id": "7fGqgkcBx08",
       "snippet": {
-        "publishedAt": "2026-12-16T18:07:57Z",
+        "publishedAt": "2026-12-17T08:17:28Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "FC27 HAS GROWN ON ME!?! | FC27",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/default.jpg?v=6b22d39a",
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/hqdefault.jpg?v=6b22d39a",
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/sddefault.jpg?v=6b22d39a",
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/maxresdefault.jpg?v=6b22d39a",
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -4787,16 +4787,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT1H52M58S",
+        "duration": "PT1H52M28S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -4818,7 +4818,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ElyPdgwfSgcpu8w9NlQdozQgn1Q",
+      "etag": "RAkbJ7t35vOoIxuMkqS1omP5lCI",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -4893,7 +4893,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
+        "viewCount": "92",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4997,7 +4997,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "_qMWxnPEDeebAhr_8UVRdZHPmxw",
+      "etag": "bRblHQi8JV17iHiuuY8dV4B71ug",
       "id": "i2c8YuPAocc",
       "snippet": {
         "publishedAt": "2026-12-13T22:36:04Z",
@@ -5073,7 +5073,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "74",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5180,6 +5180,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "7fGqgkcBx08",
+      "title": "FC27 HAS GROWN ON ME!?! | FC27",
+      "label": "YouTube",
+      "publishedAt": "2026-12-17T08:17:28Z",
+      "startedAt": "2026-12-16T18:08:13Z",
+      "endedAt": "2026-12-16T20:01:11Z",
+      "scheduledAt": "2026-12-16T18:07:55Z",
+      "duration": "PT1H52M28S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
+      "views": "34",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "LkkaeZYe2wQ",
       "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
       "label": "YouTube",
@@ -5193,23 +5210,6 @@
       "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=LkkaeZYe2wQ",
       "views": "19",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "7fGqgkcBx08",
-      "title": "FC27 HAS GROWN ON ME!?! | FC27",
-      "label": "YouTube",
-      "publishedAt": "2026-12-16T18:07:57Z",
-      "startedAt": "2026-12-16T18:08:13Z",
-      "endedAt": "2026-12-16T20:01:11Z",
-      "scheduledAt": "2026-12-16T18:07:55Z",
-      "duration": "PT1H52M58S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
-      "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "34",
       "live": false,
       "wasLive": true
     },
@@ -5260,7 +5260,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9dhIoSAxevg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9dhIoSAxevg",
-      "views": "161",
+      "views": "240",
       "live": false,
       "wasLive": false
     },
@@ -5277,7 +5277,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "90",
+      "views": "92",
       "live": false,
       "wasLive": true
     },
@@ -5379,7 +5379,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/i2c8YuPAocc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=i2c8YuPAocc",
-      "views": "72",
+      "views": "74",
       "live": false,
       "wasLive": true
     },
@@ -6222,14 +6222,14 @@
       "id": "7fGqgkcBx08",
       "title": "FC27 HAS GROWN ON ME!?! | FC27",
       "label": "Livestream",
-      "publishedAt": "2026-12-16T18:07:57Z",
+      "publishedAt": "2026-12-17T08:17:28Z",
       "startedAt": "2026-12-16T18:08:13Z",
       "endedAt": "2026-12-16T20:01:11Z",
       "scheduledAt": "2026-12-16T18:07:55Z",
-      "duration": "PT1H52M58S",
+      "duration": "PT1H52M28S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
+      "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
       "views": "34",
       "live": false,
@@ -6248,7 +6248,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "90",
+      "views": "92",
       "live": false,
       "wasLive": true
     },
@@ -6282,7 +6282,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/i2c8YuPAocc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=i2c8YuPAocc",
-      "views": "72",
+      "views": "74",
       "live": false,
       "wasLive": true
     },
@@ -6326,14 +6326,14 @@
       "id": "7fGqgkcBx08",
       "title": "FC27 HAS GROWN ON ME!?! | FC27",
       "label": "Replay",
-      "publishedAt": "2026-12-16T18:07:57Z",
+      "publishedAt": "2026-12-17T08:17:28Z",
       "startedAt": "2026-12-16T18:08:13Z",
       "endedAt": "2026-12-16T20:01:11Z",
       "scheduledAt": "2026-12-16T18:07:55Z",
-      "duration": "PT1H52M58S",
+      "duration": "PT1H52M28S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
+      "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
       "views": "34",
       "live": false,
@@ -6352,7 +6352,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "90",
+      "views": "92",
       "live": false,
       "wasLive": true
     },
@@ -6386,7 +6386,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/i2c8YuPAocc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=i2c8YuPAocc",
-      "views": "72",
+      "views": "74",
       "live": false,
       "wasLive": true
     },
@@ -6411,8 +6411,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-17T01:56:19.808Z",
-    "expiresAt": "2026-12-17T02:41:19.808Z",
+    "checkedAt": "2026-12-17T08:26:44.887Z",
+    "expiresAt": "2026-12-17T09:11:44.887Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6423,7 +6423,99 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "6nwE8XZSuKOtyiIqK1eER7rqYpI",
+      "etag": "maZYsXDj_u2apbFmmgo7NaypQR0",
+      "id": "7fGqgkcBx08",
+      "snippet": {
+        "publishedAt": "2026-12-17T08:17:28Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "FC27 HAS GROWN ON ME!?! | FC27",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#ENTERTAINMENT",
+          "#FC",
+          "#FC27",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#MANAGERCAREER",
+          "#PS5Live",
+          "#SOCCER",
+          "#ULTIMATETEAM",
+          "EA SPORTS FC 27",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "FC27 HAS GROWN ON ME!?! | FC27",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT1H52M28S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "34",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-16T18:08:13Z",
+        "actualEndTime": "2026-12-16T20:01:11Z",
+        "scheduledStartTime": "2026-12-16T18:07:55Z",
+        "scheduledEndTime": "2026-12-16T19:50:04Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "IkQGgTnuEYs7lTEKaKgLHFwy5yc",
       "id": "LkkaeZYe2wQ",
       "snippet": {
         "publishedAt": "2026-12-16T23:17:16Z",
@@ -6515,99 +6607,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "u2LtYMhXTZ5A0xVtghaM3T_wRrg",
-      "id": "7fGqgkcBx08",
-      "snippet": {
-        "publishedAt": "2026-12-16T18:07:57Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "FC27 HAS GROWN ON ME!?! | FC27",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/default.jpg?v=6b22d39a",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg?v=6b22d39a",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/hqdefault.jpg?v=6b22d39a",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/sddefault.jpg?v=6b22d39a",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/7fGqgkcBx08/maxresdefault.jpg?v=6b22d39a",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#ENTERTAINMENT",
-          "#FC",
-          "#FC27",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#MANAGERCAREER",
-          "#PS5Live",
-          "#SOCCER",
-          "#ULTIMATETEAM",
-          "EA SPORTS FC 27",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "FC27 HAS GROWN ON ME!?! | FC27",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H52M58S",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "34",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-16T18:08:13Z",
-        "actualEndTime": "2026-12-16T20:01:11Z",
-        "scheduledStartTime": "2026-12-16T18:07:55Z",
-        "scheduledEndTime": "2026-12-16T19:50:04Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "O6Ijs7sNRQEBl1v9ar3r6COssmg",
+      "etag": "fWPUZM5re-s4sXcQJdhpoO_T0mw",
       "id": "rhp0KZ_y-dU",
       "snippet": {
         "publishedAt": "2026-12-16T10:19:30Z",
@@ -6747,7 +6747,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rCaZMvMVGD1SjGIS-EkELXmtQBc",
+      "etag": "M1EO7WwnEU29IqMtoYM2cvNOoPg",
       "id": "9dhIoSAxevg",
       "snippet": {
         "publishedAt": "2026-12-16T09:55:52Z",
@@ -6809,15 +6809,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "161",
-        "likeCount": "1",
+        "viewCount": "240",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ElyPdgwfSgcpu8w9NlQdozQgn1Q",
+      "etag": "RAkbJ7t35vOoIxuMkqS1omP5lCI",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -6892,7 +6892,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
+        "viewCount": "92",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7275,7 +7275,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "_qMWxnPEDeebAhr_8UVRdZHPmxw",
+      "etag": "bRblHQi8JV17iHiuuY8dV4B71ug",
       "id": "i2c8YuPAocc",
       "snippet": {
         "publishedAt": "2026-12-13T22:36:04Z",
@@ -7351,7 +7351,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "74",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17771,21 +17771,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T01:56:19.808Z"
+      "updatedAt": "2026-12-17T08:26:44.887Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T01:56:19.808Z"
+      "updatedAt": "2026-12-17T08:26:44.887Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T01:56:19.808Z"
+      "updatedAt": "2026-12-17T08:26:44.887Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-17T01:56:19.808Z",
-    "evaluatedAt": "2026-12-17T01:56:22.558Z"
+    "observedAt": "2026-12-17T08:26:44.887Z",
+    "evaluatedAt": "2026-12-17T08:26:48.038Z"
   }
 }

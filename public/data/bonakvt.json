@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-17T15:23:44.490Z",
+  "updatedAt": "2026-12-17T19:59:39.691Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "Tte77eFMX1P_rdj2wTBK-fgqmnM",
+    "etag": "rB_ZUTallFe95vuhnAWjPZypoyk",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -46,7 +46,7 @@
       "viewCount": "71716",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
-      "videoCount": "215"
+      "videoCount": "214"
     },
     "brandingSettings": {
       "channel": {
@@ -62,81 +62,6 @@
     "url": "https://www.youtube.com/channel/UCKE1MnwHQBM8i7Or5K_zcmA"
   },
   "uploads": [
-    {
-      "kind": "youtube#video",
-      "etag": "I7UiWFoWyFibgJu9HHk7siHBHUM",
-      "id": "6N54kTX6guE",
-      "snippet": {
-        "publishedAt": "2026-12-17T15:09:45Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "leagueoflegends",
-          "twitch"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-          "description": ""
-        },
-        "defaultAudioLanguage": "en"
-      },
-      "contentDetails": {
-        "duration": "PT17S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
     {
       "kind": "youtube#video",
       "etag": "1nC_rs9xM-RzQzydyrNi6vOCcrE",
@@ -500,6 +425,79 @@
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "ffsNHSHJTnjOAwuoz76v3HS37R8",
+      "id": "4A60nzhdmuE",
+      "snippet": {
+        "publishedAt": "2026-11-29T22:46:55Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
+        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/4A60nzhdmuE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "fnaf",
+          "fivenightsatfreddys2"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
+          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1H34M25S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "28",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-11-29T09:04:33Z",
+        "actualEndTime": "2026-11-29T10:39:00Z"
       }
     }
   ],
@@ -947,23 +945,6 @@
   "liveChecked": false,
   "latestVideos": [
     {
-      "id": "6N54kTX6guE",
-      "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-      "label": "YouTube",
-      "publishedAt": "2026-12-17T15:09:45Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT17S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/6N54kTX6guE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6N54kTX6guE",
-      "views": "0",
-      "live": false,
-      "wasLive": false
-    },
-    {
       "id": "jcRvLNXcBX4",
       "title": "rule no.1: don't gank yone  #vtuber #leagueoflegends #fyp",
       "label": "YouTube",
@@ -1047,6 +1028,23 @@
       "views": "604",
       "live": false,
       "wasLive": false
+    },
+    {
+      "id": "4A60nzhdmuE",
+      "title": "what's the best kind of yordle? - chilling on the rift #vtuber #leagueoflegends",
+      "label": "YouTube",
+      "publishedAt": "2026-11-29T22:46:55Z",
+      "startedAt": "2026-11-29T09:04:33Z",
+      "endedAt": "2026-11-29T10:39:00Z",
+      "scheduledAt": null,
+      "duration": "PT1H34M25S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/4A60nzhdmuE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4A60nzhdmuE",
+      "views": "28",
+      "live": false,
+      "wasLive": true
     }
   ],
   "latestLivestreams": [
@@ -1260,8 +1258,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-17T15:23:44.490Z",
-    "expiresAt": "2026-12-17T16:08:44.490Z",
+    "checkedAt": "2026-12-17T19:59:39.691Z",
+    "expiresAt": "2026-12-17T20:44:39.691Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1270,81 +1268,6 @@
   "scannedUploadCount": 100,
   "scanNote": "Only recent public uploads are scanned; some past/live broadcasts may not be indexed.",
   "catalog": [
-    {
-      "kind": "youtube#video",
-      "etag": "I7UiWFoWyFibgJu9HHk7siHBHUM",
-      "id": "6N54kTX6guE",
-      "snippet": {
-        "publishedAt": "2026-12-17T15:09:45Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "leagueoflegends",
-          "twitch"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-          "description": ""
-        },
-        "defaultAudioLanguage": "en"
-      },
-      "contentDetails": {
-        "duration": "PT17S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
     {
       "kind": "youtube#video",
       "etag": "1nC_rs9xM-RzQzydyrNi6vOCcrE",
@@ -8522,7 +8445,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "RsrmyrWpBNBBvxcglMlKgUw_PZQ",
+      "etag": "0VbDrmGVh3DYIc9uZ7NmvzdPLA4",
       "id": "_vAYFvNra60",
       "snippet": {
         "publishedAt": "2026-07-14T17:55:43Z",
@@ -8552,6 +8475,11 @@
           }
         },
         "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "fnaf",
+          "fivenightsatfreddys2"
+        ],
         "categoryId": "20",
         "liveBroadcastContent": "none",
         "defaultLanguage": "en",
@@ -8587,6 +8515,75 @@
         "actualStartTime": "2026-07-14T03:56:14Z",
         "actualEndTime": "2026-07-14T05:14:42Z"
       }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "I9l-4rMrxNmV4kuyXQLSMtyt5Hs",
+      "id": "PQLhZ-CINUM",
+      "snippet": {
+        "publishedAt": "2026-07-14T10:11:36Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "So THIS is why people play Kennen  #vtuber #leagueoflegends #riotgames #twitchstreamer #clips",
+        "description": "I shouldmplay Kennen more fr",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PQLhZ-CINUM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PQLhZ-CINUM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PQLhZ-CINUM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PQLhZ-CINUM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PQLhZ-CINUM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "So THIS is why people play Kennen  #vtuber #leagueoflegends #riotgames #twitchstreamer #clips",
+          "description": "I shouldmplay Kennen more fr"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT16S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "102",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
     }
   ],
   "playlists": [],
@@ -8595,21 +8592,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T15:23:44.490Z"
+      "updatedAt": "2026-12-17T19:59:39.691Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T15:23:44.490Z"
+      "updatedAt": "2026-12-17T19:59:39.691Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T15:23:44.490Z"
+      "updatedAt": "2026-12-17T19:59:39.691Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-17T15:23:44.490Z",
-    "evaluatedAt": "2026-12-17T15:23:45.887Z"
+    "observedAt": "2026-12-17T19:59:39.691Z",
+    "evaluatedAt": "2026-12-17T19:59:40.511Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "portalmasterofgames",
   "label": "Portal Master Of Games",
-  "updatedAt": "2026-12-17T15:23:49.011Z",
+  "updatedAt": "2026-12-17T19:59:42.723Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "j986JOel-oPRmkCgDZkdvOOucdk",
+    "etag": "E4MRd-HhaLQ8iF6JDIQatDTkNZ8",
     "id": "UCdOJvhjojFe3Z0yKeGEIERA",
     "snippet": {
       "title": "Portal Master Of Games",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "81930",
+      "viewCount": "82092",
       "subscriberCount": "291",
       "hiddenSubscriberCount": false,
       "videoCount": "404"
@@ -1308,8 +1308,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-17T15:23:49.011Z",
-    "expiresAt": "2026-12-17T16:08:49.011Z",
+    "checkedAt": "2026-12-17T19:59:42.723Z",
+    "expiresAt": "2026-12-17T20:44:42.723Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2559,7 +2559,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iwPJeMWpCFqUf9Pic0ZFaFzyfsM",
+      "etag": "3wTOFtO4kK2b1HsT05eyFnR5ST0",
       "id": "9cC0y5hW84Q",
       "snippet": {
         "publishedAt": "2026-10-04T13:45:46Z",
@@ -2626,7 +2626,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "228",
+        "viewCount": "229",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8800,21 +8800,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T15:23:49.011Z"
+      "updatedAt": "2026-12-17T19:59:42.723Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T15:23:49.011Z"
+      "updatedAt": "2026-12-17T19:59:42.723Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T15:23:49.011Z"
+      "updatedAt": "2026-12-17T19:59:42.723Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-17T15:23:49.011Z",
-    "evaluatedAt": "2026-12-17T15:23:50.012Z"
+    "observedAt": "2026-12-17T19:59:42.723Z",
+    "evaluatedAt": "2026-12-17T19:59:43.731Z"
   }
 }

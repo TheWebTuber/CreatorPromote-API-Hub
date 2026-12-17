@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-17T19:59:44.398Z",
+  "updatedAt": "2026-12-17T23:38:10.607Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-17T19:59:44.398Z",
-    "expiresAt": "2026-12-17T20:44:44.398Z",
+    "checkedAt": "2026-12-17T23:38:10.607Z",
+    "expiresAt": "2026-12-18T00:23:10.607Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6272,7 +6272,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BUCMc2A9FPNpBLoABHN9B4GwJBE",
+      "etag": "DuxNXr7vdvA9p9UZdkrqIz7nVWU",
       "id": "jfwrs-YxM5s",
       "snippet": {
         "publishedAt": "2009-09-21T05:25:52Z",
@@ -6318,7 +6318,8 @@
         "localized": {
           "title": "Gui GEDDAN for Prince!",
           "description": "It had to happen.\r\n\r\nDrawn myself using other anime GET DOWN videos for reference."
-        }
+        },
+        "defaultAudioLanguage": "ja"
       },
       "contentDetails": {
         "duration": "PT1M34S",
@@ -6346,7 +6347,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "kfh0uWIAXYaHVQ86UlHqpA-iRJw",
+      "etag": "HnHeLEjcp-npdYZkcDkt8F2vK1s",
       "id": "1SemfrLdKSw",
       "snippet": {
         "publishedAt": "2009-09-07T20:18:09Z",
@@ -6394,7 +6395,8 @@
         "localized": {
           "title": "Speed Drawing 1/2 Prince - Swallowtail Butterfly",
           "description": "Here's my first ever screencapture video of what I do when I draw, complete with program crash at the end. The final picture can be seen in all it's glory here:\r\nhttp://salahare.deviantart.com/art/Swallowtail-Butterfly-136195675\r\n\r\nAs you can see, it looks really different than in the video. That's because about 4 hours into the drawing, GIMP crashed. Foolish me, the last time I had saved was right after placing the butterfly images in... *cry*\r\n\r\nHope you guys enjoy!\r\n\r\nSongs are:\r\nJapanese Music Box by George Winston\r\nSwallowtail Butterfly by Ashin? (the chinese one, not japanese)"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT7M38S",
@@ -6433,21 +6435,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:44.398Z"
+      "updatedAt": "2026-12-17T23:38:10.607Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:44.398Z"
+      "updatedAt": "2026-12-17T23:38:10.607Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:44.398Z"
+      "updatedAt": "2026-12-17T23:38:10.607Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-17T19:59:44.398Z",
-    "evaluatedAt": "2026-12-17T19:59:45.077Z"
+    "observedAt": "2026-12-17T23:38:10.607Z",
+    "evaluatedAt": "2026-12-17T23:38:11.308Z"
   }
 }

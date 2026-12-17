@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "portalmasterofgames",
   "label": "Portal Master Of Games",
-  "updatedAt": "2026-12-17T19:59:42.723Z",
+  "updatedAt": "2026-12-17T23:38:08.624Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1308,8 +1308,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-17T19:59:42.723Z",
-    "expiresAt": "2026-12-17T20:44:42.723Z",
+    "checkedAt": "2026-12-17T23:38:08.624Z",
+    "expiresAt": "2026-12-18T00:23:08.624Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2559,7 +2559,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3wTOFtO4kK2b1HsT05eyFnR5ST0",
+      "etag": "wr5cbemshAMKMiKFK1GY8Hpijko",
       "id": "9cC0y5hW84Q",
       "snippet": {
         "publishedAt": "2026-10-04T13:45:46Z",
@@ -2626,7 +2626,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "229",
+        "viewCount": "231",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8800,21 +8800,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:42.723Z"
+      "updatedAt": "2026-12-17T23:38:08.624Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:42.723Z"
+      "updatedAt": "2026-12-17T23:38:08.624Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:42.723Z"
+      "updatedAt": "2026-12-17T23:38:08.624Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-17T19:59:42.723Z",
-    "evaluatedAt": "2026-12-17T19:59:43.731Z"
+    "observedAt": "2026-12-17T23:38:08.624Z",
+    "evaluatedAt": "2026-12-17T23:38:09.734Z"
   }
 }

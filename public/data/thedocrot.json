@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-17T19:59:33.777Z",
+  "updatedAt": "2026-12-17T23:37:56.094Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "qIz8X9R7GePM4ar6K0evFha3PC0",
+    "etag": "u6CYbvdkFkrsWrelCuWxmpuoADE",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -45,7 +45,7 @@
       "viewCount": "1234771",
       "subscriberCount": "747",
       "hiddenSubscriberCount": false,
-      "videoCount": "3132"
+      "videoCount": "3133"
     },
     "brandingSettings": {
       "channel": {
@@ -61,36 +61,36 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "DxL5ResU0YA87y0D4it9o_c0QvI",
+      "etag": "uhRW1SOPIeiNwpeJdBK5x200iqs",
       "id": "y0U1qH0BfvM",
       "snippet": {
-        "publishedAt": "2026-12-17T19:50:10Z",
+        "publishedAt": "2026-12-17T22:05:43Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/default.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/hqdefault.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/sddefault.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/maxresdefault.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -111,7 +111,7 @@
           "Sony Interactive Entertainment"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
           "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
@@ -120,16 +120,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT2H4M20S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -137,17 +137,16 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
+        "viewCount": "31",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-17T19:50:25Z",
+        "actualEndTime": "2026-12-17T21:54:42Z",
         "scheduledStartTime": "2026-12-17T19:50:09Z",
-        "scheduledEndTime": "2026-12-17T20:12:09Z",
-        "concurrentViewers": "2",
-        "activeLiveChatId": "Cg0KC3kwVTFxSDBCZnZNKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILeTBVMXFIMEJmdk0"
+        "scheduledEndTime": "2026-12-17T22:12:17Z"
       }
     },
     {
@@ -222,7 +221,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "N7By1vcyd775KqnngwyD_x6KPCE",
+      "etag": "vx_LY_kWY4PwgMuZecLF1OenRBo",
       "id": "-1M4zHhOTjY",
       "snippet": {
         "publishedAt": "2026-12-17T09:41:32Z",
@@ -284,7 +283,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "761",
+        "viewCount": "762",
         "likeCount": "10",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -292,7 +291,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zgzuI-EB7tOIGw2bGetdbolDr58",
+      "etag": "zJWQSZesp2xd8jirJYr5wF1mA1A",
       "id": "BG6iiMl_580",
       "snippet": {
         "publishedAt": "2026-12-17T09:36:27Z",
@@ -354,7 +353,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "32",
+        "viewCount": "33",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -362,7 +361,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-oZ9XDr4dvOrNEVms-9JqUHtvCY",
+      "etag": "fNc28IJrgIFwvaRLL3bn8x_Lmzo",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -616,7 +615,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "olNao3hDagmeKeh6JNLqtJSDN2Y",
+      "etag": "pIIWg1v4Aw6y4cZ8nhGTgvpJRC0",
       "id": "wWi8VXByrag",
       "snippet": {
         "publishedAt": "2026-12-16T09:57:49Z",
@@ -678,7 +677,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "106",
+        "viewCount": "108",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -686,7 +685,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6H8V8g85l1UskJZr6Kpw9Memx_M",
+      "etag": "PLt80ZooeWOJ5EcitkV4x__n-4g",
       "id": "9dhIoSAxevg",
       "snippet": {
         "publishedAt": "2026-12-16T09:55:52Z",
@@ -748,7 +747,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "532",
+        "viewCount": "607",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -756,7 +755,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "45_zzl4YUZA8R3N65dguR96MhFc",
+      "etag": "uK8TgKx_6ZX0zgXya1f1ehJD9Vc",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -831,7 +830,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "107",
+        "viewCount": "112",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4615,6 +4614,96 @@
   "replays": [
     {
       "kind": "youtube#video",
+      "etag": "uhRW1SOPIeiNwpeJdBK5x200iqs",
+      "id": "y0U1qH0BfvM",
+      "snippet": {
+        "publishedAt": "2026-12-17T22:05:43Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT2H4M20S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "31",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-17T19:50:25Z",
+        "actualEndTime": "2026-12-17T21:54:42Z",
+        "scheduledStartTime": "2026-12-17T19:50:09Z",
+        "scheduledEndTime": "2026-12-17T22:12:17Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
       "etag": "W5muz8s3sRsvlZpudv9ww9ONmig",
       "id": "LkkaeZYe2wQ",
       "snippet": {
@@ -4707,7 +4796,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-oZ9XDr4dvOrNEVms-9JqUHtvCY",
+      "etag": "fNc28IJrgIFwvaRLL3bn8x_Lmzo",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -4799,7 +4888,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "45_zzl4YUZA8R3N65dguR96MhFc",
+      "etag": "uK8TgKx_6ZX0zgXya1f1ehJD9Vc",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -4874,7 +4963,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "107",
+        "viewCount": "112",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5065,206 +5154,26 @@
         "scheduledStartTime": "2026-12-13T17:58:38Z",
         "scheduledEndTime": "2026-12-13T20:00:46Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "0COdZQoDDmB3LdHsJYyALv8YuYM",
-      "id": "YdWGD82dE08",
-      "snippet": {
-        "publishedAt": "2026-12-12T10:26:46Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/YdWGD82dE08/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H27M47S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "43",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-11T20:40:31Z",
-        "actualEndTime": "2026-12-11T22:08:16Z",
-        "scheduledStartTime": "2026-12-11T20:40:14Z",
-        "scheduledEndTime": "2026-12-11T22:22:22Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "DxL5ResU0YA87y0D4it9o_c0QvI",
-    "id": "y0U1qH0BfvM",
-    "snippet": {
-      "publishedAt": "2026-12-17T19:50:10Z",
-      "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-      "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
-      "description": "GOOD VIBES!!! :)",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/default.jpg?v=6b243d13",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg?v=6b243d13",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/hqdefault.jpg?v=6b243d13",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/sddefault.jpg?v=6b243d13",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/maxresdefault.jpg?v=6b243d13",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "the docrot",
-      "tags": [
-        "#DBD",
-        "#DEADBYDAYLIGHT",
-        "#ENTERTAINMENT",
-        "#FORYOU",
-        "#FUNNY",
-        "#GAMING",
-        "#HORROR",
-        "#PS5Live",
-        "#SCARY",
-        "Dead by Daylight",
-        "PlayStation 5",
-        "Sony Interactive Entertainment"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-GB",
-      "localized": {
-        "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)"
-      },
-      "defaultAudioLanguage": "en-GB"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "2",
-      "likeCount": "0",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-17T19:50:25Z",
-      "scheduledStartTime": "2026-12-17T19:50:09Z",
-      "scheduledEndTime": "2026-12-17T20:12:09Z",
-      "concurrentViewers": "2",
-      "activeLiveChatId": "Cg0KC3kwVTFxSDBCZnZNKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILeTBVMXFIMEJmdk0"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
     {
       "id": "y0U1qH0BfvM",
       "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
       "label": "YouTube",
-      "publishedAt": "2026-12-17T19:50:10Z",
+      "publishedAt": "2026-12-17T22:05:43Z",
       "startedAt": "2026-12-17T19:50:25Z",
-      "endedAt": null,
+      "endedAt": "2026-12-17T21:54:42Z",
       "scheduledAt": "2026-12-17T19:50:09Z",
-      "duration": "P0D",
+      "duration": "PT2H4M20S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg?v=6b243d13",
+      "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "2",
-      "live": true,
+      "views": "31",
+      "live": false,
       "wasLive": true
     },
     {
@@ -5297,7 +5206,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-1M4zHhOTjY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-1M4zHhOTjY",
-      "views": "761",
+      "views": "762",
       "live": false,
       "wasLive": false
     },
@@ -5314,7 +5223,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BG6iiMl_580/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BG6iiMl_580",
-      "views": "32",
+      "views": "33",
       "live": false,
       "wasLive": false
     },
@@ -5382,7 +5291,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wWi8VXByrag/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wWi8VXByrag",
-      "views": "106",
+      "views": "108",
       "live": false,
       "wasLive": false
     },
@@ -5399,7 +5308,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9dhIoSAxevg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9dhIoSAxevg",
-      "views": "532",
+      "views": "607",
       "live": false,
       "wasLive": false
     },
@@ -5416,7 +5325,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "107",
+      "views": "112",
       "live": false,
       "wasLive": true
     },
@@ -6276,17 +6185,17 @@
       "id": "y0U1qH0BfvM",
       "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
       "label": "Livestream",
-      "publishedAt": "2026-12-17T19:50:10Z",
+      "publishedAt": "2026-12-17T22:05:43Z",
       "startedAt": "2026-12-17T19:50:25Z",
-      "endedAt": null,
+      "endedAt": "2026-12-17T21:54:42Z",
       "scheduledAt": "2026-12-17T19:50:09Z",
-      "duration": "P0D",
+      "duration": "PT2H4M20S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg?v=6b243d13",
+      "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "2",
-      "live": true,
+      "views": "31",
+      "live": false,
       "wasLive": true
     },
     {
@@ -6336,7 +6245,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "107",
+      "views": "112",
       "live": false,
       "wasLive": true
     },
@@ -6377,6 +6286,23 @@
   ],
   "latestReplays": [
     {
+      "id": "y0U1qH0BfvM",
+      "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
+      "label": "Replay",
+      "publishedAt": "2026-12-17T22:05:43Z",
+      "startedAt": "2026-12-17T19:50:25Z",
+      "endedAt": "2026-12-17T21:54:42Z",
+      "scheduledAt": "2026-12-17T19:50:09Z",
+      "duration": "PT2H4M20S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
+      "views": "31",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "LkkaeZYe2wQ",
       "title": "I HAVEN'T PLAYED IN OVER A YEAR!?! | Marvel Rivals",
       "label": "Replay",
@@ -6423,7 +6349,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "107",
+      "views": "112",
       "live": false,
       "wasLive": true
     },
@@ -6460,46 +6386,13 @@
       "views": "76",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "YdWGD82dE08",
-      "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-      "label": "Replay",
-      "publishedAt": "2026-12-12T10:26:46Z",
-      "startedAt": "2026-12-11T20:40:31Z",
-      "endedAt": "2026-12-11T22:08:16Z",
-      "scheduledAt": "2026-12-11T20:40:14Z",
-      "duration": "PT1H27M47S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/YdWGD82dE08/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YdWGD82dE08",
-      "views": "43",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "y0U1qH0BfvM",
-      "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
-      "label": "Live now",
-      "publishedAt": "2026-12-17T19:50:10Z",
-      "startedAt": "2026-12-17T19:50:25Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-17T19:50:09Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg?v=6b243d13",
-      "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "2",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-17T19:59:33.777Z",
-    "expiresAt": "2026-12-17T20:44:33.777Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-17T23:37:56.094Z",
+    "expiresAt": "2026-12-18T00:22:56.094Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6510,36 +6403,36 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "DxL5ResU0YA87y0D4it9o_c0QvI",
+      "etag": "uhRW1SOPIeiNwpeJdBK5x200iqs",
       "id": "y0U1qH0BfvM",
       "snippet": {
-        "publishedAt": "2026-12-17T19:50:10Z",
+        "publishedAt": "2026-12-17T22:05:43Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/default.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/hqdefault.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/sddefault.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/maxresdefault.jpg?v=6b243d13",
+            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -6560,7 +6453,7 @@
           "Sony Interactive Entertainment"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
           "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
@@ -6569,16 +6462,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT2H4M20S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -6586,17 +6479,16 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
+        "viewCount": "31",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-17T19:50:25Z",
+        "actualEndTime": "2026-12-17T21:54:42Z",
         "scheduledStartTime": "2026-12-17T19:50:09Z",
-        "scheduledEndTime": "2026-12-17T20:12:09Z",
-        "concurrentViewers": "2",
-        "activeLiveChatId": "Cg0KC3kwVTFxSDBCZnZNKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILeTBVMXFIMEJmdk0"
+        "scheduledEndTime": "2026-12-17T22:12:17Z"
       }
     },
     {
@@ -6671,7 +6563,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "N7By1vcyd775KqnngwyD_x6KPCE",
+      "etag": "vx_LY_kWY4PwgMuZecLF1OenRBo",
       "id": "-1M4zHhOTjY",
       "snippet": {
         "publishedAt": "2026-12-17T09:41:32Z",
@@ -6733,7 +6625,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "761",
+        "viewCount": "762",
         "likeCount": "10",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6741,7 +6633,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zgzuI-EB7tOIGw2bGetdbolDr58",
+      "etag": "zJWQSZesp2xd8jirJYr5wF1mA1A",
       "id": "BG6iiMl_580",
       "snippet": {
         "publishedAt": "2026-12-17T09:36:27Z",
@@ -6803,7 +6695,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "32",
+        "viewCount": "33",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6811,7 +6703,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-oZ9XDr4dvOrNEVms-9JqUHtvCY",
+      "etag": "fNc28IJrgIFwvaRLL3bn8x_Lmzo",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -7065,7 +6957,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "olNao3hDagmeKeh6JNLqtJSDN2Y",
+      "etag": "pIIWg1v4Aw6y4cZ8nhGTgvpJRC0",
       "id": "wWi8VXByrag",
       "snippet": {
         "publishedAt": "2026-12-16T09:57:49Z",
@@ -7127,7 +7019,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "106",
+        "viewCount": "108",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7135,7 +7027,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6H8V8g85l1UskJZr6Kpw9Memx_M",
+      "etag": "PLt80ZooeWOJ5EcitkV4x__n-4g",
       "id": "9dhIoSAxevg",
       "snippet": {
         "publishedAt": "2026-12-16T09:55:52Z",
@@ -7197,7 +7089,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "532",
+        "viewCount": "607",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7205,7 +7097,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "45_zzl4YUZA8R3N65dguR96MhFc",
+      "etag": "uK8TgKx_6ZX0zgXya1f1ehJD9Vc",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -7280,7 +7172,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "107",
+        "viewCount": "112",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -14915,7 +14807,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "b8PjYkU3LRtB8--jmVXfTb7VwAE",
+      "etag": "3KeB62amWmvU_30kIwvLRxIsssE",
       "id": "MQCq7s8tTZw",
       "snippet": {
         "publishedAt": "2026-11-16T09:40:39Z",
@@ -14984,7 +14876,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iP7zGCeCKT1Oy79mDvdewlkCrkQ",
+      "etag": "BQHQDCie6sPNVXJGMkb0LNqN0ZY",
       "id": "vnWCf8PTbdw",
       "snippet": {
         "publishedAt": "2026-11-16T09:37:58Z",
@@ -15053,7 +14945,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Qw_00ujzBkL5E0TtfH1chDX-1lk",
+      "etag": "3XzysNGa_VwBepousYNWloIGQQQ",
       "id": "ZSq8KMLbsG8",
       "snippet": {
         "publishedAt": "2026-11-15T23:14:20Z",
@@ -17862,21 +17754,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:33.777Z"
+      "updatedAt": "2026-12-17T23:37:56.094Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:33.777Z"
+      "updatedAt": "2026-12-17T23:37:56.094Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-17T19:59:33.777Z"
+      "updatedAt": "2026-12-17T23:37:56.094Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-17T19:59:33.777Z",
-    "evaluatedAt": "2026-12-17T19:59:35.676Z"
+    "observedAt": "2026-12-17T23:37:56.094Z",
+    "evaluatedAt": "2026-12-17T23:37:58.844Z"
   }
 }

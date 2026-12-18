@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-18T08:51:25.783Z",
+  "updatedAt": "2026-12-18T15:46:12.444Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "EV1sOitL3pX4FnVyI6ECP_EfSYI",
+    "etag": "fIaPu-kTAypc1ZAM2pZphLsP0ks",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,10 +43,10 @@
       }
     },
     "statistics": {
-      "viewCount": "71718",
+      "viewCount": "71741",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
-      "videoCount": "216"
+      "videoCount": "217"
     },
     "brandingSettings": {
       "channel": {
@@ -64,7 +64,157 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "04vvZ2LkLr9eFvBuk_HWrZWXfX4",
+      "etag": "WcYS__VItwWWSVlShG28kJPvp7Q",
+      "id": "PA_OG_X_pOE",
+      "snippet": {
+        "publishedAt": "2026-12-18T14:15:46Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "W collector execute  #vtuber #leagueoflegends #shorts #fyp",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "W collector execute  #vtuber #leagueoflegends #shorts #fyp",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT32S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "30",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "cdurlXmWzzYMfxXWTWPSgjSxCmo",
+      "id": "Cu2eG913pLI",
+      "snippet": {
+        "publishedAt": "2026-12-18T09:04:54Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "Darius do be like that ig  #vtuber #leagueoflegends #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Darius do be like that ig  #vtuber #leagueoflegends #shorts",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT17S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "410",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "2"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "3tRcycGlXziE_u2mlkf82yiX-Cs",
       "id": "-GPEAV08I6g",
       "snippet": {
         "publishedAt": "2026-12-18T07:14:40Z",
@@ -126,7 +276,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
+        "viewCount": "25",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -138,82 +288,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MdTT3G2YrB1Fi2JVeZjCRIb06rc",
-      "id": "6N54kTX6guE",
-      "snippet": {
-        "publishedAt": "2026-12-17T15:09:45Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "leagueoflegends",
-          "twitch"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-          "description": ""
-        },
-        "defaultAudioLanguage": "en"
-      },
-      "contentDetails": {
-        "duration": "PT17S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "OjxGWhOxZOQ_OXGM_1qea2ld21Q",
+      "etag": "ISk0bdLWAC6jbk91qUo3ecUUj28",
       "id": "jcRvLNXcBX4",
       "snippet": {
         "publishedAt": "2026-12-15T16:12:17Z",
@@ -279,7 +354,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1203",
+        "viewCount": "1204",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -431,81 +506,12 @@
         "actualStartTime": "2026-12-11T02:38:55Z",
         "actualEndTime": "2026-12-11T03:26:03Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "2Prc1ab5g0o7sulTlQ41ju1B7YI",
-      "id": "7JLzHUuJAw8",
-      "snippet": {
-        "publishedAt": "2026-12-04T08:05:47Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
-        "description": "I wish my urgot ults went that far",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "shortsAspectRatio": {
-            "url": "https://i.ytimg.com/vi/7JLzHUuJAw8/sardefault.jpg",
-            "width": 160,
-            "height": 284
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "leagueoflegends",
-          "twitch"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
-          "description": "I wish my urgot ults went that far"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT19S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "1204",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "1"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "04vvZ2LkLr9eFvBuk_HWrZWXfX4",
+      "etag": "3tRcycGlXziE_u2mlkf82yiX-Cs",
       "id": "-GPEAV08I6g",
       "snippet": {
         "publishedAt": "2026-12-18T07:14:40Z",
@@ -567,7 +573,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
+        "viewCount": "25",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -947,6 +953,40 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "PA_OG_X_pOE",
+      "title": "W collector execute  #vtuber #leagueoflegends #shorts #fyp",
+      "label": "YouTube",
+      "publishedAt": "2026-12-18T14:15:46Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT32S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/PA_OG_X_pOE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PA_OG_X_pOE",
+      "views": "30",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "Cu2eG913pLI",
+      "title": "Darius do be like that ig  #vtuber #leagueoflegends #shorts",
+      "label": "YouTube",
+      "publishedAt": "2026-12-18T09:04:54Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT17S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/Cu2eG913pLI/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Cu2eG913pLI",
+      "views": "410",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "-GPEAV08I6g",
       "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
       "label": "YouTube",
@@ -959,26 +999,9 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-GPEAV08I6g",
-      "views": "22",
+      "views": "25",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "6N54kTX6guE",
-      "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-      "label": "YouTube",
-      "publishedAt": "2026-12-17T15:09:45Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT17S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/6N54kTX6guE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6N54kTX6guE",
-      "views": "0",
-      "live": false,
-      "wasLive": false
     },
     {
       "id": "jcRvLNXcBX4",
@@ -993,7 +1016,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/jcRvLNXcBX4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=jcRvLNXcBX4",
-      "views": "1203",
+      "views": "1204",
       "live": false,
       "wasLive": false
     },
@@ -1030,23 +1053,6 @@
       "views": "8",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "7JLzHUuJAw8",
-      "title": "WHY DOES IT GO THAT FAR???  #vtuber #leagueoflegends #fyp",
-      "label": "YouTube",
-      "publishedAt": "2026-12-04T08:05:47Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT19S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/7JLzHUuJAw8/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7JLzHUuJAw8",
-      "views": "1204",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -1063,7 +1069,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-GPEAV08I6g",
-      "views": "22",
+      "views": "25",
       "live": false,
       "wasLive": true
     },
@@ -1167,7 +1173,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-GPEAV08I6g",
-      "views": "22",
+      "views": "25",
       "live": false,
       "wasLive": true
     },
@@ -1260,8 +1266,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-18T08:51:25.783Z",
-    "expiresAt": "2026-12-18T09:36:25.783Z",
+    "checkedAt": "2026-12-18T15:46:12.444Z",
+    "expiresAt": "2026-12-18T16:31:12.444Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1272,7 +1278,157 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "04vvZ2LkLr9eFvBuk_HWrZWXfX4",
+      "etag": "WcYS__VItwWWSVlShG28kJPvp7Q",
+      "id": "PA_OG_X_pOE",
+      "snippet": {
+        "publishedAt": "2026-12-18T14:15:46Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "W collector execute  #vtuber #leagueoflegends #shorts #fyp",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/PA_OG_X_pOE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "W collector execute  #vtuber #leagueoflegends #shorts #fyp",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT32S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "30",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "cdurlXmWzzYMfxXWTWPSgjSxCmo",
+      "id": "Cu2eG913pLI",
+      "snippet": {
+        "publishedAt": "2026-12-18T09:04:54Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "Darius do be like that ig  #vtuber #leagueoflegends #shorts",
+        "description": "",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/Cu2eG913pLI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "leagueoflegends",
+          "twitch"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Darius do be like that ig  #vtuber #leagueoflegends #shorts",
+          "description": ""
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT17S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "410",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "2"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "3tRcycGlXziE_u2mlkf82yiX-Cs",
       "id": "-GPEAV08I6g",
       "snippet": {
         "publishedAt": "2026-12-18T07:14:40Z",
@@ -1334,7 +1490,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
+        "viewCount": "25",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1346,82 +1502,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MdTT3G2YrB1Fi2JVeZjCRIb06rc",
-      "id": "6N54kTX6guE",
-      "snippet": {
-        "publishedAt": "2026-12-17T15:09:45Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-        "description": "",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/6N54kTX6guE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "leagueoflegends",
-          "twitch"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
-          "description": ""
-        },
-        "defaultAudioLanguage": "en"
-      },
-      "contentDetails": {
-        "duration": "PT17S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "OjxGWhOxZOQ_OXGM_1qea2ld21Q",
+      "etag": "ISk0bdLWAC6jbk91qUo3ecUUj28",
       "id": "jcRvLNXcBX4",
       "snippet": {
         "publishedAt": "2026-12-15T16:12:17Z",
@@ -1487,7 +1568,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1203",
+        "viewCount": "1204",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8519,79 +8600,6 @@
         "actualStartTime": "2026-07-16T04:08:14Z",
         "actualEndTime": "2026-07-16T06:30:28Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "bx-M7InEkeaG4Kb2VmjBRfdTArE",
-      "id": "Cb9VWKnPnxI",
-      "snippet": {
-        "publishedAt": "2026-07-14T21:26:40Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "praying I don't get paraplegics on my team(and to not be the paraplegic) #vtuber #leagueoflegends",
-        "description": "fox plays league",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Cb9VWKnPnxI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Cb9VWKnPnxI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Cb9VWKnPnxI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Cb9VWKnPnxI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "praying I don't get paraplegics on my team(and to not be the paraplegic) #vtuber #leagueoflegends",
-          "description": "fox plays league"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT1M59S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-07-14T09:23:07Z",
-        "actualEndTime": "2026-07-14T09:25:11Z"
-      }
     }
   ],
   "playlists": [],
@@ -8600,21 +8608,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T08:51:25.783Z"
+      "updatedAt": "2026-12-18T15:46:12.444Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T08:51:25.783Z"
+      "updatedAt": "2026-12-18T15:46:12.444Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T08:51:25.783Z"
+      "updatedAt": "2026-12-18T15:46:12.444Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-18T08:51:25.783Z",
-    "evaluatedAt": "2026-12-18T08:51:26.710Z"
+    "observedAt": "2026-12-18T15:46:12.444Z",
+    "evaluatedAt": "2026-12-18T15:46:13.408Z"
   }
 }

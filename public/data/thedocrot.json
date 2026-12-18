@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-18T08:51:19.763Z",
+  "updatedAt": "2026-12-18T15:46:06.036Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "ga29L2sfUyo2Yo9PR1H7w231FPc",
+    "etag": "jo0M6rUtKBJus7A9RzErbYbXWjI",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -43,9 +43,9 @@
     },
     "statistics": {
       "viewCount": "1235955",
-      "subscriberCount": "747",
+      "subscriberCount": "748",
       "hiddenSubscriberCount": false,
-      "videoCount": "3135"
+      "videoCount": "3136"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,77 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "901KD2FbSWlDbeV_ZAKgBOhKIFw",
+      "etag": "v7dXwrnM-viO6AXPFxtunRPcXUg",
+      "id": "I36NcdwDK4E",
+      "snippet": {
+        "publishedAt": "2026-12-18T09:00:26Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "IT'S THE ROUND OF 16 TIME!?! | (FC27 PLAYER CAREER EPISODE 12)",
+        "description": "What's good everyone, it's your boy thedocrot, and IT'S THE ROUND OF 16 TIME!?!\n\nWill we progress to the next round?\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "IT'S THE ROUND OF 16 TIME!?! | (FC27 PLAYER CAREER EPISODE 12)",
+          "description": "What's good everyone, it's your boy thedocrot, and IT'S THE ROUND OF 16 TIME!?!\n\nWill we progress to the next round?\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT19M9S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "clTBrPiHuwbinaxNtgzQt_H4lWg",
       "id": "cPhViY0wn3Y",
       "snippet": {
         "publishedAt": "2026-12-18T08:49:10Z",
@@ -123,15 +193,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "749",
+        "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "1AjcFYJ-yW2FiEbFths0zfXduVQ",
+      "etag": "tHKlVwnjyZE5DhhzTCLfeqUh4gw",
       "id": "QVH7WXUiMI0",
       "snippet": {
         "publishedAt": "2026-12-18T08:47:37Z",
@@ -193,7 +263,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
+        "viewCount": "6",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -201,7 +271,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "AvJlHDgSztBs4EZV4RvoB52eqjs",
+      "etag": "VlS77vuJuxVBBBeMLsCw-yB2mhw",
       "id": "y0U1qH0BfvM",
       "snippet": {
         "publishedAt": "2026-12-17T22:05:43Z",
@@ -277,7 +347,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "34",
+        "viewCount": "35",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -361,7 +431,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DmNAT1b1Il_EZEo_D4OT5Aepvaw",
+      "etag": "B6BHzTsDjAygZ_m4pboqUUK6U9k",
       "id": "-1M4zHhOTjY",
       "snippet": {
         "publishedAt": "2026-12-17T09:41:32Z",
@@ -423,7 +493,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "765",
+        "viewCount": "760",
         "likeCount": "10",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -431,7 +501,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vtA4rn0NcOnwwloUmLgRIEXro2M",
+      "etag": "wa2hT23ffQ_n-S-krkcp2Trs5s0",
       "id": "BG6iiMl_580",
       "snippet": {
         "publishedAt": "2026-12-17T09:36:27Z",
@@ -493,7 +563,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "132",
+        "viewCount": "201",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -501,7 +571,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9DlxG0irKNNQ0RrOxUojU_VkJx0",
+      "etag": "6iGGDoLczOOGoBGiMqUCPp5UcZs",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -579,7 +649,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "37",
+        "viewCount": "38",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -593,7 +663,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nTRuUEzFklhGmUWjLVDFshQW89E",
+      "etag": "-xPVJeWUcNZwVbvkCLBxvfynNFc",
       "id": "LkkaeZYe2wQ",
       "snippet": {
         "publishedAt": "2026-12-16T23:17:16Z",
@@ -671,7 +741,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "24",
+        "viewCount": "26",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -755,7 +825,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hKz49NnOCXdnG7K4jEpZQ77aj40",
+      "etag": "alGsiNOBgg-apP2VRwUQXXpkqDo",
       "id": "wWi8VXByrag",
       "snippet": {
         "publishedAt": "2026-12-16T09:57:49Z",
@@ -817,7 +887,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "110",
+        "viewCount": "113",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -825,7 +895,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "srHSHjQSX5BlRB27uS7gt-aG4SI",
+      "etag": "4e977xhq6FHqmYW3ty3Q6KaFgSo",
       "id": "9dhIoSAxevg",
       "snippet": {
         "publishedAt": "2026-12-16T09:55:52Z",
@@ -887,7 +957,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "642",
+        "viewCount": "645",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -895,7 +965,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5XW7XjKfPxklCxurIiXdYq8Lac4",
+      "etag": "OIcX4aUprZfEfFuKhG75B2bCoTs",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -970,8 +1040,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "133",
-        "likeCount": "2",
+        "viewCount": "144",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -1440,7 +1510,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "i-WsVZFqoFNPP5GTlqsIdWYlF84",
+      "etag": "OHFIeQVeg9sVmjrY03J5ujWt0no",
       "id": "xI9_dculFuw",
       "snippet": {
         "publishedAt": "2026-12-13T10:43:20Z",
@@ -1501,7 +1571,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1077",
+        "viewCount": "1079",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1509,7 +1579,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IAsN5LPQX3dNY6nC7Eh7Ue1r1ls",
+      "etag": "MBZ2P4-M5HfQPod1VEtuT--KN0Y",
       "id": "2tt9ms-aAG8",
       "snippet": {
         "publishedAt": "2026-12-13T10:39:54Z",
@@ -1570,7 +1640,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "80",
+        "viewCount": "81",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -4519,81 +4589,12 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "aGbwUkCmq2ObmIuOVJEv9OnM2ZE",
-      "id": "kOt1pPJehag",
-      "snippet": {
-        "publishedAt": "2026-12-02T10:00:00Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "OH CHUCKY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel #funny",
-        "description": "Chucky tried their best!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/kOt1pPJehag/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/kOt1pPJehag/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/kOt1pPJehag/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/kOt1pPJehag/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/kOt1pPJehag/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "OH CHUCKY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel #funny",
-          "description": "Chucky tried their best!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT46S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "22",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "2"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "AvJlHDgSztBs4EZV4RvoB52eqjs",
+      "etag": "VlS77vuJuxVBBBeMLsCw-yB2mhw",
       "id": "y0U1qH0BfvM",
       "snippet": {
         "publishedAt": "2026-12-17T22:05:43Z",
@@ -4669,7 +4670,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "34",
+        "viewCount": "35",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4683,7 +4684,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nTRuUEzFklhGmUWjLVDFshQW89E",
+      "etag": "-xPVJeWUcNZwVbvkCLBxvfynNFc",
       "id": "LkkaeZYe2wQ",
       "snippet": {
         "publishedAt": "2026-12-16T23:17:16Z",
@@ -4761,7 +4762,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "24",
+        "viewCount": "26",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4775,7 +4776,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9DlxG0irKNNQ0RrOxUojU_VkJx0",
+      "etag": "6iGGDoLczOOGoBGiMqUCPp5UcZs",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -4853,7 +4854,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "37",
+        "viewCount": "38",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4867,7 +4868,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5XW7XjKfPxklCxurIiXdYq8Lac4",
+      "etag": "OIcX4aUprZfEfFuKhG75B2bCoTs",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -4942,8 +4943,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "133",
-        "likeCount": "2",
+        "viewCount": "144",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -5139,6 +5140,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "I36NcdwDK4E",
+      "title": "IT'S THE ROUND OF 16 TIME!?! | (FC27 PLAYER CAREER EPISODE 12)",
+      "label": "YouTube",
+      "publishedAt": "2026-12-18T09:00:26Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT19M9S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/I36NcdwDK4E/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=I36NcdwDK4E",
+      "views": "0",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "cPhViY0wn3Y",
       "title": "WHAT A BLOCK!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short #reel",
       "label": "YouTube",
@@ -5151,7 +5169,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/cPhViY0wn3Y/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=cPhViY0wn3Y",
-      "views": "0",
+      "views": "749",
       "live": false,
       "wasLive": false
     },
@@ -5168,7 +5186,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/QVH7WXUiMI0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QVH7WXUiMI0",
-      "views": "0",
+      "views": "6",
       "live": false,
       "wasLive": false
     },
@@ -5185,7 +5203,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "34",
+      "views": "35",
       "live": false,
       "wasLive": true
     },
@@ -5219,7 +5237,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-1M4zHhOTjY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-1M4zHhOTjY",
-      "views": "765",
+      "views": "760",
       "live": false,
       "wasLive": false
     },
@@ -5236,7 +5254,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BG6iiMl_580/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BG6iiMl_580",
-      "views": "132",
+      "views": "201",
       "live": false,
       "wasLive": false
     },
@@ -5253,7 +5271,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "37",
+      "views": "38",
       "live": false,
       "wasLive": true
     },
@@ -5270,7 +5288,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=LkkaeZYe2wQ",
-      "views": "24",
+      "views": "26",
       "live": false,
       "wasLive": true
     },
@@ -5304,7 +5322,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wWi8VXByrag/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wWi8VXByrag",
-      "views": "110",
+      "views": "113",
       "live": false,
       "wasLive": false
     },
@@ -5321,7 +5339,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9dhIoSAxevg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9dhIoSAxevg",
-      "views": "642",
+      "views": "645",
       "live": false,
       "wasLive": false
     },
@@ -5338,7 +5356,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "133",
+      "views": "144",
       "live": false,
       "wasLive": true
     },
@@ -5457,7 +5475,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/xI9_dculFuw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xI9_dculFuw",
-      "views": "1077",
+      "views": "1079",
       "live": false,
       "wasLive": false
     },
@@ -5474,7 +5492,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/2tt9ms-aAG8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=2tt9ms-aAG8",
-      "views": "80",
+      "views": "81",
       "live": false,
       "wasLive": false
     },
@@ -6140,23 +6158,6 @@
       "views": "801",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "kOt1pPJehag",
-      "title": "OH CHUCKY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel #funny",
-      "label": "YouTube",
-      "publishedAt": "2026-12-02T10:00:00Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT46S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/kOt1pPJehag/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=kOt1pPJehag",
-      "views": "22",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -6173,7 +6174,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "34",
+      "views": "35",
       "live": false,
       "wasLive": true
     },
@@ -6190,7 +6191,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=LkkaeZYe2wQ",
-      "views": "24",
+      "views": "26",
       "live": false,
       "wasLive": true
     },
@@ -6207,7 +6208,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "37",
+      "views": "38",
       "live": false,
       "wasLive": true
     },
@@ -6224,7 +6225,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "133",
+      "views": "144",
       "live": false,
       "wasLive": true
     },
@@ -6277,7 +6278,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "34",
+      "views": "35",
       "live": false,
       "wasLive": true
     },
@@ -6294,7 +6295,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/LkkaeZYe2wQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=LkkaeZYe2wQ",
-      "views": "24",
+      "views": "26",
       "live": false,
       "wasLive": true
     },
@@ -6311,7 +6312,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "37",
+      "views": "38",
       "live": false,
       "wasLive": true
     },
@@ -6328,7 +6329,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "133",
+      "views": "144",
       "live": false,
       "wasLive": true
     },
@@ -6370,8 +6371,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-18T08:51:19.763Z",
-    "expiresAt": "2026-12-18T09:36:19.763Z",
+    "checkedAt": "2026-12-18T15:46:06.036Z",
+    "expiresAt": "2026-12-18T16:31:06.036Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6382,7 +6383,77 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "901KD2FbSWlDbeV_ZAKgBOhKIFw",
+      "etag": "v7dXwrnM-viO6AXPFxtunRPcXUg",
+      "id": "I36NcdwDK4E",
+      "snippet": {
+        "publishedAt": "2026-12-18T09:00:26Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "IT'S THE ROUND OF 16 TIME!?! | (FC27 PLAYER CAREER EPISODE 12)",
+        "description": "What's good everyone, it's your boy thedocrot, and IT'S THE ROUND OF 16 TIME!?!\n\nWill we progress to the next round?\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/I36NcdwDK4E/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "IT'S THE ROUND OF 16 TIME!?! | (FC27 PLAYER CAREER EPISODE 12)",
+          "description": "What's good everyone, it's your boy thedocrot, and IT'S THE ROUND OF 16 TIME!?!\n\nWill we progress to the next round?\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT19M9S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "clTBrPiHuwbinaxNtgzQt_H4lWg",
       "id": "cPhViY0wn3Y",
       "snippet": {
         "publishedAt": "2026-12-18T08:49:10Z",
@@ -6444,15 +6515,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "749",
+        "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "1AjcFYJ-yW2FiEbFths0zfXduVQ",
+      "etag": "tHKlVwnjyZE5DhhzTCLfeqUh4gw",
       "id": "QVH7WXUiMI0",
       "snippet": {
         "publishedAt": "2026-12-18T08:47:37Z",
@@ -6514,7 +6585,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
+        "viewCount": "6",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6522,7 +6593,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "AvJlHDgSztBs4EZV4RvoB52eqjs",
+      "etag": "VlS77vuJuxVBBBeMLsCw-yB2mhw",
       "id": "y0U1qH0BfvM",
       "snippet": {
         "publishedAt": "2026-12-17T22:05:43Z",
@@ -6598,7 +6669,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "34",
+        "viewCount": "35",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6682,7 +6753,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DmNAT1b1Il_EZEo_D4OT5Aepvaw",
+      "etag": "B6BHzTsDjAygZ_m4pboqUUK6U9k",
       "id": "-1M4zHhOTjY",
       "snippet": {
         "publishedAt": "2026-12-17T09:41:32Z",
@@ -6744,7 +6815,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "765",
+        "viewCount": "760",
         "likeCount": "10",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6752,7 +6823,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vtA4rn0NcOnwwloUmLgRIEXro2M",
+      "etag": "wa2hT23ffQ_n-S-krkcp2Trs5s0",
       "id": "BG6iiMl_580",
       "snippet": {
         "publishedAt": "2026-12-17T09:36:27Z",
@@ -6814,7 +6885,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "132",
+        "viewCount": "201",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6822,7 +6893,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9DlxG0irKNNQ0RrOxUojU_VkJx0",
+      "etag": "6iGGDoLczOOGoBGiMqUCPp5UcZs",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -6900,7 +6971,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "37",
+        "viewCount": "38",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6914,7 +6985,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nTRuUEzFklhGmUWjLVDFshQW89E",
+      "etag": "-xPVJeWUcNZwVbvkCLBxvfynNFc",
       "id": "LkkaeZYe2wQ",
       "snippet": {
         "publishedAt": "2026-12-16T23:17:16Z",
@@ -6992,7 +7063,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "24",
+        "viewCount": "26",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7076,7 +7147,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hKz49NnOCXdnG7K4jEpZQ77aj40",
+      "etag": "alGsiNOBgg-apP2VRwUQXXpkqDo",
       "id": "wWi8VXByrag",
       "snippet": {
         "publishedAt": "2026-12-16T09:57:49Z",
@@ -7138,7 +7209,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "110",
+        "viewCount": "113",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7146,7 +7217,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "srHSHjQSX5BlRB27uS7gt-aG4SI",
+      "etag": "4e977xhq6FHqmYW3ty3Q6KaFgSo",
       "id": "9dhIoSAxevg",
       "snippet": {
         "publishedAt": "2026-12-16T09:55:52Z",
@@ -7208,7 +7279,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "642",
+        "viewCount": "645",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7216,7 +7287,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5XW7XjKfPxklCxurIiXdYq8Lac4",
+      "etag": "OIcX4aUprZfEfFuKhG75B2bCoTs",
       "id": "BGJlqKcWy1A",
       "snippet": {
         "publishedAt": "2026-12-15T22:49:40Z",
@@ -7291,8 +7362,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "133",
-        "likeCount": "2",
+        "viewCount": "144",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -7761,7 +7832,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "i-WsVZFqoFNPP5GTlqsIdWYlF84",
+      "etag": "OHFIeQVeg9sVmjrY03J5ujWt0no",
       "id": "xI9_dculFuw",
       "snippet": {
         "publishedAt": "2026-12-13T10:43:20Z",
@@ -7822,7 +7893,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1077",
+        "viewCount": "1079",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7830,7 +7901,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IAsN5LPQX3dNY6nC7Eh7Ue1r1ls",
+      "etag": "MBZ2P4-M5HfQPod1VEtuT--KN0Y",
       "id": "2tt9ms-aAG8",
       "snippet": {
         "publishedAt": "2026-12-13T10:39:54Z",
@@ -7891,7 +7962,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "80",
+        "viewCount": "81",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -17634,75 +17705,6 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "EqoNSl7w_VgT0NJQXU320nzgiqQ",
-      "id": "NZTy9faxhvg",
-      "snippet": {
-        "publishedAt": "2026-11-06T09:48:02Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "I AM A SKILL ISSUE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-        "description": "I am aware...",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/NZTy9faxhvg/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/NZTy9faxhvg/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/NZTy9faxhvg/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/NZTy9faxhvg/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/NZTy9faxhvg/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "I AM A SKILL ISSUE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-          "description": "I am aware..."
-        }
-      },
-      "contentDetails": {
-        "duration": "PT23S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "71",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "1"
-      }
     }
   ],
   "playlists": [],
@@ -17711,21 +17713,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T08:51:19.763Z"
+      "updatedAt": "2026-12-18T15:46:06.036Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T08:51:19.763Z"
+      "updatedAt": "2026-12-18T15:46:06.036Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T08:51:19.763Z"
+      "updatedAt": "2026-12-18T15:46:06.036Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-18T08:51:19.763Z",
-    "evaluatedAt": "2026-12-18T08:51:21.609Z"
+    "observedAt": "2026-12-18T15:46:06.036Z",
+    "evaluatedAt": "2026-12-18T15:46:08.478Z"
   }
 }

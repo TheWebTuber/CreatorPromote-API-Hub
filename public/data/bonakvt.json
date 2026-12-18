@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-18T15:46:12.444Z",
+  "updatedAt": "2026-12-18T23:42:25.105Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "WcYS__VItwWWSVlShG28kJPvp7Q",
+      "etag": "MB_OxLs5bXRMAbTlz_mWV4-4nsQ",
       "id": "PA_OG_X_pOE",
       "snippet": {
         "publishedAt": "2026-12-18T14:15:46Z",
@@ -131,15 +131,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "30",
-        "likeCount": "0",
+        "viewCount": "245",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "cdurlXmWzzYMfxXWTWPSgjSxCmo",
+      "etag": "4fWv2YB3V2Dj8nMVb5rNJROZMCw",
       "id": "Cu2eG913pLI",
       "snippet": {
         "publishedAt": "2026-12-18T09:04:54Z",
@@ -206,10 +206,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "410",
-        "likeCount": "2",
+        "viewCount": "847",
+        "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "3"
       }
     },
     {
@@ -288,7 +288,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ISk0bdLWAC6jbk91qUo3ecUUj28",
+      "etag": "OjxGWhOxZOQ_OXGM_1qea2ld21Q",
       "id": "jcRvLNXcBX4",
       "snippet": {
         "publishedAt": "2026-12-15T16:12:17Z",
@@ -354,7 +354,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1204",
+        "viewCount": "1203",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -804,7 +804,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "B4fgaCSZcatumRm4-WR7hMRiZoA",
+      "etag": "MbOLFjKnh8nmLdlnZyatuTvZT_A",
       "id": "jRW7YQHJyLA",
       "snippet": {
         "publishedAt": "2026-11-18T00:23:21Z",
@@ -965,7 +965,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/PA_OG_X_pOE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=PA_OG_X_pOE",
-      "views": "30",
+      "views": "245",
       "live": false,
       "wasLive": false
     },
@@ -982,7 +982,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/Cu2eG913pLI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Cu2eG913pLI",
-      "views": "410",
+      "views": "847",
       "live": false,
       "wasLive": false
     },
@@ -1016,7 +1016,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/jcRvLNXcBX4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=jcRvLNXcBX4",
-      "views": "1204",
+      "views": "1203",
       "live": false,
       "wasLive": false
     },
@@ -1266,8 +1266,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-18T15:46:12.444Z",
-    "expiresAt": "2026-12-18T16:31:12.444Z",
+    "checkedAt": "2026-12-18T23:42:25.105Z",
+    "expiresAt": "2026-12-19T00:27:25.105Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1278,7 +1278,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "WcYS__VItwWWSVlShG28kJPvp7Q",
+      "etag": "MB_OxLs5bXRMAbTlz_mWV4-4nsQ",
       "id": "PA_OG_X_pOE",
       "snippet": {
         "publishedAt": "2026-12-18T14:15:46Z",
@@ -1345,15 +1345,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "30",
-        "likeCount": "0",
+        "viewCount": "245",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "cdurlXmWzzYMfxXWTWPSgjSxCmo",
+      "etag": "4fWv2YB3V2Dj8nMVb5rNJROZMCw",
       "id": "Cu2eG913pLI",
       "snippet": {
         "publishedAt": "2026-12-18T09:04:54Z",
@@ -1420,10 +1420,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "410",
-        "likeCount": "2",
+        "viewCount": "847",
+        "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "3"
       }
     },
     {
@@ -1502,7 +1502,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ISk0bdLWAC6jbk91qUo3ecUUj28",
+      "etag": "OjxGWhOxZOQ_OXGM_1qea2ld21Q",
       "id": "jcRvLNXcBX4",
       "snippet": {
         "publishedAt": "2026-12-15T16:12:17Z",
@@ -1568,7 +1568,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1204",
+        "viewCount": "1203",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2160,7 +2160,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "B4fgaCSZcatumRm4-WR7hMRiZoA",
+      "etag": "MbOLFjKnh8nmLdlnZyatuTvZT_A",
       "id": "jRW7YQHJyLA",
       "snippet": {
         "publishedAt": "2026-11-18T00:23:21Z",
@@ -2307,7 +2307,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "I54nT48mpufJCQPAtWguXeMMLGw",
+      "etag": "YD3qUrwokzEhCZ0lhNFE1_-oMko",
       "id": "ql_zVxDG9rw",
       "snippet": {
         "publishedAt": "2026-11-16T15:22:20Z",
@@ -7589,7 +7589,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Fs-MBiExTeSTcUGTK_JlZQYXuvU",
+      "etag": "uD_pOtbcJFrB5ojOrdhmqSsZfSg",
       "id": "g4gQ2oUMxxQ",
       "snippet": {
         "publishedAt": "2026-07-31T09:29:05Z",
@@ -7630,8 +7630,7 @@
         "localized": {
           "title": "back to the ranked grind + classic league later maybe #vtuber #leagueoflegends",
           "description": "fox plays league"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT2H14M26S",
@@ -8608,21 +8607,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T15:46:12.444Z"
+      "updatedAt": "2026-12-18T23:42:25.105Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T15:46:12.444Z"
+      "updatedAt": "2026-12-18T23:42:25.105Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T15:46:12.444Z"
+      "updatedAt": "2026-12-18T23:42:25.105Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-18T15:46:12.444Z",
-    "evaluatedAt": "2026-12-18T15:46:13.408Z"
+    "observedAt": "2026-12-18T23:42:25.105Z",
+    "evaluatedAt": "2026-12-18T23:42:25.951Z"
   }
 }

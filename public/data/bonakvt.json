@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-18T02:45:09.287Z",
+  "updatedAt": "2026-12-18T08:51:25.783Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "-a5myFuDli0sSLZIAXUEDdsLsPs",
+    "etag": "EV1sOitL3pX4FnVyI6ECP_EfSYI",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -46,7 +46,7 @@
       "viewCount": "71718",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
-      "videoCount": "215"
+      "videoCount": "216"
     },
     "brandingSettings": {
       "channel": {
@@ -62,6 +62,80 @@
     "url": "https://www.youtube.com/channel/UCKE1MnwHQBM8i7Or5K_zcmA"
   },
   "uploads": [
+    {
+      "kind": "youtube#video",
+      "etag": "04vvZ2LkLr9eFvBuk_HWrZWXfX4",
+      "id": "-GPEAV08I6g",
+      "snippet": {
+        "publishedAt": "2026-12-18T07:14:40Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "fnaf",
+          "fivenightsatfreddys2"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
+        },
+        "defaultAudioLanguage": "und"
+      },
+      "contentDetails": {
+        "duration": "PT3H14M35S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "22",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-18T03:33:00Z",
+        "actualEndTime": "2026-12-18T06:47:34Z"
+      }
+    },
     {
       "kind": "youtube#video",
       "etag": "MdTT3G2YrB1Fi2JVeZjCRIb06rc",
@@ -426,59 +500,57 @@
         "favoriteCount": "0",
         "commentCount": "1"
       }
-    },
+    }
+  ],
+  "replays": [
     {
       "kind": "youtube#video",
-      "etag": "WwTV069lYhftum7pf-UJLZkmjNY",
-      "id": "9oAcC6Wu1Io",
+      "etag": "04vvZ2LkLr9eFvBuk_HWrZWXfX4",
+      "id": "-GPEAV08I6g",
       "snippet": {
-        "publishedAt": "2026-11-30T07:01:37Z",
+        "publishedAt": "2026-12-18T07:14:40Z",
         "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
-        "description": "sorry my fat head's in the way",
+        "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/default.jpg",
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/sddefault.jpg",
             "width": 640,
             "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/9oAcC6Wu1Io/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
           }
         },
         "channelTitle": "BonakVT",
         "tags": [
           "vtuber",
-          "leagueoflegends",
-          "twitch"
+          "fnaf",
+          "fivenightsatfreddys2"
         ],
         "categoryId": "20",
         "liveBroadcastContent": "none",
         "defaultLanguage": "en",
         "localized": {
-          "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
-          "description": "sorry my fat head's in the way"
-        }
+          "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
+        },
+        "defaultAudioLanguage": "und"
       },
       "contentDetails": {
-        "duration": "PT21S",
+        "duration": "PT3H14M35S",
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
@@ -495,14 +567,16 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "604",
-        "likeCount": "2",
+        "viewCount": "22",
+        "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-18T03:33:00Z",
+        "actualEndTime": "2026-12-18T06:47:34Z"
       }
-    }
-  ],
-  "replays": [
+    },
     {
       "kind": "youtube#video",
       "etag": "m1sXHOHsi6ANe8JCsx56zUpR3dM",
@@ -867,84 +941,28 @@
         "actualStartTime": "2026-11-15T01:20:04Z",
         "actualEndTime": "2026-11-15T03:39:44Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "hXx-A3b78pruX-y2h5GQ0Dz0hFY",
-      "id": "YDibgw7mSKI",
-      "snippet": {
-        "publishedAt": "2026-11-09T22:50:33Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "why do I both love and hate this game #vtuber #leagueoflegends",
-        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/YDibgw7mSKI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/YDibgw7mSKI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/YDibgw7mSKI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/YDibgw7mSKI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "why do I both love and hate this game #vtuber #leagueoflegends",
-          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT1H47M2S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "6",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-09T08:46:00Z",
-        "actualEndTime": "2026-11-09T10:33:03Z"
-      }
     }
   ],
   "live": null,
   "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "-GPEAV08I6g",
+      "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+      "label": "YouTube",
+      "publishedAt": "2026-12-18T07:14:40Z",
+      "startedAt": "2026-12-18T03:33:00Z",
+      "endedAt": "2026-12-18T06:47:34Z",
+      "scheduledAt": null,
+      "duration": "PT3H14M35S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-GPEAV08I6g",
+      "views": "22",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "6N54kTX6guE",
       "title": "Darius do be like that ig #vtuber #leagueoflegends #fyp",
@@ -1029,26 +1047,26 @@
       "views": "1204",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "9oAcC6Wu1Io",
-      "title": "Am I being mind con- yea nevermind  #vtuber #leagueoflegends #shorts #fyp",
-      "label": "YouTube",
-      "publishedAt": "2026-11-30T07:01:37Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT21S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/9oAcC6Wu1Io/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=9oAcC6Wu1Io",
-      "views": "604",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
+    {
+      "id": "-GPEAV08I6g",
+      "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+      "label": "Livestream",
+      "publishedAt": "2026-12-18T07:14:40Z",
+      "startedAt": "2026-12-18T03:33:00Z",
+      "endedAt": "2026-12-18T06:47:34Z",
+      "scheduledAt": null,
+      "duration": "PT3H14M35S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-GPEAV08I6g",
+      "views": "22",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "s8RxIuDe0KA",
       "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
@@ -1131,29 +1149,29 @@
       "thumbnail": "https://i.ytimg.com/vi/xd36eXXJqu0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xd36eXXJqu0",
       "views": "22",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "YDibgw7mSKI",
-      "title": "why do I both love and hate this game #vtuber #leagueoflegends",
-      "label": "Livestream",
-      "publishedAt": "2026-11-09T22:50:33Z",
-      "startedAt": "2026-11-09T08:46:00Z",
-      "endedAt": "2026-11-09T10:33:03Z",
-      "scheduledAt": null,
-      "duration": "PT1H47M2S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/YDibgw7mSKI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YDibgw7mSKI",
-      "views": "6",
       "live": false,
       "wasLive": true
     }
   ],
   "latestReplays": [
     {
+      "id": "-GPEAV08I6g",
+      "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+      "label": "Replay",
+      "publishedAt": "2026-12-18T07:14:40Z",
+      "startedAt": "2026-12-18T03:33:00Z",
+      "endedAt": "2026-12-18T06:47:34Z",
+      "scheduledAt": null,
+      "duration": "PT3H14M35S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-GPEAV08I6g",
+      "views": "22",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "s8RxIuDe0KA",
       "title": "what's the best kind of yordle? A dead one - torturing myself with ranked #vtuber  #leagueoflegends",
       "label": "Replay",
@@ -1235,23 +1253,6 @@
       "thumbnail": "https://i.ytimg.com/vi/xd36eXXJqu0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xd36eXXJqu0",
       "views": "22",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "YDibgw7mSKI",
-      "title": "why do I both love and hate this game #vtuber #leagueoflegends",
-      "label": "Replay",
-      "publishedAt": "2026-11-09T22:50:33Z",
-      "startedAt": "2026-11-09T08:46:00Z",
-      "endedAt": "2026-11-09T10:33:03Z",
-      "scheduledAt": null,
-      "duration": "PT1H47M2S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/YDibgw7mSKI/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=YDibgw7mSKI",
-      "views": "6",
       "live": false,
       "wasLive": true
     }
@@ -1259,8 +1260,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-18T02:45:09.287Z",
-    "expiresAt": "2026-12-18T03:30:09.287Z",
+    "checkedAt": "2026-12-18T08:51:25.783Z",
+    "expiresAt": "2026-12-18T09:36:25.783Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1269,6 +1270,80 @@
   "scannedUploadCount": 100,
   "scanNote": "Only recent public uploads are scanned; some past/live broadcasts may not be indexed.",
   "catalog": [
+    {
+      "kind": "youtube#video",
+      "etag": "04vvZ2LkLr9eFvBuk_HWrZWXfX4",
+      "id": "-GPEAV08I6g",
+      "snippet": {
+        "publishedAt": "2026-12-18T07:14:40Z",
+        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
+        "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+        "description": "Twitch stream here https://www.twitch.tv/bonakvt",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-GPEAV08I6g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "BonakVT",
+        "tags": [
+          "vtuber",
+          "fnaf",
+          "fivenightsatfreddys2"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "trying to claw my way out of the low elo slums #vtuber  #leagueoflegends",
+          "description": "Twitch stream here https://www.twitch.tv/bonakvt"
+        },
+        "defaultAudioLanguage": "und"
+      },
+      "contentDetails": {
+        "duration": "PT3H14M35S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "22",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-18T03:33:00Z",
+        "actualEndTime": "2026-12-18T06:47:34Z"
+      }
+    },
     {
       "kind": "youtube#video",
       "etag": "MdTT3G2YrB1Fi2JVeZjCRIb06rc",
@@ -8517,79 +8592,6 @@
         "actualStartTime": "2026-07-14T09:23:07Z",
         "actualEndTime": "2026-07-14T09:25:11Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "0VbDrmGVh3DYIc9uZ7NmvzdPLA4",
-      "id": "_vAYFvNra60",
-      "snippet": {
-        "publishedAt": "2026-07-14T17:55:43Z",
-        "channelId": "UCKE1MnwHQBM8i7Or5K_zcmA",
-        "title": "praying I don't get paraplegics on my team(and to not be the paraplegic) #vtuber #leagueoflegends",
-        "description": "fox plays league",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/_vAYFvNra60/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/_vAYFvNra60/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/_vAYFvNra60/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/_vAYFvNra60/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "BonakVT",
-        "tags": [
-          "vtuber",
-          "fnaf",
-          "fivenightsatfreddys2"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "praying I don't get paraplegics on my team(and to not be the paraplegic) #vtuber #leagueoflegends",
-          "description": "fox plays league"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT1H18M27S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "1",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-07-14T03:56:14Z",
-        "actualEndTime": "2026-07-14T05:14:42Z"
-      }
     }
   ],
   "playlists": [],
@@ -8598,21 +8600,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T02:45:09.287Z"
+      "updatedAt": "2026-12-18T08:51:25.783Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T02:45:09.287Z"
+      "updatedAt": "2026-12-18T08:51:25.783Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-18T02:45:09.287Z"
+      "updatedAt": "2026-12-18T08:51:25.783Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-18T02:45:09.287Z",
-    "evaluatedAt": "2026-12-18T02:45:10.644Z"
+    "observedAt": "2026-12-18T08:51:25.783Z",
+    "evaluatedAt": "2026-12-18T08:51:26.710Z"
   }
 }

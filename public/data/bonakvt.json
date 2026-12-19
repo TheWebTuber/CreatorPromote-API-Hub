@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-19T02:41:21.820Z",
+  "updatedAt": "2026-12-19T08:37:43.022Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "fIaPu-kTAypc1ZAM2pZphLsP0ks",
+    "etag": "KJdKvJK1S2KXbqq41sPt3ilwjpE",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "71741",
+      "viewCount": "72603",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
       "videoCount": "217"
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "os1ebWzy2CGaOSfAYP4ug2WOUUA",
+      "etag": "Az8O-A_kNpqsjNL7zdZHss46Is8",
       "id": "PA_OG_X_pOE",
       "snippet": {
         "publishedAt": "2026-12-18T14:15:46Z",
@@ -131,15 +131,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "312",
-        "likeCount": "2",
+        "viewCount": "412",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "lRg_Tzv90pxCDT0sfaxWhflrZ8A",
+      "etag": "chKMXewwo_6cNHOE01bMgmI42MY",
       "id": "Cu2eG913pLI",
       "snippet": {
         "publishedAt": "2026-12-18T09:04:54Z",
@@ -206,7 +206,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "999",
+        "viewCount": "1106",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -965,7 +965,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/PA_OG_X_pOE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=PA_OG_X_pOE",
-      "views": "312",
+      "views": "412",
       "live": false,
       "wasLive": false
     },
@@ -982,7 +982,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/Cu2eG913pLI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Cu2eG913pLI",
-      "views": "999",
+      "views": "1106",
       "live": false,
       "wasLive": false
     },
@@ -1266,8 +1266,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-19T02:41:21.820Z",
-    "expiresAt": "2026-12-19T03:26:21.820Z",
+    "checkedAt": "2026-12-19T08:37:43.022Z",
+    "expiresAt": "2026-12-19T09:22:43.022Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1278,7 +1278,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "os1ebWzy2CGaOSfAYP4ug2WOUUA",
+      "etag": "Az8O-A_kNpqsjNL7zdZHss46Is8",
       "id": "PA_OG_X_pOE",
       "snippet": {
         "publishedAt": "2026-12-18T14:15:46Z",
@@ -1345,15 +1345,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "312",
-        "likeCount": "2",
+        "viewCount": "412",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "lRg_Tzv90pxCDT0sfaxWhflrZ8A",
+      "etag": "chKMXewwo_6cNHOE01bMgmI42MY",
       "id": "Cu2eG913pLI",
       "snippet": {
         "publishedAt": "2026-12-18T09:04:54Z",
@@ -1420,7 +1420,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "999",
+        "viewCount": "1106",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -8607,21 +8607,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T02:41:21.820Z"
+      "updatedAt": "2026-12-19T08:37:43.022Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T02:41:21.820Z"
+      "updatedAt": "2026-12-19T08:37:43.022Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T02:41:21.820Z"
+      "updatedAt": "2026-12-19T08:37:43.022Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-19T02:41:21.820Z",
-    "evaluatedAt": "2026-12-19T02:41:22.738Z"
+    "observedAt": "2026-12-19T08:37:43.022Z",
+    "evaluatedAt": "2026-12-19T08:37:43.839Z"
   }
 }

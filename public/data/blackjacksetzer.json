@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "blackjacksetzer",
   "label": "Blackjacksetzer",
-  "updatedAt": "2026-12-19T08:37:46.794Z",
+  "updatedAt": "2026-12-19T14:40:49.374Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1226,8 +1226,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-19T08:37:46.794Z",
-    "expiresAt": "2026-12-19T09:22:46.794Z",
+    "checkedAt": "2026-12-19T14:40:49.374Z",
+    "expiresAt": "2026-12-19T15:25:49.374Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -3348,21 +3348,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T08:37:46.794Z"
+      "updatedAt": "2026-12-19T14:40:49.374Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T08:37:46.794Z"
+      "updatedAt": "2026-12-19T14:40:49.374Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T08:37:46.794Z"
+      "updatedAt": "2026-12-19T14:40:49.374Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-19T08:37:46.794Z",
-    "evaluatedAt": "2026-12-19T08:37:47.195Z"
+    "observedAt": "2026-12-19T14:40:49.374Z",
+    "evaluatedAt": "2026-12-19T14:40:49.818Z"
   }
 }

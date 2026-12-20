@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "crystalsdreamdrops",
   "label": "Crystalsdreamdrops",
-  "updatedAt": "2026-12-20T06:18:43.976Z",
+  "updatedAt": "2026-12-20T12:53:21.238Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -140,7 +140,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "n6dTgO_yd8SjMJVd_KPMcZ4Adkk",
+      "etag": "HeZtmBKhBAWxAVz7B-oAG03rvOU",
       "id": "1MwEIePb6rY",
       "snippet": {
         "publishedAt": "2026-07-01T04:30:15Z",
@@ -187,7 +187,8 @@
         "localized": {
           "title": "Trying to reach the dungeons in Ale & tale Tavern With Sal",
           "description": ""
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H52M16S",
@@ -600,7 +601,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "n6dTgO_yd8SjMJVd_KPMcZ4Adkk",
+      "etag": "HeZtmBKhBAWxAVz7B-oAG03rvOU",
       "id": "1MwEIePb6rY",
       "snippet": {
         "publishedAt": "2026-07-01T04:30:15Z",
@@ -647,7 +648,8 @@
         "localized": {
           "title": "Trying to reach the dungeons in Ale & tale Tavern With Sal",
           "description": ""
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H52M16S",
@@ -1295,8 +1297,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-20T06:18:43.976Z",
-    "expiresAt": "2026-12-20T07:03:43.976Z",
+    "checkedAt": "2026-12-20T12:53:21.238Z",
+    "expiresAt": "2026-12-20T13:38:21.238Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1464,7 +1466,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "n6dTgO_yd8SjMJVd_KPMcZ4Adkk",
+      "etag": "HeZtmBKhBAWxAVz7B-oAG03rvOU",
       "id": "1MwEIePb6rY",
       "snippet": {
         "publishedAt": "2026-07-01T04:30:15Z",
@@ -1511,7 +1513,8 @@
         "localized": {
           "title": "Trying to reach the dungeons in Ale & tale Tavern With Sal",
           "description": ""
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT2H52M16S",
@@ -3211,21 +3214,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T06:18:43.976Z"
+      "updatedAt": "2026-12-20T12:53:21.238Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T06:18:43.976Z"
+      "updatedAt": "2026-12-20T12:53:21.238Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T06:18:43.976Z"
+      "updatedAt": "2026-12-20T12:53:21.238Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-20T06:18:43.976Z",
-    "evaluatedAt": "2026-12-20T06:18:44.352Z"
+    "observedAt": "2026-12-20T12:53:21.238Z",
+    "evaluatedAt": "2026-12-20T12:53:21.629Z"
   }
 }

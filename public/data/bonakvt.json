@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-20T20:46:58.995Z",
+  "updatedAt": "2026-12-20T23:56:34.508Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1262,8 +1262,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-20T20:46:58.995Z",
-    "expiresAt": "2026-12-20T21:31:58.995Z",
+    "checkedAt": "2026-12-20T23:56:34.508Z",
+    "expiresAt": "2026-12-21T00:41:34.508Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -4940,7 +4940,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "uYt1lugimKVGR5e8WtGWM-WZMlU",
+      "etag": "89-0_05xAN5ZYyYdAnGm_BrUPfE",
       "id": "LeJmuQyueAY",
       "snippet": {
         "publishedAt": "2026-09-20T06:22:41Z",
@@ -4981,8 +4981,7 @@
         "localized": {
           "title": "trying to learn mechanical ball girl cuz yasuo takes too many button presses #vtuber#leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT2H42M17S",
@@ -8601,21 +8600,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T20:46:58.995Z"
+      "updatedAt": "2026-12-20T23:56:34.508Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T20:46:58.995Z"
+      "updatedAt": "2026-12-20T23:56:34.508Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T20:46:58.995Z"
+      "updatedAt": "2026-12-20T23:56:34.508Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-20T20:46:58.995Z",
-    "evaluatedAt": "2026-12-20T20:46:59.856Z"
+    "observedAt": "2026-12-20T23:56:34.508Z",
+    "evaluatedAt": "2026-12-20T23:56:35.257Z"
   }
 }

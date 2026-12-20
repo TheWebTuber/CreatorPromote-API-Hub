@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-19T22:07:59.924Z",
+  "updatedAt": "2026-12-20T00:56:51.856Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -288,7 +288,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "OjxGWhOxZOQ_OXGM_1qea2ld21Q",
+      "etag": "nxZf2tSv0UDf1Fs9VYvMLocFusI",
       "id": "jcRvLNXcBX4",
       "snippet": {
         "publishedAt": "2026-12-15T16:12:17Z",
@@ -1266,8 +1266,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-19T22:07:59.924Z",
-    "expiresAt": "2026-12-19T22:52:59.924Z",
+    "checkedAt": "2026-12-20T00:56:51.856Z",
+    "expiresAt": "2026-12-20T01:41:51.856Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1502,7 +1502,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "OjxGWhOxZOQ_OXGM_1qea2ld21Q",
+      "etag": "nxZf2tSv0UDf1Fs9VYvMLocFusI",
       "id": "jcRvLNXcBX4",
       "snippet": {
         "publishedAt": "2026-12-15T16:12:17Z",
@@ -2233,7 +2233,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YLKI7qxE7MUsdYO-C1cvqRBmjXg",
+      "etag": "57TolnWepBJkSjV1pERDSWO-h94",
       "id": "iwXIeP9x8WM",
       "snippet": {
         "publishedAt": "2026-11-17T14:47:56Z",
@@ -8608,21 +8608,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T22:07:59.924Z"
+      "updatedAt": "2026-12-20T00:56:51.856Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T22:07:59.924Z"
+      "updatedAt": "2026-12-20T00:56:51.856Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T22:07:59.924Z"
+      "updatedAt": "2026-12-20T00:56:51.856Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-19T22:07:59.924Z",
-    "evaluatedAt": "2026-12-19T22:08:00.758Z"
+    "observedAt": "2026-12-20T00:56:51.856Z",
+    "evaluatedAt": "2026-12-20T00:56:52.509Z"
   }
 }

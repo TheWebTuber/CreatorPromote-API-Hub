@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-19T22:07:55.475Z",
+  "updatedAt": "2026-12-20T00:56:47.778Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1232,8 +1232,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-19T22:07:55.475Z",
-    "expiresAt": "2026-12-19T22:52:55.475Z",
+    "checkedAt": "2026-12-20T00:56:47.778Z",
+    "expiresAt": "2026-12-20T01:41:47.778Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1670,7 +1670,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "js4x1oXR4BkeQ6Lf-EWank4n3YE",
+      "etag": "egvg6nY838tBL_9TlR9vAtWeKHw",
       "id": "j4Ylw06HG5Y",
       "snippet": {
         "publishedAt": "2026-12-15T05:48:41Z",
@@ -1729,7 +1729,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "537",
+        "viewCount": "538",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1742,7 +1742,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "P_RCFTU3sN2FASlhrXj36knt1Tc",
+      "etag": "zlN0VhuiEh60GlmRabc-C66a-b0",
       "id": "O6VLh3fYfqE",
       "snippet": {
         "publishedAt": "2026-12-15T05:41:59Z",
@@ -1801,7 +1801,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "65",
+        "viewCount": "67",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3812,7 +3812,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BFN63ja_P1foOClzsBAUO4W0_vw",
+      "etag": "kO5eERlHjv0-KSPvG3oXQLa8oKo",
       "id": "gEJPdoETSMs",
       "snippet": {
         "publishedAt": "2026-11-26T18:28:56Z",
@@ -4655,7 +4655,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "N2fmq3hIzUB6uLalr8FwoZKvLfE",
+      "etag": "SqqCw5lknqOobACZ_vS3qzviW8I",
       "id": "jmu-EysDFP8",
       "snippet": {
         "publishedAt": "2026-11-18T06:21:26Z",
@@ -34693,7 +34693,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TLnWGKZx4vTv9EToLQdG4JmQ8zw",
+      "etag": "NC5vAPG00V7H_yS1xpZ4pQKC9Fs",
       "id": "v7HwO50UKMc",
       "snippet": {
         "publishedAt": "2025-06-14T05:20:39Z",
@@ -34781,7 +34781,8 @@
         "localized": {
           "title": "Playing some Roblox",
           "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT4H7M58S",
@@ -37843,21 +37844,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T22:07:55.475Z"
+      "updatedAt": "2026-12-20T00:56:47.778Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T22:07:55.475Z"
+      "updatedAt": "2026-12-20T00:56:47.778Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-19T22:07:55.475Z"
+      "updatedAt": "2026-12-20T00:56:47.778Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-19T22:07:55.475Z",
-    "evaluatedAt": "2026-12-19T22:07:58.648Z"
+    "observedAt": "2026-12-20T00:56:47.778Z",
+    "evaluatedAt": "2026-12-20T00:56:50.699Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-20T12:53:07.760Z",
+  "updatedAt": "2026-12-20T17:45:21.052Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "03nMCfLoIeP_lk2wb0UYUMfQ3fc",
+    "etag": "napEJ5FzJ9akVhb8w43SyaoibIw",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,7 +42,7 @@
       }
     },
     "statistics": {
-      "viewCount": "1237967",
+      "viewCount": "1238293",
       "subscriberCount": "750",
       "hiddenSubscriberCount": false,
       "videoCount": "3142"
@@ -61,7 +61,100 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "lhj8p6eiRQZOeca5B9HrLdEA7L0",
+      "etag": "UXsvFn8ONH4O4x1cKU8wlehEQTg",
+      "id": "wJIk1uvm0h0",
+      "snippet": {
+        "publishedAt": "2026-12-20T17:20:33Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/default.jpg?v=6b280e83",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg?v=6b280e83",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/hqdefault.jpg?v=6b280e83",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/sddefault.jpg?v=6b280e83",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/maxresdefault.jpg?v=6b280e83",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#ENTERTAINMENT",
+          "#FC",
+          "#FC27",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#MANAGERCAREER",
+          "#PS5Live",
+          "#SOCCER",
+          "#ULTIMATETEAM",
+          "EA SPORTS FC 27",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "live",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "P0D",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "5",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-20T17:20:45Z",
+        "scheduledStartTime": "2026-12-20T17:20:32Z",
+        "scheduledEndTime": "2026-12-20T18:02:39Z",
+        "concurrentViewers": "4",
+        "activeLiveChatId": "Cg0KC3dKSWsxdXZtMGgwKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILd0pJazF1dm0waDA"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "A_NoOm4Y-VuBxVTDAFrOSD_8GO0",
       "id": "3ie5Ms-ROuI",
       "snippet": {
         "publishedAt": "2026-12-20T09:58:41Z",
@@ -123,7 +216,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "595",
+        "viewCount": "859",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -131,7 +224,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Engh4y_5iazlXmPFbDjNn-FQNb8",
+      "etag": "fy7appD_ly7oq6-E2WpOuhaf3_c",
       "id": "Xz_T-hHii0s",
       "snippet": {
         "publishedAt": "2026-12-20T09:56:48Z",
@@ -193,7 +286,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "36",
+        "viewCount": "38",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -289,7 +382,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IagB37YgLpJaZG70A4p9-DsNZj4",
+      "etag": "5aHpiwZIDAOdjMjddfV0OL8gfVc",
       "id": "QpMvf6tpig4",
       "snippet": {
         "publishedAt": "2026-12-19T09:57:22Z",
@@ -351,7 +444,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "393",
+        "viewCount": "433",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -359,7 +452,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "tSEI-KciBo_tKYShyHmahy-EhvE",
+      "etag": "FWgsKUC-evEvFGaXpYuP4DN4Yzg",
       "id": "uAIstPrDFAw",
       "snippet": {
         "publishedAt": "2026-12-19T09:47:37Z",
@@ -421,7 +514,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "49",
+        "viewCount": "46",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -518,7 +611,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "tLWcOTaetaOpmt4HViJ34b0w2Cg",
+      "etag": "Vo1-z2wYZBod6Mbk1g1l2m9bko0",
       "id": "I36NcdwDK4E",
       "snippet": {
         "publishedAt": "2026-12-18T09:00:26Z",
@@ -579,7 +672,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "14",
+        "viewCount": "15",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -587,7 +680,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "U1G4s6dT0-tysdNdaLTcrXtrqhI",
+      "etag": "dT0iAlz6mUfV4hyDc81Qkx9Q4QM",
       "id": "cPhViY0wn3Y",
       "snippet": {
         "publishedAt": "2026-12-18T08:49:10Z",
@@ -649,7 +742,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "910",
+        "viewCount": "992",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -657,7 +750,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "CgQR8Z3urK9CmbxrP0BqFqxsr9k",
+      "etag": "1MtrEmY6VXMICAqwAq06yV5IrMU",
       "id": "QVH7WXUiMI0",
       "snippet": {
         "publishedAt": "2026-12-18T08:47:37Z",
@@ -719,7 +812,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "289",
+        "viewCount": "298",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -727,7 +820,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QRDSkmzB7NjbCzzmqvgH-zGRpm4",
+      "etag": "N10dOtea9iMpYrmU1JrdqUv_KiQ",
       "id": "y0U1qH0BfvM",
       "snippet": {
         "publishedAt": "2026-12-17T22:05:43Z",
@@ -803,7 +896,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "55",
+        "viewCount": "56",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1024,7 +1117,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lyN18NNbCqvFaCNcaDmqfNdtTDo",
+      "etag": "HWDIRgZF3yvGfKqdip1OzdSsvMg",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -1102,7 +1195,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "54",
+        "viewCount": "55",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2416,7 +2509,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jZPbiJYPD2Qhqq-5RbdWv0MDV1o",
+      "etag": "vONsrDe0np7Rs7TqwnAydGE4bpk",
       "id": "XA5Zh4WjLxs",
       "snippet": {
         "publishedAt": "2026-12-11T10:28:22Z",
@@ -2477,7 +2570,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "55",
+        "viewCount": "57",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -4514,96 +4607,6 @@
         "favoriteCount": "0",
         "commentCount": "5"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "VmQY-dHNZEio4Qc6xEejVut6zcU",
-      "id": "wag9-qZWdOs",
-      "snippet": {
-        "publishedAt": "2026-12-03T22:54:27Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SOME CHALLENGES TAKE AGES!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/wag9-qZWdOs/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "SOME CHALLENGES TAKE AGES!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT2H39S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "73",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-03T20:10:54Z",
-        "actualEndTime": "2026-12-03T22:11:30Z",
-        "scheduledStartTime": "2026-12-03T20:10:41Z",
-        "scheduledEndTime": "2026-12-03T22:32:49Z"
-      }
     }
   ],
   "replays": [
@@ -4786,7 +4789,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QRDSkmzB7NjbCzzmqvgH-zGRpm4",
+      "etag": "N10dOtea9iMpYrmU1JrdqUv_KiQ",
       "id": "y0U1qH0BfvM",
       "snippet": {
         "publishedAt": "2026-12-17T22:05:43Z",
@@ -4862,7 +4865,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "55",
+        "viewCount": "56",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4968,7 +4971,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lyN18NNbCqvFaCNcaDmqfNdtTDo",
+      "etag": "HWDIRgZF3yvGfKqdip1OzdSsvMg",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -5046,7 +5049,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "54",
+        "viewCount": "55",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5148,9 +5151,118 @@
       }
     }
   ],
-  "live": null,
-  "liveChecked": false,
+  "live": {
+    "kind": "youtube#video",
+    "etag": "UXsvFn8ONH4O4x1cKU8wlehEQTg",
+    "id": "wJIk1uvm0h0",
+    "snippet": {
+      "publishedAt": "2026-12-20T17:20:33Z",
+      "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+      "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+      "description": "GOOD VIBES!!! :)",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/default.jpg?v=6b280e83",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg?v=6b280e83",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/hqdefault.jpg?v=6b280e83",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/sddefault.jpg?v=6b280e83",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/maxresdefault.jpg?v=6b280e83",
+          "width": 1280,
+          "height": 720
+        }
+      },
+      "channelTitle": "the docrot",
+      "tags": [
+        "#ENTERTAINMENT",
+        "#FC",
+        "#FC27",
+        "#FOOTBALL",
+        "#FORYOU",
+        "#FUNNY",
+        "#GAMING",
+        "#MANAGERCAREER",
+        "#PS5Live",
+        "#SOCCER",
+        "#ULTIMATETEAM",
+        "EA SPORTS FC 27",
+        "PlayStation 5",
+        "Sony Interactive Entertainment"
+      ],
+      "categoryId": "20",
+      "liveBroadcastContent": "live",
+      "defaultLanguage": "en-GB",
+      "localized": {
+        "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+        "description": "GOOD VIBES!!! :)"
+      },
+      "defaultAudioLanguage": "en-GB"
+    },
+    "contentDetails": {
+      "duration": "P0D",
+      "dimension": "2d",
+      "definition": "sd",
+      "caption": "false",
+      "licensedContent": false,
+      "contentRating": {},
+      "projection": "rectangular"
+    },
+    "status": {
+      "uploadStatus": "uploaded",
+      "privacyStatus": "public",
+      "license": "youtube",
+      "embeddable": true,
+      "publicStatsViewable": true,
+      "madeForKids": false
+    },
+    "statistics": {
+      "viewCount": "5",
+      "likeCount": "0",
+      "favoriteCount": "0",
+      "commentCount": "0"
+    },
+    "liveStreamingDetails": {
+      "actualStartTime": "2026-12-20T17:20:45Z",
+      "scheduledStartTime": "2026-12-20T17:20:32Z",
+      "scheduledEndTime": "2026-12-20T18:02:39Z",
+      "concurrentViewers": "4",
+      "activeLiveChatId": "Cg0KC3dKSWsxdXZtMGgwKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILd0pJazF1dm0waDA"
+    }
+  },
+  "liveChecked": true,
   "latestVideos": [
+    {
+      "id": "wJIk1uvm0h0",
+      "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+      "label": "YouTube",
+      "publishedAt": "2026-12-20T17:20:33Z",
+      "startedAt": "2026-12-20T17:20:45Z",
+      "endedAt": null,
+      "scheduledAt": "2026-12-20T17:20:32Z",
+      "duration": "P0D",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg?v=6b280e83",
+      "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
+      "views": "5",
+      "live": true,
+      "wasLive": true
+    },
     {
       "id": "3ie5Ms-ROuI",
       "title": "THE START OF A COMEBACK!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #fc",
@@ -5164,7 +5276,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/3ie5Ms-ROuI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3ie5Ms-ROuI",
-      "views": "595",
+      "views": "859",
       "live": false,
       "wasLive": false
     },
@@ -5181,7 +5293,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/Xz_T-hHii0s/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Xz_T-hHii0s",
-      "views": "36",
+      "views": "38",
       "live": false,
       "wasLive": false
     },
@@ -5215,7 +5327,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/QpMvf6tpig4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QpMvf6tpig4",
-      "views": "393",
+      "views": "433",
       "live": false,
       "wasLive": false
     },
@@ -5232,7 +5344,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/uAIstPrDFAw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=uAIstPrDFAw",
-      "views": "49",
+      "views": "46",
       "live": false,
       "wasLive": false
     },
@@ -5266,7 +5378,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/I36NcdwDK4E/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=I36NcdwDK4E",
-      "views": "14",
+      "views": "15",
       "live": false,
       "wasLive": false
     },
@@ -5283,7 +5395,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/cPhViY0wn3Y/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=cPhViY0wn3Y",
-      "views": "910",
+      "views": "992",
       "live": false,
       "wasLive": false
     },
@@ -5300,7 +5412,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/QVH7WXUiMI0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=QVH7WXUiMI0",
-      "views": "289",
+      "views": "298",
       "live": false,
       "wasLive": false
     },
@@ -5317,7 +5429,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "55",
+      "views": "56",
       "live": false,
       "wasLive": true
     },
@@ -5385,7 +5497,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "54",
+      "views": "55",
       "live": false,
       "wasLive": true
     },
@@ -5691,7 +5803,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/XA5Zh4WjLxs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=XA5Zh4WjLxs",
-      "views": "55",
+      "views": "57",
       "live": false,
       "wasLive": false
     },
@@ -6153,26 +6265,26 @@
       "views": "40",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "wag9-qZWdOs",
-      "title": "SOME CHALLENGES TAKE AGES!?! | Dead By Daylight",
-      "label": "YouTube",
-      "publishedAt": "2026-12-03T22:54:27Z",
-      "startedAt": "2026-12-03T20:10:54Z",
-      "endedAt": "2026-12-03T22:11:30Z",
-      "scheduledAt": "2026-12-03T20:10:41Z",
-      "duration": "PT2H39S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/wag9-qZWdOs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wag9-qZWdOs",
-      "views": "73",
-      "live": false,
-      "wasLive": true
     }
   ],
   "latestLivestreams": [
+    {
+      "id": "wJIk1uvm0h0",
+      "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+      "label": "Livestream",
+      "publishedAt": "2026-12-20T17:20:33Z",
+      "startedAt": "2026-12-20T17:20:45Z",
+      "endedAt": null,
+      "scheduledAt": "2026-12-20T17:20:32Z",
+      "duration": "P0D",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg?v=6b280e83",
+      "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
+      "views": "5",
+      "live": true,
+      "wasLive": true
+    },
     {
       "id": "z8DuSsDqOTg",
       "title": "TRYING TO PLAY AGAIN!?! | Marvel Rivals",
@@ -6220,7 +6332,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "55",
+      "views": "56",
       "live": false,
       "wasLive": true
     },
@@ -6254,24 +6366,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "54",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "BGJlqKcWy1A",
-      "title": "I NEED TO GET SZCZESNY!?! | eFootball",
-      "label": "Livestream",
-      "publishedAt": "2026-12-15T22:49:40Z",
-      "startedAt": "2026-12-15T19:04:16Z",
-      "endedAt": "2026-12-15T21:57:25Z",
-      "scheduledAt": "2026-12-15T19:04:01Z",
-      "duration": "PT2H53M10S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "157",
+      "views": "55",
       "live": false,
       "wasLive": true
     }
@@ -6324,7 +6419,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "55",
+      "views": "56",
       "live": false,
       "wasLive": true
     },
@@ -6358,7 +6453,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7fGqgkcBx08/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7fGqgkcBx08",
-      "views": "54",
+      "views": "55",
       "live": false,
       "wasLive": true
     },
@@ -6381,10 +6476,26 @@
     }
   ],
   "liveStatus": {
-    "status": "unknown",
-    "video": null,
-    "checkedAt": "2026-12-20T12:53:07.760Z",
-    "expiresAt": "2026-12-20T13:38:07.760Z",
+    "status": "live",
+    "video": {
+      "id": "wJIk1uvm0h0",
+      "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+      "label": "Live now",
+      "publishedAt": "2026-12-20T17:20:33Z",
+      "startedAt": "2026-12-20T17:20:45Z",
+      "endedAt": null,
+      "scheduledAt": "2026-12-20T17:20:32Z",
+      "duration": "P0D",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg?v=6b280e83",
+      "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
+      "views": "5",
+      "live": true,
+      "wasLive": true
+    },
+    "checkedAt": "2026-12-20T17:45:21.052Z",
+    "expiresAt": "2026-12-20T18:30:21.052Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6395,7 +6506,100 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "lhj8p6eiRQZOeca5B9HrLdEA7L0",
+      "etag": "UXsvFn8ONH4O4x1cKU8wlehEQTg",
+      "id": "wJIk1uvm0h0",
+      "snippet": {
+        "publishedAt": "2026-12-20T17:20:33Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/default.jpg?v=6b280e83",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg?v=6b280e83",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/hqdefault.jpg?v=6b280e83",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/sddefault.jpg?v=6b280e83",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wJIk1uvm0h0/maxresdefault.jpg?v=6b280e83",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#ENTERTAINMENT",
+          "#FC",
+          "#FC27",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#MANAGERCAREER",
+          "#PS5Live",
+          "#SOCCER",
+          "#ULTIMATETEAM",
+          "EA SPORTS FC 27",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "live",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "WHAT SHOULD I DO ON FC27!?! | FC27",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "P0D",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "5",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-20T17:20:45Z",
+        "scheduledStartTime": "2026-12-20T17:20:32Z",
+        "scheduledEndTime": "2026-12-20T18:02:39Z",
+        "concurrentViewers": "4",
+        "activeLiveChatId": "Cg0KC3dKSWsxdXZtMGgwKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILd0pJazF1dm0waDA"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "A_NoOm4Y-VuBxVTDAFrOSD_8GO0",
       "id": "3ie5Ms-ROuI",
       "snippet": {
         "publishedAt": "2026-12-20T09:58:41Z",
@@ -6457,7 +6661,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "595",
+        "viewCount": "859",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6465,7 +6669,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Engh4y_5iazlXmPFbDjNn-FQNb8",
+      "etag": "fy7appD_ly7oq6-E2WpOuhaf3_c",
       "id": "Xz_T-hHii0s",
       "snippet": {
         "publishedAt": "2026-12-20T09:56:48Z",
@@ -6527,7 +6731,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "36",
+        "viewCount": "38",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6623,7 +6827,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IagB37YgLpJaZG70A4p9-DsNZj4",
+      "etag": "5aHpiwZIDAOdjMjddfV0OL8gfVc",
       "id": "QpMvf6tpig4",
       "snippet": {
         "publishedAt": "2026-12-19T09:57:22Z",
@@ -6685,7 +6889,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "393",
+        "viewCount": "433",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6693,7 +6897,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "tSEI-KciBo_tKYShyHmahy-EhvE",
+      "etag": "FWgsKUC-evEvFGaXpYuP4DN4Yzg",
       "id": "uAIstPrDFAw",
       "snippet": {
         "publishedAt": "2026-12-19T09:47:37Z",
@@ -6755,7 +6959,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "49",
+        "viewCount": "46",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6852,7 +7056,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "tLWcOTaetaOpmt4HViJ34b0w2Cg",
+      "etag": "Vo1-z2wYZBod6Mbk1g1l2m9bko0",
       "id": "I36NcdwDK4E",
       "snippet": {
         "publishedAt": "2026-12-18T09:00:26Z",
@@ -6913,7 +7117,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "14",
+        "viewCount": "15",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6921,7 +7125,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "U1G4s6dT0-tysdNdaLTcrXtrqhI",
+      "etag": "dT0iAlz6mUfV4hyDc81Qkx9Q4QM",
       "id": "cPhViY0wn3Y",
       "snippet": {
         "publishedAt": "2026-12-18T08:49:10Z",
@@ -6983,7 +7187,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "910",
+        "viewCount": "992",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6991,7 +7195,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "CgQR8Z3urK9CmbxrP0BqFqxsr9k",
+      "etag": "1MtrEmY6VXMICAqwAq06yV5IrMU",
       "id": "QVH7WXUiMI0",
       "snippet": {
         "publishedAt": "2026-12-18T08:47:37Z",
@@ -7053,7 +7257,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "289",
+        "viewCount": "298",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7061,7 +7265,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QRDSkmzB7NjbCzzmqvgH-zGRpm4",
+      "etag": "N10dOtea9iMpYrmU1JrdqUv_KiQ",
       "id": "y0U1qH0BfvM",
       "snippet": {
         "publishedAt": "2026-12-17T22:05:43Z",
@@ -7137,7 +7341,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "55",
+        "viewCount": "56",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7358,7 +7562,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lyN18NNbCqvFaCNcaDmqfNdtTDo",
+      "etag": "HWDIRgZF3yvGfKqdip1OzdSsvMg",
       "id": "7fGqgkcBx08",
       "snippet": {
         "publishedAt": "2026-12-17T08:17:28Z",
@@ -7436,7 +7640,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "54",
+        "viewCount": "55",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8750,7 +8954,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jZPbiJYPD2Qhqq-5RbdWv0MDV1o",
+      "etag": "vONsrDe0np7Rs7TqwnAydGE4bpk",
       "id": "XA5Zh4WjLxs",
       "snippet": {
         "publishedAt": "2026-12-11T10:28:22Z",
@@ -8811,7 +9015,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "55",
+        "viewCount": "57",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -14249,7 +14453,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "o_t0qWMlEyTmSGxX1TSAeu8WJK4",
+      "etag": "b-F6Zt-FWxFGjq6NLHX1a8t3mow",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -14310,7 +14514,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "184",
+        "viewCount": "185",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -17642,75 +17846,6 @@
         "favoriteCount": "0",
         "commentCount": "2"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "bxPrtRzlCroOuZNe2A8YK3TLe_o",
-      "id": "qBY6gHH016I",
-      "snippet": {
-        "publishedAt": "2026-11-08T10:08:38Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "THE POOR WRAITH!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
-        "description": "It was nice to do well!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/qBY6gHH016I/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/qBY6gHH016I/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/qBY6gHH016I/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/qBY6gHH016I/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/qBY6gHH016I/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "THE POOR WRAITH!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
-          "description": "It was nice to do well!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT1M",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "56",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -17719,21 +17854,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T12:53:07.760Z"
+      "updatedAt": "2026-12-20T17:45:21.052Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T12:53:07.760Z"
+      "updatedAt": "2026-12-20T17:45:21.052Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T12:53:07.760Z"
+      "updatedAt": "2026-12-20T17:45:21.052Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-20T12:53:07.760Z",
-    "evaluatedAt": "2026-12-20T12:53:09.945Z"
+    "observedAt": "2026-12-20T17:45:21.052Z",
+    "evaluatedAt": "2026-12-20T17:45:22.691Z"
   }
 }

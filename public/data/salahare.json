@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-20T23:56:39.987Z",
+  "updatedAt": "2026-12-21T05:39:34.937Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-20T23:56:39.987Z",
-    "expiresAt": "2026-12-21T00:41:39.987Z",
+    "checkedAt": "2026-12-21T05:39:34.937Z",
+    "expiresAt": "2026-12-21T06:24:34.937Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6438,21 +6438,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T23:56:39.987Z"
+      "updatedAt": "2026-12-21T05:39:34.937Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T23:56:39.987Z"
+      "updatedAt": "2026-12-21T05:39:34.937Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T23:56:39.987Z"
+      "updatedAt": "2026-12-21T05:39:34.937Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-20T23:56:39.987Z",
-    "evaluatedAt": "2026-12-20T23:56:40.556Z"
+    "observedAt": "2026-12-21T05:39:34.937Z",
+    "evaluatedAt": "2026-12-21T05:39:35.685Z"
   }
 }

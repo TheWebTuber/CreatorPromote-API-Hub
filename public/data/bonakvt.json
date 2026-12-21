@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-20T23:56:34.508Z",
+  "updatedAt": "2026-12-21T05:39:29.950Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "DqyYWd3aO014X2niIri5OVLnhc4",
+    "etag": "UL60KiCGug6EubhliyL9ghzt2dY",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "73482",
+      "viewCount": "73504",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
       "videoCount": "217"
@@ -727,7 +727,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Ajg68NBJj4bfnHBoo8WxWWYHCVg",
+      "etag": "Cw5bmjMX1UdRtbT6Sn9t1w0gF8M",
       "id": "MY-5TLy6y38",
       "snippet": {
         "publishedAt": "2026-11-28T17:36:41Z",
@@ -1262,8 +1262,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-20T23:56:34.508Z",
-    "expiresAt": "2026-12-21T00:41:34.508Z",
+    "checkedAt": "2026-12-21T05:39:29.950Z",
+    "expiresAt": "2026-12-21T06:24:29.950Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1932,7 +1932,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Ajg68NBJj4bfnHBoo8WxWWYHCVg",
+      "etag": "Cw5bmjMX1UdRtbT6Sn9t1w0gF8M",
       "id": "MY-5TLy6y38",
       "snippet": {
         "publishedAt": "2026-11-28T17:36:41Z",
@@ -2079,7 +2079,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "n-8Vp7iZ20NdWbm4noiOFG2JDaM",
+      "etag": "p_raWKFDsHNeuGQL7tA3wvNL49k",
       "id": "P8cpT20NmI8",
       "snippet": {
         "publishedAt": "2026-11-18T13:35:19Z",
@@ -8600,21 +8600,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T23:56:34.508Z"
+      "updatedAt": "2026-12-21T05:39:29.950Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T23:56:34.508Z"
+      "updatedAt": "2026-12-21T05:39:29.950Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-20T23:56:34.508Z"
+      "updatedAt": "2026-12-21T05:39:29.950Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-20T23:56:34.508Z",
-    "evaluatedAt": "2026-12-20T23:56:35.257Z"
+    "observedAt": "2026-12-21T05:39:29.950Z",
+    "evaluatedAt": "2026-12-21T05:39:30.783Z"
   }
 }

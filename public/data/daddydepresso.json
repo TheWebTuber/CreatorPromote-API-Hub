@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "daddydepresso",
   "label": "Daddy Depresso",
-  "updatedAt": "2026-12-21T21:51:26.603Z",
+  "updatedAt": "2026-12-22T03:19:59.142Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -957,8 +957,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-21T21:51:26.603Z",
-    "expiresAt": "2026-12-21T22:36:26.603Z",
+    "checkedAt": "2026-12-22T03:19:59.142Z",
+    "expiresAt": "2026-12-22T04:04:59.142Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2477,7 +2477,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lWlxFg8DH_y-zDkCUrP380DLviI",
+      "etag": "WqSHtA-6g7kWP_4mk-l5CDHgs58",
       "id": "rgJ_ti9tQOk",
       "snippet": {
         "publishedAt": "2026-06-16T00:28:00Z",
@@ -2629,7 +2629,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "PyzwPjNWc3F6NW9ey1D9nqnv1Js",
+      "etag": "q73qiFfHgwQ_QrMrGekEaW7Kmfk",
       "id": "t3W-TwvURqE",
       "snippet": {
         "publishedAt": "2026-06-14T14:38:22Z",
@@ -2705,7 +2705,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "CQ0PqouSSfaDGZSHpUx1lWpha-I",
+      "etag": "MQ-fQu_Mcl59M88EGYXDlL3Pvvg",
       "id": "Kj2LoyTArUw",
       "snippet": {
         "publishedAt": "2026-06-13T18:31:45Z",
@@ -2933,7 +2933,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DCaVP13xMM3ubEkn0WqKj92zoWY",
+      "etag": "gu8ItWyNrFXuu6sfpeXk_tNNEow",
       "id": "-9qzpMQHZZM",
       "snippet": {
         "publishedAt": "2026-06-10T18:58:36Z",
@@ -3009,7 +3009,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FbwmeBgbiSXgjdAqKVnMVO-1gzc",
+      "etag": "wvQTtwTFCcD0avR14dvAHGspptk",
       "id": "BcfEs7S2iS8",
       "snippet": {
         "publishedAt": "2026-06-10T01:10:31Z",
@@ -3237,7 +3237,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4xZHk_CllZek-Oj4yAEctr0NH6U",
+      "etag": "zs26vTQuwgC7B7eAC0QmX3HrUok",
       "id": "ttXKi6q3i5k",
       "snippet": {
         "publishedAt": "2026-06-03T19:35:24Z",
@@ -4595,7 +4595,7 @@
   "collabSources": {
     "PLdqlxY9kSpe0": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z",
+      "updatedAt": "2026-12-22T03:19:59.142Z",
       "items": [
         {
           "id": "FRVmoksciRg",
@@ -4619,7 +4619,7 @@
     },
     "PL5420N1feOV-FDdE10HxclroHEqg-GqKD": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z",
+      "updatedAt": "2026-12-22T03:19:59.142Z",
       "items": [
         {
           "id": "Q7gZ-ubMTSA",
@@ -5525,7 +5525,7 @@
     },
     "PLQOAzzoGRT6s": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z",
+      "updatedAt": "2026-12-22T03:19:59.142Z",
       "items": [
         {
           "id": "TqJk7cQ72e0",
@@ -5804,33 +5804,33 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z"
+      "updatedAt": "2026-12-22T03:19:59.142Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z"
+      "updatedAt": "2026-12-22T03:19:59.142Z"
     },
     "collab:PLdqlxY9kSpe0": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z"
+      "updatedAt": "2026-12-22T03:19:59.142Z"
     },
     "collab:PL5420N1feOV-FDdE10HxclroHEqg-GqKD": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z"
+      "updatedAt": "2026-12-22T03:19:59.142Z"
     },
     "collab:PLQOAzzoGRT6s": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z"
+      "updatedAt": "2026-12-22T03:19:59.142Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:26.603Z"
+      "updatedAt": "2026-12-22T03:19:59.142Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-21T21:51:26.603Z",
-    "evaluatedAt": "2026-12-21T21:51:28.105Z"
+    "observedAt": "2026-12-22T03:19:59.142Z",
+    "evaluatedAt": "2026-12-22T03:20:00.604Z"
   }
 }

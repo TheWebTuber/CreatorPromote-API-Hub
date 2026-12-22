@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-21T21:51:21.488Z",
+  "updatedAt": "2026-12-22T03:19:53.314Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "74Q5JmPu6kEAE-ADt0Hi8FKEbb4",
+    "etag": "GbbiC5fvl14Tdbf34BtpZJdXCCQ",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -43,9 +43,9 @@
     },
     "statistics": {
       "viewCount": "1239465",
-      "subscriberCount": "751",
+      "subscriberCount": "752",
       "hiddenSubscriberCount": false,
-      "videoCount": "3147"
+      "videoCount": "3148"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,96 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "-hquxqBoSStpjz6ZHCb4R1htnkg",
+      "etag": "WEXhqKi0rmKBUnjIf4ukkRp_-PI",
+      "id": "pbteVjYmaSE",
+      "snippet": {
+        "publishedAt": "2026-12-21T22:08:15Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#EFOOTBALL",
+          "#ENTERTAINMENT",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#PS5Live",
+          "#SOCCER",
+          "PlayStation 5",
+          "Sony Interactive Entertainment",
+          "eFootball™"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT2H6M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "101",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-21T19:52:52Z",
+        "actualEndTime": "2026-12-21T21:58:54Z",
+        "scheduledStartTime": "2026-12-21T19:52:36Z",
+        "scheduledEndTime": "2026-12-21T22:14:44Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "FiFezt9meWEHSTtnqLrV2ITYg1Q",
       "id": "9ThAB7kMAaw",
       "snippet": {
         "publishedAt": "2026-12-21T20:27:52Z",
@@ -135,7 +224,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "28",
+        "viewCount": "43",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -149,97 +238,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pbmblqPpKdlvUKuiA3GQEEM1I48",
-      "id": "pbteVjYmaSE",
-      "snippet": {
-        "publishedAt": "2026-12-21T19:52:38Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/default.jpg?v=6b2983a7",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg?v=6b2983a7",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/hqdefault.jpg?v=6b2983a7",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/sddefault.jpg?v=6b2983a7",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/maxresdefault.jpg?v=6b2983a7",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#EFOOTBALL",
-          "#ENTERTAINMENT",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "PlayStation 5",
-          "Sony Interactive Entertainment",
-          "eFootball™"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "38",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-21T19:52:52Z",
-        "scheduledStartTime": "2026-12-21T19:52:36Z",
-        "scheduledEndTime": "2026-12-21T21:54:44Z",
-        "concurrentViewers": "4",
-        "activeLiveChatId": "Cg0KC3BidGVWalltYVNFKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILcGJ0ZVZqWW1hU0U"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "ghCtqOho5xsVWS_gk_Yq3clt3RA",
+      "etag": "fJi9UMXvsE9LcB9gbka2d1sl4RY",
       "id": "FvEEtlE8pj8",
       "snippet": {
         "publishedAt": "2026-12-21T09:55:31Z",
@@ -301,15 +300,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "460",
-        "likeCount": "3",
+        "viewCount": "533",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "0rOLs8SSgAMWClMLhjHCpW-CDIw",
+      "etag": "0uT0Xe33Rw0U9kziibUtBYC7r2M",
       "id": "ephcE-TWGY8",
       "snippet": {
         "publishedAt": "2026-12-21T09:51:24Z",
@@ -371,7 +370,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "18",
+        "viewCount": "20",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -379,7 +378,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "m3c8pXT17iM_SoJ0HFti2fGjcv0",
+      "etag": "2aljZTMlcobbtnP4fIXU2iJO5R8",
       "id": "wJIk1uvm0h0",
       "snippet": {
         "publishedAt": "2026-12-21T07:08:34Z",
@@ -457,7 +456,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "34",
+        "viewCount": "35",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -789,7 +788,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "f93n1Apje2wBk-xMaajjVo8rtvc",
+      "etag": "0pUGbQgT3eBQ8RHQsA9KX2m5raA",
       "id": "QpMvf6tpig4",
       "snippet": {
         "publishedAt": "2026-12-19T09:57:22Z",
@@ -830,8 +829,7 @@
         "localized": {
           "title": "I WAS NEVER SCARED!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
           "description": "Who did I trick?"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT32S",
@@ -859,7 +857,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "xtNfmkeUGDJOmrBNr8yIELi82oI",
+      "etag": "XjCaNLBhygNLJ9FUVCA6SmukYa8",
       "id": "uAIstPrDFAw",
       "snippet": {
         "publishedAt": "2026-12-19T09:47:37Z",
@@ -900,8 +898,7 @@
         "localized": {
           "title": "THAT'S A FREE HIT!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "It should have been!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT15S",
@@ -929,7 +926,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "RKcWsJJiRugXd2PySqQYy48K3js",
+      "etag": "JG0p9TZNJ6ksjT23VfPMYuRr_FU",
       "id": "dsvG-VKkzJs",
       "snippet": {
         "publishedAt": "2026-12-18T22:52:03Z",
@@ -1004,7 +1001,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "172",
+        "viewCount": "173",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1453,7 +1450,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ahkVpj1uB_iLrmCl-sCE1kB78Ro",
+      "etag": "eA3_7xCIdyzKc6G1WreVr-Gpz8k",
       "id": "BG6iiMl_580",
       "snippet": {
         "publishedAt": "2026-12-17T09:36:27Z",
@@ -4627,7 +4624,96 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "-hquxqBoSStpjz6ZHCb4R1htnkg",
+      "etag": "WEXhqKi0rmKBUnjIf4ukkRp_-PI",
+      "id": "pbteVjYmaSE",
+      "snippet": {
+        "publishedAt": "2026-12-21T22:08:15Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#EFOOTBALL",
+          "#ENTERTAINMENT",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#PS5Live",
+          "#SOCCER",
+          "PlayStation 5",
+          "Sony Interactive Entertainment",
+          "eFootball™"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT2H6M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "101",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-21T19:52:52Z",
+        "actualEndTime": "2026-12-21T21:58:54Z",
+        "scheduledStartTime": "2026-12-21T19:52:36Z",
+        "scheduledEndTime": "2026-12-21T22:14:44Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "FiFezt9meWEHSTtnqLrV2ITYg1Q",
       "id": "9ThAB7kMAaw",
       "snippet": {
         "publishedAt": "2026-12-21T20:27:52Z",
@@ -4701,7 +4787,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "28",
+        "viewCount": "43",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4805,7 +4891,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "m3c8pXT17iM_SoJ0HFti2fGjcv0",
+      "etag": "2aljZTMlcobbtnP4fIXU2iJO5R8",
       "id": "wJIk1uvm0h0",
       "snippet": {
         "publishedAt": "2026-12-21T07:08:34Z",
@@ -4883,7 +4969,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "34",
+        "viewCount": "35",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4985,7 +5071,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "RKcWsJJiRugXd2PySqQYy48K3js",
+      "etag": "JG0p9TZNJ6ksjT23VfPMYuRr_FU",
       "id": "dsvG-VKkzJs",
       "snippet": {
         "publishedAt": "2026-12-18T22:52:03Z",
@@ -5060,7 +5146,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "172",
+        "viewCount": "173",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5071,190 +5157,28 @@
         "scheduledStartTime": "2026-12-18T18:23:11Z",
         "scheduledEndTime": "2026-12-18T22:45:19Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "GukAbAQhL7JjDZA5w5sb883G0p0",
-      "id": "y0U1qH0BfvM",
-      "snippet": {
-        "publishedAt": "2026-12-17T22:05:43Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/y0U1qH0BfvM/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT2H4M20S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "65",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-17T19:50:25Z",
-        "actualEndTime": "2026-12-17T21:54:42Z",
-        "scheduledStartTime": "2026-12-17T19:50:09Z",
-        "scheduledEndTime": "2026-12-17T22:12:17Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "pbmblqPpKdlvUKuiA3GQEEM1I48",
-    "id": "pbteVjYmaSE",
-    "snippet": {
-      "publishedAt": "2026-12-21T19:52:38Z",
-      "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-      "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-      "description": "GOOD VIBES!!! :)",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/pbteVjYmaSE/default.jpg?v=6b2983a7",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg?v=6b2983a7",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/pbteVjYmaSE/hqdefault.jpg?v=6b2983a7",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/pbteVjYmaSE/sddefault.jpg?v=6b2983a7",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/pbteVjYmaSE/maxresdefault.jpg?v=6b2983a7",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "the docrot",
-      "tags": [
-        "#EFOOTBALL",
-        "#ENTERTAINMENT",
-        "#FOOTBALL",
-        "#FORYOU",
-        "#FUNNY",
-        "#GAMING",
-        "#PS5Live",
-        "#SOCCER",
-        "PlayStation 5",
-        "Sony Interactive Entertainment",
-        "eFootball™"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-GB",
-      "localized": {
-        "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-        "description": "GOOD VIBES!!! :)"
-      },
-      "defaultAudioLanguage": "en-GB"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "38",
-      "likeCount": "1",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-21T19:52:52Z",
-      "scheduledStartTime": "2026-12-21T19:52:36Z",
-      "scheduledEndTime": "2026-12-21T21:54:44Z",
-      "concurrentViewers": "4",
-      "activeLiveChatId": "Cg0KC3BidGVWalltYVNFKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILcGJ0ZVZqWW1hU0U"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "pbteVjYmaSE",
+      "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
+      "label": "YouTube",
+      "publishedAt": "2026-12-21T22:08:15Z",
+      "startedAt": "2026-12-21T19:52:52Z",
+      "endedAt": "2026-12-21T21:58:54Z",
+      "scheduledAt": "2026-12-21T19:52:36Z",
+      "duration": "PT2H6M4S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
+      "views": "101",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "9ThAB7kMAaw",
       "title": "A MINECRAFT CHRISTMAS SPECIAL!?! | Minecraft",
@@ -5268,25 +5192,8 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9ThAB7kMAaw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9ThAB7kMAaw",
-      "views": "28",
+      "views": "43",
       "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "pbteVjYmaSE",
-      "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-      "label": "YouTube",
-      "publishedAt": "2026-12-21T19:52:38Z",
-      "startedAt": "2026-12-21T19:52:52Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-21T19:52:36Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg?v=6b2983a7",
-      "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
-      "views": "38",
-      "live": true,
       "wasLive": true
     },
     {
@@ -5302,7 +5209,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/FvEEtlE8pj8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FvEEtlE8pj8",
-      "views": "460",
+      "views": "533",
       "live": false,
       "wasLive": false
     },
@@ -5319,7 +5226,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/ephcE-TWGY8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ephcE-TWGY8",
-      "views": "18",
+      "views": "20",
       "live": false,
       "wasLive": false
     },
@@ -5336,7 +5243,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
-      "views": "34",
+      "views": "35",
       "live": false,
       "wasLive": true
     },
@@ -5455,7 +5362,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dsvG-VKkzJs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dsvG-VKkzJs",
-      "views": "172",
+      "views": "173",
       "live": false,
       "wasLive": true
     },
@@ -6281,17 +6188,17 @@
       "id": "pbteVjYmaSE",
       "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
       "label": "Livestream",
-      "publishedAt": "2026-12-21T19:52:38Z",
+      "publishedAt": "2026-12-21T22:08:15Z",
       "startedAt": "2026-12-21T19:52:52Z",
-      "endedAt": null,
+      "endedAt": "2026-12-21T21:58:54Z",
       "scheduledAt": "2026-12-21T19:52:36Z",
-      "duration": "P0D",
+      "duration": "PT2H6M4S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg?v=6b2983a7",
+      "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
-      "views": "38",
-      "live": true,
+      "views": "101",
+      "live": false,
       "wasLive": true
     },
     {
@@ -6307,7 +6214,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9ThAB7kMAaw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9ThAB7kMAaw",
-      "views": "28",
+      "views": "43",
       "live": false,
       "wasLive": true
     },
@@ -6341,7 +6248,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
-      "views": "34",
+      "views": "35",
       "live": false,
       "wasLive": true
     },
@@ -6375,13 +6282,30 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dsvG-VKkzJs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dsvG-VKkzJs",
-      "views": "172",
+      "views": "173",
       "live": false,
       "wasLive": true
     }
   ],
   "latestReplays": [
     {
+      "id": "pbteVjYmaSE",
+      "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
+      "label": "Replay",
+      "publishedAt": "2026-12-21T22:08:15Z",
+      "startedAt": "2026-12-21T19:52:52Z",
+      "endedAt": "2026-12-21T21:58:54Z",
+      "scheduledAt": "2026-12-21T19:52:36Z",
+      "duration": "PT2H6M4S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
+      "views": "101",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "9ThAB7kMAaw",
       "title": "A MINECRAFT CHRISTMAS SPECIAL!?! | Minecraft",
       "label": "Replay",
@@ -6394,7 +6318,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9ThAB7kMAaw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9ThAB7kMAaw",
-      "views": "28",
+      "views": "43",
       "live": false,
       "wasLive": true
     },
@@ -6428,7 +6352,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
-      "views": "34",
+      "views": "35",
       "live": false,
       "wasLive": true
     },
@@ -6462,49 +6386,16 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dsvG-VKkzJs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dsvG-VKkzJs",
-      "views": "172",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "y0U1qH0BfvM",
-      "title": "NOT LONG UNTIL CHRISTMAS!?! | Dead By Daylight",
-      "label": "Replay",
-      "publishedAt": "2026-12-17T22:05:43Z",
-      "startedAt": "2026-12-17T19:50:25Z",
-      "endedAt": "2026-12-17T21:54:42Z",
-      "scheduledAt": "2026-12-17T19:50:09Z",
-      "duration": "PT2H4M20S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/y0U1qH0BfvM/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=y0U1qH0BfvM",
-      "views": "65",
+      "views": "173",
       "live": false,
       "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "pbteVjYmaSE",
-      "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-      "label": "Live now",
-      "publishedAt": "2026-12-21T19:52:38Z",
-      "startedAt": "2026-12-21T19:52:52Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-21T19:52:36Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg?v=6b2983a7",
-      "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
-      "views": "38",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-21T21:51:21.488Z",
-    "expiresAt": "2026-12-21T22:36:21.488Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-22T03:19:53.314Z",
+    "expiresAt": "2026-12-22T04:04:53.314Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6515,7 +6406,96 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "-hquxqBoSStpjz6ZHCb4R1htnkg",
+      "etag": "WEXhqKi0rmKBUnjIf4ukkRp_-PI",
+      "id": "pbteVjYmaSE",
+      "snippet": {
+        "publishedAt": "2026-12-21T22:08:15Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#EFOOTBALL",
+          "#ENTERTAINMENT",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#PS5Live",
+          "#SOCCER",
+          "PlayStation 5",
+          "Sony Interactive Entertainment",
+          "eFootball™"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT2H6M4S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "101",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-21T19:52:52Z",
+        "actualEndTime": "2026-12-21T21:58:54Z",
+        "scheduledStartTime": "2026-12-21T19:52:36Z",
+        "scheduledEndTime": "2026-12-21T22:14:44Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "FiFezt9meWEHSTtnqLrV2ITYg1Q",
       "id": "9ThAB7kMAaw",
       "snippet": {
         "publishedAt": "2026-12-21T20:27:52Z",
@@ -6589,7 +6569,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "28",
+        "viewCount": "43",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6603,97 +6583,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pbmblqPpKdlvUKuiA3GQEEM1I48",
-      "id": "pbteVjYmaSE",
-      "snippet": {
-        "publishedAt": "2026-12-21T19:52:38Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/default.jpg?v=6b2983a7",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg?v=6b2983a7",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/hqdefault.jpg?v=6b2983a7",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/sddefault.jpg?v=6b2983a7",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/maxresdefault.jpg?v=6b2983a7",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#EFOOTBALL",
-          "#ENTERTAINMENT",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "PlayStation 5",
-          "Sony Interactive Entertainment",
-          "eFootball™"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "38",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-21T19:52:52Z",
-        "scheduledStartTime": "2026-12-21T19:52:36Z",
-        "scheduledEndTime": "2026-12-21T21:54:44Z",
-        "concurrentViewers": "4",
-        "activeLiveChatId": "Cg0KC3BidGVWalltYVNFKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILcGJ0ZVZqWW1hU0U"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "ghCtqOho5xsVWS_gk_Yq3clt3RA",
+      "etag": "fJi9UMXvsE9LcB9gbka2d1sl4RY",
       "id": "FvEEtlE8pj8",
       "snippet": {
         "publishedAt": "2026-12-21T09:55:31Z",
@@ -6755,15 +6645,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "460",
-        "likeCount": "3",
+        "viewCount": "533",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "0rOLs8SSgAMWClMLhjHCpW-CDIw",
+      "etag": "0uT0Xe33Rw0U9kziibUtBYC7r2M",
       "id": "ephcE-TWGY8",
       "snippet": {
         "publishedAt": "2026-12-21T09:51:24Z",
@@ -6825,7 +6715,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "18",
+        "viewCount": "20",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6833,7 +6723,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "m3c8pXT17iM_SoJ0HFti2fGjcv0",
+      "etag": "2aljZTMlcobbtnP4fIXU2iJO5R8",
       "id": "wJIk1uvm0h0",
       "snippet": {
         "publishedAt": "2026-12-21T07:08:34Z",
@@ -6911,7 +6801,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "34",
+        "viewCount": "35",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7243,7 +7133,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "f93n1Apje2wBk-xMaajjVo8rtvc",
+      "etag": "0pUGbQgT3eBQ8RHQsA9KX2m5raA",
       "id": "QpMvf6tpig4",
       "snippet": {
         "publishedAt": "2026-12-19T09:57:22Z",
@@ -7284,8 +7174,7 @@
         "localized": {
           "title": "I WAS NEVER SCARED!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
           "description": "Who did I trick?"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT32S",
@@ -7313,7 +7202,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "xtNfmkeUGDJOmrBNr8yIELi82oI",
+      "etag": "XjCaNLBhygNLJ9FUVCA6SmukYa8",
       "id": "uAIstPrDFAw",
       "snippet": {
         "publishedAt": "2026-12-19T09:47:37Z",
@@ -7354,8 +7243,7 @@
         "localized": {
           "title": "THAT'S A FREE HIT!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "It should have been!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT15S",
@@ -7383,7 +7271,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "RKcWsJJiRugXd2PySqQYy48K3js",
+      "etag": "JG0p9TZNJ6ksjT23VfPMYuRr_FU",
       "id": "dsvG-VKkzJs",
       "snippet": {
         "publishedAt": "2026-12-18T22:52:03Z",
@@ -7458,7 +7346,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "172",
+        "viewCount": "173",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7907,7 +7795,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ahkVpj1uB_iLrmCl-sCE1kB78Ro",
+      "etag": "eA3_7xCIdyzKc6G1WreVr-Gpz8k",
       "id": "BG6iiMl_580",
       "snippet": {
         "publishedAt": "2026-12-17T09:36:27Z",
@@ -14867,7 +14755,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "1VUSScXr4L2cPToSlnkIiL0Ewy4",
+      "etag": "L4MBni9xRSC7EgvWYVIcIHqz0EA",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -14936,7 +14824,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pc_6JdkPeQ2Qmdmc9wtgE--67dU",
+      "etag": "uoBDAbvKbQ7hS97U6yZDOKJwSnk",
       "id": "wWzn4Jk2iKg",
       "snippet": {
         "publishedAt": "2026-11-20T10:17:59Z",
@@ -15005,7 +14893,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vOmnOBbifvP6mkz7llP-gDpOA-U",
+      "etag": "iMPpuq1wAsesly9Hpf8XJp9gm_o",
       "id": "tUWe9lWSARQ",
       "snippet": {
         "publishedAt": "2026-11-20T10:14:49Z",
@@ -15074,7 +14962,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "71B6DZJfHo58-Pxrsq3eCeOYCHc",
+      "etag": "u1SrBLWb936Nyp1bTrIZWGZwjzA",
       "id": "OIOwZ3X2hkc",
       "snippet": {
         "publishedAt": "2026-11-19T22:27:26Z",
@@ -16985,7 +16873,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "SsQpnHe4HqmNz97Nl5dHr8bJLhI",
+      "etag": "SPvYbfgcHxMetWzUfCLaZG2772k",
       "id": "hDOVncLxJUE",
       "snippet": {
         "publishedAt": "2026-11-13T09:00:21Z",
@@ -17026,7 +16914,8 @@
         "localized": {
           "title": "I NEED TO CONTRIBUTE MORE!?! | (FC27 PLAYER CAREER EPISODE 7)",
           "description": "What's good everyone, it's your boy thedocrot, and I NEED TO CONTRIBUTE MORE!?!\n\nWhat will happen if I don't...\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT19M59S",
@@ -17145,7 +17034,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "04zGaZ83PYU-NWtun970mH28WZo",
+      "etag": "wGHqfCC-qXNeC0qJrIVFlHMhehY",
       "id": "QcwN-Y1N8-Y",
       "snippet": {
         "publishedAt": "2026-11-12T10:10:51Z",
@@ -17186,7 +17075,8 @@
         "localized": {
           "title": "HOPEFULLY THIS WILL GO WELL!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
           "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT14M58S",
@@ -17442,7 +17332,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DBhXtUOyAIG-G3TgRU6nBS8UUtc",
+      "etag": "26M2dKJOmMwXm6PJCHX-2niwGMg",
       "id": "OZARQEtjG7o",
       "snippet": {
         "publishedAt": "2026-11-11T10:40:40Z",
@@ -17483,7 +17373,8 @@
         "localized": {
           "title": "MY DBD LUCK HASN'T BEEN GREAT RECENTLY!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
           "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT11M45S",
@@ -17881,21 +17772,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:21.488Z"
+      "updatedAt": "2026-12-22T03:19:53.314Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:21.488Z"
+      "updatedAt": "2026-12-22T03:19:53.314Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-21T21:51:21.488Z"
+      "updatedAt": "2026-12-22T03:19:53.314Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-21T21:51:21.488Z",
-    "evaluatedAt": "2026-12-21T21:51:23.161Z"
+    "observedAt": "2026-12-22T03:19:53.314Z",
+    "evaluatedAt": "2026-12-22T03:19:55.720Z"
   }
 }

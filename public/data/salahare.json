@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-22T23:06:04.585Z",
+  "updatedAt": "2026-12-23T03:19:31.872Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-22T23:06:04.585Z",
-    "expiresAt": "2026-12-22T23:51:04.585Z",
+    "checkedAt": "2026-12-23T03:19:31.872Z",
+    "expiresAt": "2026-12-23T04:04:31.872Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -5347,7 +5347,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "mZOuGLVcBDqpGM31GCHLyVKiZZI",
+      "etag": "TeraWwJNiE9Ch9MxNHZUErR1ibE",
       "id": "dZNHomI5QBY",
       "snippet": {
         "publishedAt": "2013-06-28T08:13:14Z",
@@ -5404,8 +5404,7 @@
         "localized": {
           "title": "Monster Boy Challenge Day 1",
           "description": "Harpies, man. Harpies.\nThis video is mostly unedited from the livestream I held while drawing. I'll be doing the challenge every day, and posting the results here as well as on my Tumblr!\n\nView the finished image here:\nhttp://czarinadoyle.tumblr.com/post/54085174112"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT2M24S",
@@ -6439,21 +6438,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-22T23:06:04.585Z"
+      "updatedAt": "2026-12-23T03:19:31.872Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-22T23:06:04.585Z"
+      "updatedAt": "2026-12-23T03:19:31.872Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-22T23:06:04.585Z"
+      "updatedAt": "2026-12-23T03:19:31.872Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-22T23:06:04.585Z",
-    "evaluatedAt": "2026-12-22T23:06:05.508Z"
+    "observedAt": "2026-12-23T03:19:31.872Z",
+    "evaluatedAt": "2026-12-23T03:19:32.751Z"
   }
 }

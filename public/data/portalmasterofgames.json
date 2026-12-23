@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "portalmasterofgames",
   "label": "Portal Master Of Games",
-  "updatedAt": "2026-12-23T10:56:37.874Z",
+  "updatedAt": "2026-12-23T17:54:06.304Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1308,8 +1308,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-23T10:56:37.874Z",
-    "expiresAt": "2026-12-23T11:41:37.874Z",
+    "checkedAt": "2026-12-23T17:54:06.304Z",
+    "expiresAt": "2026-12-23T18:39:06.304Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2559,7 +2559,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "E16WHwlJpGdudFn89heF0eZEe80",
+      "etag": "s-z86dA4fPLgNFar1yo4gbMPNec",
       "id": "9cC0y5hW84Q",
       "snippet": {
         "publishedAt": "2026-10-04T13:45:46Z",
@@ -2626,7 +2626,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "268",
+        "viewCount": "274",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3340,7 +3340,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nq88XIAQEYc-2NMx0hK9Q8l0USk",
+      "etag": "g-GVpZfq6wbd7r7FzEMN2fh9Hrw",
       "id": "sDAaWRi2h_E",
       "snippet": {
         "publishedAt": "2026-09-09T18:57:51Z",
@@ -3402,7 +3402,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "200",
+        "viewCount": "202",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "5"
@@ -4500,7 +4500,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "c8ULSOlxgKt_y1s20LSgvzLKCk4",
+      "etag": "84PqJ0yolf75Buwi6Fu9ioeEgFI",
       "id": "yy_iiyxNCeo",
       "snippet": {
         "publishedAt": "2026-05-30T03:18:18Z",
@@ -4552,7 +4552,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "74",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -4860,7 +4860,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NsfFBB5yvCuR4snVv3Pknw1fEsU",
+      "etag": "wH50hXYikhMJQgHy6KaT-3Dl1YA",
       "id": "8Smo0RuvLso",
       "snippet": {
         "publishedAt": "2026-05-04T22:17:46Z",
@@ -4922,7 +4922,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "100",
+        "viewCount": "102",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8800,21 +8800,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T10:56:37.874Z"
+      "updatedAt": "2026-12-23T17:54:06.304Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T10:56:37.874Z"
+      "updatedAt": "2026-12-23T17:54:06.304Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T10:56:37.874Z"
+      "updatedAt": "2026-12-23T17:54:06.304Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-23T10:56:37.874Z",
-    "evaluatedAt": "2026-12-23T10:56:39.242Z"
+    "observedAt": "2026-12-23T17:54:06.304Z",
+    "evaluatedAt": "2026-12-23T17:54:07.455Z"
   }
 }

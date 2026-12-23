@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-23T03:19:21.705Z",
+  "updatedAt": "2026-12-23T10:56:29.528Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "zkY5lwGVXK19RuahdDamAl2TVN8",
+    "etag": "WzSDJqskqJ6acqHbG6SyrzLUSh8",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "109800",
+      "viewCount": "109809",
       "subscriberCount": "518",
       "hiddenSubscriberCount": false,
-      "videoCount": "916"
+      "videoCount": "918"
     },
     "brandingSettings": {
       "channel": {
@@ -62,105 +62,31 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "HLVAAitcFu6P2yWeSQwPdvkCqi8",
-      "id": "Yd65KzOKRgE",
-      "snippet": {
-        "publishedAt": "2026-12-23T02:11:43Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Time to become Moon Sweepers (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/default.jpg?v=6b2b2de0",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg?v=6b2b2de0",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/hqdefault.jpg?v=6b2b2de0",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/sddefault.jpg?v=6b2b2de0",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "moon",
-          "sweeper"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Time to become Moon Sweepers (Portrait)",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "293",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-23T02:15:38Z",
-        "scheduledStartTime": "2026-12-23T02:11:42Z",
-        "activeLiveChatId": "Cg0KC1lkNjVLek9LUmdFKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILWWQ2NUt6T0tSZ0U"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "CZMIhRBXhAZqgWMUV04TgccIq0I",
+      "etag": "OW8q8BYLAQgRAzJdxENfFMaq0YI",
       "id": "o_Agz-EgITs",
       "snippet": {
-        "publishedAt": "2026-12-23T02:11:31Z",
+        "publishedAt": "2026-12-23T06:57:06Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
         "title": "Time to become Moon Sweepers",
         "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/default.jpg?v=6b2b2dd5",
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg?v=6b2b2dd5",
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/hqdefault.jpg?v=6b2b2dd5",
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/sddefault.jpg?v=6b2b2dd5",
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -171,7 +97,7 @@
           "Sweeper"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
           "title": "Time to become Moon Sweepers",
@@ -180,16 +106,16 @@
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT3H4M24S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -197,16 +123,89 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
-        "likeCount": "1",
+        "viewCount": "22",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-23T02:15:38Z",
-        "scheduledStartTime": "2026-12-23T02:11:30Z",
-        "concurrentViewers": "2",
-        "activeLiveChatId": "Cg0KC29fQWd6LUVnSVRzKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILb19BZ3otRWdJVHM"
+        "actualEndTime": "2026-12-23T05:19:53Z",
+        "scheduledStartTime": "2026-12-23T02:11:30Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "-gIziC7tMCz-SQol7pty3ATKjmQ",
+      "id": "Yd65KzOKRgE",
+      "snippet": {
+        "publishedAt": "2026-12-23T06:05:46Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Time to become Moon Sweepers (Portrait)",
+        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "moon",
+          "sweeper"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Time to become Moon Sweepers (Portrait)",
+          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT3H4M26S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "394",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-23T02:15:38Z",
+        "actualEndTime": "2026-12-23T05:19:56Z",
+        "scheduledStartTime": "2026-12-23T02:11:42Z"
       }
     },
     {
@@ -282,7 +281,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4I-t9Zgql4jyNS5RE_n4DH2ukWQ",
+      "etag": "6tuDlDZ9glqFsLCYz8C38XxjJ8Q",
       "id": "25TLfzRdPcU",
       "snippet": {
         "publishedAt": "2026-12-22T06:05:07Z",
@@ -340,7 +339,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "23",
+        "viewCount": "26",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -485,6 +484,154 @@
   "replays": [
     {
       "kind": "youtube#video",
+      "etag": "OW8q8BYLAQgRAzJdxENfFMaq0YI",
+      "id": "o_Agz-EgITs",
+      "snippet": {
+        "publishedAt": "2026-12-23T06:57:06Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Time to become Moon Sweepers",
+        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "Moon",
+          "Sweeper"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Time to become Moon Sweepers",
+          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT3H4M24S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "22",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-23T02:15:38Z",
+        "actualEndTime": "2026-12-23T05:19:53Z",
+        "scheduledStartTime": "2026-12-23T02:11:30Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "-gIziC7tMCz-SQol7pty3ATKjmQ",
+      "id": "Yd65KzOKRgE",
+      "snippet": {
+        "publishedAt": "2026-12-23T06:05:46Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Time to become Moon Sweepers (Portrait)",
+        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "moon",
+          "sweeper"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Time to become Moon Sweepers (Portrait)",
+          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT3H4M26S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "394",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-23T02:15:38Z",
+        "actualEndTime": "2026-12-23T05:19:56Z",
+        "scheduledStartTime": "2026-12-23T02:11:42Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
       "etag": "GJLK4ylvO3PxRFNYFrbNIQhqVnA",
       "id": "Lz78_KPKihY",
       "snippet": {
@@ -556,7 +703,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4I-t9Zgql4jyNS5RE_n4DH2ukWQ",
+      "etag": "6tuDlDZ9glqFsLCYz8C38XxjJ8Q",
       "id": "25TLfzRdPcU",
       "snippet": {
         "publishedAt": "2026-12-22T06:05:07Z",
@@ -614,7 +761,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "23",
+        "viewCount": "26",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -754,268 +901,43 @@
         "actualEndTime": "2026-12-18T04:56:01Z",
         "scheduledStartTime": "2026-12-18T02:38:05Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "FyKLZnznLW9-kjMQlZcibRlaWlQ",
-      "id": "AgUQtxOSuzU",
-      "snippet": {
-        "publishedAt": "2026-12-17T18:44:33Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Will Maniac Survive??? Sal Plays Wing Commander (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/AgUQtxOSuzU/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/AgUQtxOSuzU/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/AgUQtxOSuzU/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/AgUQtxOSuzU/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "space sim",
-          "vtuber",
-          "lets play",
-          "shooter"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Will Maniac Survive??? Sal Plays Wing Commander (Portrait)",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H15M35S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "272",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-17T02:29:40Z",
-        "actualEndTime": "2026-12-17T04:45:23Z",
-        "scheduledStartTime": "2026-12-17T02:29:21Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "tMchMdS89DZbj1Qo6NJilWQtW8c",
-      "id": "1JZC6mYl-JY",
-      "snippet": {
-        "publishedAt": "2026-12-17T19:55:57Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Will Maniac Survive??? Sal Plays Wing Commander",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/1JZC6mYl-JY/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/1JZC6mYl-JY/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/1JZC6mYl-JY/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/1JZC6mYl-JY/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "space sim",
-          "vtuber",
-          "shooter",
-          "lets play"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Will Maniac Survive??? Sal Plays Wing Commander",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H15M36S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "108",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-17T02:29:39Z",
-        "actualEndTime": "2026-12-17T04:45:20Z",
-        "scheduledStartTime": "2026-12-17T02:29:14Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "HLVAAitcFu6P2yWeSQwPdvkCqi8",
-    "id": "Yd65KzOKRgE",
-    "snippet": {
-      "publishedAt": "2026-12-23T02:11:43Z",
-      "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-      "title": "Time to become Moon Sweepers (Portrait)",
-      "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/default.jpg?v=6b2b2de0",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg?v=6b2b2de0",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/hqdefault.jpg?v=6b2b2de0",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/sddefault.jpg?v=6b2b2de0",
-          "width": 640,
-          "height": 480
-        }
-      },
-      "channelTitle": "Dream Drops Crew",
-      "tags": [
-        "moon",
-        "sweeper"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-US",
-      "localized": {
-        "title": "Time to become Moon Sweepers (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-      },
-      "defaultAudioLanguage": "en-US"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "293",
-      "likeCount": "3",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-23T02:15:38Z",
-      "scheduledStartTime": "2026-12-23T02:11:42Z",
-      "activeLiveChatId": "Cg0KC1lkNjVLek9LUmdFKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILWWQ2NUt6T0tSZ0U"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
-    {
-      "id": "Yd65KzOKRgE",
-      "title": "Time to become Moon Sweepers (Portrait)",
-      "label": "YouTube",
-      "publishedAt": "2026-12-23T02:11:43Z",
-      "startedAt": "2026-12-23T02:15:38Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-23T02:11:42Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg?v=6b2b2de0",
-      "url": "https://www.youtube.com/watch?v=Yd65KzOKRgE",
-      "views": "293",
-      "live": true,
-      "wasLive": true
-    },
     {
       "id": "o_Agz-EgITs",
       "title": "Time to become Moon Sweepers",
       "label": "YouTube",
-      "publishedAt": "2026-12-23T02:11:31Z",
+      "publishedAt": "2026-12-23T06:57:06Z",
       "startedAt": "2026-12-23T02:15:38Z",
-      "endedAt": null,
+      "endedAt": "2026-12-23T05:19:53Z",
       "scheduledAt": "2026-12-23T02:11:30Z",
-      "duration": "P0D",
+      "duration": "PT3H4M24S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg?v=6b2b2dd5",
+      "thumbnail": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=o_Agz-EgITs",
-      "views": "5",
-      "live": true,
+      "views": "22",
+      "live": false,
+      "wasLive": true
+    },
+    {
+      "id": "Yd65KzOKRgE",
+      "title": "Time to become Moon Sweepers (Portrait)",
+      "label": "YouTube",
+      "publishedAt": "2026-12-23T06:05:46Z",
+      "startedAt": "2026-12-23T02:15:38Z",
+      "endedAt": "2026-12-23T05:19:56Z",
+      "scheduledAt": "2026-12-23T02:11:42Z",
+      "duration": "PT3H4M26S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Yd65KzOKRgE",
+      "views": "394",
+      "live": false,
       "wasLive": true
     },
     {
@@ -1048,7 +970,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/25TLfzRdPcU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=25TLfzRdPcU",
-      "views": "23",
+      "views": "26",
       "live": false,
       "wasLive": true
     },
@@ -1089,37 +1011,37 @@
   ],
   "latestLivestreams": [
     {
-      "id": "Yd65KzOKRgE",
-      "title": "Time to become Moon Sweepers (Portrait)",
-      "label": "Livestream",
-      "publishedAt": "2026-12-23T02:11:43Z",
-      "startedAt": "2026-12-23T02:15:38Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-23T02:11:42Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg?v=6b2b2de0",
-      "url": "https://www.youtube.com/watch?v=Yd65KzOKRgE",
-      "views": "293",
-      "live": true,
-      "wasLive": true
-    },
-    {
       "id": "o_Agz-EgITs",
       "title": "Time to become Moon Sweepers",
       "label": "Livestream",
-      "publishedAt": "2026-12-23T02:11:31Z",
+      "publishedAt": "2026-12-23T06:57:06Z",
       "startedAt": "2026-12-23T02:15:38Z",
-      "endedAt": null,
+      "endedAt": "2026-12-23T05:19:53Z",
       "scheduledAt": "2026-12-23T02:11:30Z",
-      "duration": "P0D",
+      "duration": "PT3H4M24S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg?v=6b2b2dd5",
+      "thumbnail": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=o_Agz-EgITs",
-      "views": "5",
-      "live": true,
+      "views": "22",
+      "live": false,
+      "wasLive": true
+    },
+    {
+      "id": "Yd65KzOKRgE",
+      "title": "Time to become Moon Sweepers (Portrait)",
+      "label": "Livestream",
+      "publishedAt": "2026-12-23T06:05:46Z",
+      "startedAt": "2026-12-23T02:15:38Z",
+      "endedAt": "2026-12-23T05:19:56Z",
+      "scheduledAt": "2026-12-23T02:11:42Z",
+      "duration": "PT3H4M26S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Yd65KzOKRgE",
+      "views": "394",
+      "live": false,
       "wasLive": true
     },
     {
@@ -1152,7 +1074,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/25TLfzRdPcU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=25TLfzRdPcU",
-      "views": "23",
+      "views": "26",
       "live": false,
       "wasLive": true
     },
@@ -1193,6 +1115,40 @@
   ],
   "latestReplays": [
     {
+      "id": "o_Agz-EgITs",
+      "title": "Time to become Moon Sweepers",
+      "label": "Replay",
+      "publishedAt": "2026-12-23T06:57:06Z",
+      "startedAt": "2026-12-23T02:15:38Z",
+      "endedAt": "2026-12-23T05:19:53Z",
+      "scheduledAt": "2026-12-23T02:11:30Z",
+      "duration": "PT3H4M24S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=o_Agz-EgITs",
+      "views": "22",
+      "live": false,
+      "wasLive": true
+    },
+    {
+      "id": "Yd65KzOKRgE",
+      "title": "Time to become Moon Sweepers (Portrait)",
+      "label": "Replay",
+      "publishedAt": "2026-12-23T06:05:46Z",
+      "startedAt": "2026-12-23T02:15:38Z",
+      "endedAt": "2026-12-23T05:19:56Z",
+      "scheduledAt": "2026-12-23T02:11:42Z",
+      "duration": "PT3H4M26S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Yd65KzOKRgE",
+      "views": "394",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "Lz78_KPKihY",
       "title": "Trying pay off my debts, Gamble with your friends (Portrait)",
       "label": "Replay",
@@ -1222,7 +1178,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/25TLfzRdPcU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=25TLfzRdPcU",
-      "views": "23",
+      "views": "26",
       "live": false,
       "wasLive": true
     },
@@ -1259,63 +1215,13 @@
       "views": "290",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "AgUQtxOSuzU",
-      "title": "Will Maniac Survive??? Sal Plays Wing Commander (Portrait)",
-      "label": "Replay",
-      "publishedAt": "2026-12-17T18:44:33Z",
-      "startedAt": "2026-12-17T02:29:40Z",
-      "endedAt": "2026-12-17T04:45:23Z",
-      "scheduledAt": "2026-12-17T02:29:21Z",
-      "duration": "PT2H15M35S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/AgUQtxOSuzU/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=AgUQtxOSuzU",
-      "views": "272",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "1JZC6mYl-JY",
-      "title": "Will Maniac Survive??? Sal Plays Wing Commander",
-      "label": "Replay",
-      "publishedAt": "2026-12-17T19:55:57Z",
-      "startedAt": "2026-12-17T02:29:39Z",
-      "endedAt": "2026-12-17T04:45:20Z",
-      "scheduledAt": "2026-12-17T02:29:14Z",
-      "duration": "PT2H15M36S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/1JZC6mYl-JY/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1JZC6mYl-JY",
-      "views": "108",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "Yd65KzOKRgE",
-      "title": "Time to become Moon Sweepers (Portrait)",
-      "label": "Live now",
-      "publishedAt": "2026-12-23T02:11:43Z",
-      "startedAt": "2026-12-23T02:15:38Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-23T02:11:42Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg?v=6b2b2de0",
-      "url": "https://www.youtube.com/watch?v=Yd65KzOKRgE",
-      "views": "293",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-23T03:19:21.705Z",
-    "expiresAt": "2026-12-23T04:04:21.705Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-23T10:56:29.528Z",
+    "expiresAt": "2026-12-23T11:41:29.528Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1326,105 +1232,31 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "HLVAAitcFu6P2yWeSQwPdvkCqi8",
-      "id": "Yd65KzOKRgE",
-      "snippet": {
-        "publishedAt": "2026-12-23T02:11:43Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Time to become Moon Sweepers (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/default.jpg?v=6b2b2de0",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg?v=6b2b2de0",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/hqdefault.jpg?v=6b2b2de0",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/sddefault.jpg?v=6b2b2de0",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "moon",
-          "sweeper"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "live",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Time to become Moon Sweepers (Portrait)",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "293",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-23T02:15:38Z",
-        "scheduledStartTime": "2026-12-23T02:11:42Z",
-        "activeLiveChatId": "Cg0KC1lkNjVLek9LUmdFKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILWWQ2NUt6T0tSZ0U"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "CZMIhRBXhAZqgWMUV04TgccIq0I",
+      "etag": "OW8q8BYLAQgRAzJdxENfFMaq0YI",
       "id": "o_Agz-EgITs",
       "snippet": {
-        "publishedAt": "2026-12-23T02:11:31Z",
+        "publishedAt": "2026-12-23T06:57:06Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
         "title": "Time to become Moon Sweepers",
         "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/default.jpg?v=6b2b2dd5",
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg?v=6b2b2dd5",
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/hqdefault.jpg?v=6b2b2dd5",
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/sddefault.jpg?v=6b2b2dd5",
+            "url": "https://i.ytimg.com/vi/o_Agz-EgITs/sddefault.jpg",
             "width": 640,
             "height": 480
           }
@@ -1435,7 +1267,7 @@
           "Sweeper"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
           "title": "Time to become Moon Sweepers",
@@ -1444,16 +1276,16 @@
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT3H4M24S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -1461,16 +1293,89 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
-        "likeCount": "1",
+        "viewCount": "22",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-23T02:15:38Z",
-        "scheduledStartTime": "2026-12-23T02:11:30Z",
-        "concurrentViewers": "2",
-        "activeLiveChatId": "Cg0KC29fQWd6LUVnSVRzKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILb19BZ3otRWdJVHM"
+        "actualEndTime": "2026-12-23T05:19:53Z",
+        "scheduledStartTime": "2026-12-23T02:11:30Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "-gIziC7tMCz-SQol7pty3ATKjmQ",
+      "id": "Yd65KzOKRgE",
+      "snippet": {
+        "publishedAt": "2026-12-23T06:05:46Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Time to become Moon Sweepers (Portrait)",
+        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/Yd65KzOKRgE/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "moon",
+          "sweeper"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Time to become Moon Sweepers (Portrait)",
+          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT3H4M26S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "394",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-23T02:15:38Z",
+        "actualEndTime": "2026-12-23T05:19:56Z",
+        "scheduledStartTime": "2026-12-23T02:11:42Z"
       }
     },
     {
@@ -1546,7 +1451,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4I-t9Zgql4jyNS5RE_n4DH2ukWQ",
+      "etag": "6tuDlDZ9glqFsLCYz8C38XxjJ8Q",
       "id": "25TLfzRdPcU",
       "snippet": {
         "publishedAt": "2026-12-22T06:05:07Z",
@@ -1604,7 +1509,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "23",
+        "viewCount": "26",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -37731,21 +37636,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T03:19:21.705Z"
+      "updatedAt": "2026-12-23T10:56:29.528Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T03:19:21.705Z"
+      "updatedAt": "2026-12-23T10:56:29.528Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T03:19:21.705Z"
+      "updatedAt": "2026-12-23T10:56:29.528Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-23T03:19:21.705Z",
-    "evaluatedAt": "2026-12-23T03:19:25.228Z"
+    "observedAt": "2026-12-23T10:56:29.528Z",
+    "evaluatedAt": "2026-12-23T10:56:32.811Z"
   }
 }

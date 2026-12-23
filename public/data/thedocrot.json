@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-23T03:19:18.970Z",
+  "updatedAt": "2026-12-23T10:56:26.633Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "OJz7_u2U3tqUgkXZQ7oGliMzmng",
+    "etag": "E8xpBjvUW0jXWTSJMMeXXK3oC0g",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1240351",
+      "viewCount": "1240949",
       "subscriberCount": "753",
       "hiddenSubscriberCount": false,
-      "videoCount": "3151"
+      "videoCount": "3154"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,217 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "RIyilj3YPpN0GDN2E8BNKimNXjI",
+      "etag": "P1VpwSOS_qSf7UFZ2VvqQgp_ero",
+      "id": "gr36sMkQIxI",
+      "snippet": {
+        "publishedAt": "2026-12-23T10:14:04Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "THIS MAP FEELS VERY DIFFERENT!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
+        "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "THIS MAP FEELS VERY DIFFERENT!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
+          "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT17M21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Mxcpij8fLAKQaN5CTb-0NQizDIU",
+      "id": "-4A6GLRTsYY",
+      "snippet": {
+        "publishedAt": "2026-12-23T09:41:42Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "COMEBACK = COMPLETE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+        "description": "Good stuff!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "COMEBACK = COMPLETE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+          "description": "Good stuff!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT37S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "193",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "iykeq_s8iiHwlJMIhBzWIShdAoo",
+      "id": "WoYfvqHl1t4",
+      "snippet": {
+        "publishedAt": "2026-12-23T09:30:21Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "BILLY WAS STILL ON MY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+        "description": "MY WHAT!?!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "BILLY WAS STILL ON MY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+          "description": "MY WHAT!?!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT47S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "62",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "UuucSAeDSY1Hyy_PLceabYXN1Oc",
       "id": "HAG1kDGQB2M",
       "snippet": {
         "publishedAt": "2026-12-22T23:28:55Z",
@@ -139,8 +349,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
-        "likeCount": "1",
+        "viewCount": "91",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -153,7 +363,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9qOGsjgANY0Hc36Woyr2nkckEhE",
+      "etag": "cbvOeMsFaE_xK0IBNfzpvunUuA4",
       "id": "7LDyMPtld9A",
       "snippet": {
         "publishedAt": "2026-12-22T12:51:22Z",
@@ -215,7 +425,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "357",
+        "viewCount": "366",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -223,7 +433,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "KYTVmTka2Li5hssku-eNSfPEij8",
+      "etag": "nIY9D6_D7FrdG6fTWnTUIAGOXfc",
       "id": "Kw393HBzmWc",
       "snippet": {
         "publishedAt": "2026-12-22T12:44:06Z",
@@ -285,7 +495,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "21",
+        "viewCount": "67",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -293,7 +503,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "oWNx65iA-MhKTMpZY_6IoE5YPK4",
+      "etag": "FREPHbpcEQfjiY33voCZRMfdxWA",
       "id": "pbteVjYmaSE",
       "snippet": {
         "publishedAt": "2026-12-21T22:08:15Z",
@@ -368,7 +578,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "122",
+        "viewCount": "127",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -470,7 +680,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YxokYXW-MoDXonkqUAKG331SK0M",
+      "etag": "WpACHSJDgGCnhp1MCvb2wNO3kBQ",
       "id": "FvEEtlE8pj8",
       "snippet": {
         "publishedAt": "2026-12-21T09:55:31Z",
@@ -532,7 +742,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "667",
+        "viewCount": "695",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -540,7 +750,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "04yEJZI7iI1azNevXZU-EdPUOgU",
+      "etag": "jbfPCPkJ-0kdPT5MLI6Sd7geTnI",
       "id": "ephcE-TWGY8",
       "snippet": {
         "publishedAt": "2026-12-21T09:51:24Z",
@@ -602,7 +812,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "63",
+        "viewCount": "64",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -610,7 +820,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TlndUbeCn0STT2438H5A4s6mRJU",
+      "etag": "LxdnDdjsvJATNsz97gzIalh9-9g",
       "id": "wJIk1uvm0h0",
       "snippet": {
         "publishedAt": "2026-12-21T07:08:34Z",
@@ -688,7 +898,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "52",
+        "viewCount": "55",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -702,7 +912,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "sAJc85EtWVGUJeoB70CVTG4tvAY",
+      "etag": "bq5lyNageZmQk-MgfCE9gG9mV9Y",
       "id": "g5YX74YHKao",
       "snippet": {
         "publishedAt": "2026-12-20T22:39:37Z",
@@ -778,7 +988,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "46",
+        "viewCount": "49",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -932,7 +1142,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Z605UzkzjI0hZZmEekNjnX9MhtI",
+      "etag": "X-Zy1TOB28D8z68wWrgPaOpkvEg",
       "id": "z8DuSsDqOTg",
       "snippet": {
         "publishedAt": "2026-12-19T23:04:47Z",
@@ -1006,7 +1216,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "50",
+        "viewCount": "51",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4396,260 +4606,12 @@
         "favoriteCount": "0",
         "commentCount": "1"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "lpcicxsMDE3kA0sBDx5A-9DsG2Y",
-      "id": "oD_5gpfhFpo",
-      "snippet": {
-        "publishedAt": "2026-12-07T07:09:34Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/oD_5gpfhFpo/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#EFOOTBALL",
-          "#ENTERTAINMENT",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "PlayStation 5",
-          "Sony Interactive Entertainment",
-          "eFootball™"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H36M22S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "111",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-06T17:21:42Z",
-        "actualEndTime": "2026-12-06T18:58:01Z",
-        "scheduledStartTime": "2026-12-06T17:21:27Z",
-        "scheduledEndTime": "2026-12-06T19:03:35Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "tOUKiCzpQag0kVCzYMz21u1mUfQ",
-      "id": "qrqPOHuxJLA",
-      "snippet": {
-        "publishedAt": "2026-12-06T22:23:19Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/qrqPOHuxJLA/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT3H3M9S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "83",
-        "likeCount": "7",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-06T19:00:43Z",
-        "actualEndTime": "2026-12-06T22:03:56Z",
-        "scheduledStartTime": "2026-12-06T19:00:29Z",
-        "scheduledEndTime": "2026-12-06T22:22:36Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "rPkqD3I1jko_G2QtgHuBTRwrVeE",
-      "id": "gT840uFF-KE",
-      "snippet": {
-        "publishedAt": "2026-12-06T10:37:18Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "WHY DID HE SLOW DOWN!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-        "description": "Thankfully we were cooking anyway...",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/gT840uFF-KE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/gT840uFF-KE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/gT840uFF-KE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/gT840uFF-KE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/gT840uFF-KE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "WHY DID HE SLOW DOWN!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-          "description": "Thankfully we were cooking anyway..."
-        }
-      },
-      "contentDetails": {
-        "duration": "PT51S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "82",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "RIyilj3YPpN0GDN2E8BNKimNXjI",
+      "etag": "UuucSAeDSY1Hyy_PLceabYXN1Oc",
       "id": "HAG1kDGQB2M",
       "snippet": {
         "publishedAt": "2026-12-22T23:28:55Z",
@@ -4727,8 +4689,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
-        "likeCount": "1",
+        "viewCount": "91",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -4741,7 +4703,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "oWNx65iA-MhKTMpZY_6IoE5YPK4",
+      "etag": "FREPHbpcEQfjiY33voCZRMfdxWA",
       "id": "pbteVjYmaSE",
       "snippet": {
         "publishedAt": "2026-12-21T22:08:15Z",
@@ -4816,7 +4778,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "122",
+        "viewCount": "127",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -4918,7 +4880,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "sAJc85EtWVGUJeoB70CVTG4tvAY",
+      "etag": "bq5lyNageZmQk-MgfCE9gG9mV9Y",
       "id": "g5YX74YHKao",
       "snippet": {
         "publishedAt": "2026-12-20T22:39:37Z",
@@ -4994,7 +4956,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "46",
+        "viewCount": "49",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5008,7 +4970,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TlndUbeCn0STT2438H5A4s6mRJU",
+      "etag": "LxdnDdjsvJATNsz97gzIalh9-9g",
       "id": "wJIk1uvm0h0",
       "snippet": {
         "publishedAt": "2026-12-21T07:08:34Z",
@@ -5086,7 +5048,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "52",
+        "viewCount": "55",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5100,7 +5062,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Z605UzkzjI0hZZmEekNjnX9MhtI",
+      "etag": "X-Zy1TOB28D8z68wWrgPaOpkvEg",
       "id": "z8DuSsDqOTg",
       "snippet": {
         "publishedAt": "2026-12-19T23:04:47Z",
@@ -5174,7 +5136,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "50",
+        "viewCount": "51",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5191,6 +5153,57 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "gr36sMkQIxI",
+      "title": "THIS MAP FEELS VERY DIFFERENT!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
+      "label": "YouTube",
+      "publishedAt": "2026-12-23T10:14:04Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT17M21S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/gr36sMkQIxI/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gr36sMkQIxI",
+      "views": "0",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "-4A6GLRTsYY",
+      "title": "COMEBACK = COMPLETE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+      "label": "YouTube",
+      "publishedAt": "2026-12-23T09:41:42Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT37S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/-4A6GLRTsYY/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-4A6GLRTsYY",
+      "views": "193",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "WoYfvqHl1t4",
+      "title": "BILLY WAS STILL ON MY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+      "label": "YouTube",
+      "publishedAt": "2026-12-23T09:30:21Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT47S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/WoYfvqHl1t4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WoYfvqHl1t4",
+      "views": "62",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "HAG1kDGQB2M",
       "title": "DAY 1 OF TRYING TO WIN THE UCL WITH WREXHAM!?! | FC27 Manager Career Mode",
       "label": "YouTube",
@@ -5203,7 +5216,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/HAG1kDGQB2M/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=HAG1kDGQB2M",
-      "views": "90",
+      "views": "91",
       "live": false,
       "wasLive": true
     },
@@ -5220,7 +5233,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/7LDyMPtld9A/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=7LDyMPtld9A",
-      "views": "357",
+      "views": "366",
       "live": false,
       "wasLive": false
     },
@@ -5237,7 +5250,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/Kw393HBzmWc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Kw393HBzmWc",
-      "views": "21",
+      "views": "67",
       "live": false,
       "wasLive": false
     },
@@ -5254,7 +5267,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
-      "views": "122",
+      "views": "127",
       "live": false,
       "wasLive": true
     },
@@ -5288,7 +5301,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/FvEEtlE8pj8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FvEEtlE8pj8",
-      "views": "667",
+      "views": "695",
       "live": false,
       "wasLive": false
     },
@@ -5305,7 +5318,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/ephcE-TWGY8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ephcE-TWGY8",
-      "views": "63",
+      "views": "64",
       "live": false,
       "wasLive": false
     },
@@ -5322,7 +5335,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
-      "views": "52",
+      "views": "55",
       "live": false,
       "wasLive": true
     },
@@ -5339,7 +5352,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/g5YX74YHKao/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=g5YX74YHKao",
-      "views": "46",
+      "views": "49",
       "live": false,
       "wasLive": true
     },
@@ -5390,7 +5403,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/z8DuSsDqOTg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=z8DuSsDqOTg",
-      "views": "50",
+      "views": "51",
       "live": false,
       "wasLive": true
     },
@@ -6158,57 +6171,6 @@
       "views": "10",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "oD_5gpfhFpo",
-      "title": "EFOOTBALL HAD A BIG UPDATE!?! | eFootball",
-      "label": "YouTube",
-      "publishedAt": "2026-12-07T07:09:34Z",
-      "startedAt": "2026-12-06T17:21:42Z",
-      "endedAt": "2026-12-06T18:58:01Z",
-      "scheduledAt": "2026-12-06T17:21:27Z",
-      "duration": "PT1H36M22S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/oD_5gpfhFpo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=oD_5gpfhFpo",
-      "views": "111",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "qrqPOHuxJLA",
-      "title": "SO CLOSE TO COMPLETING A TOME!?! | Dead By Daylight",
-      "label": "YouTube",
-      "publishedAt": "2026-12-06T22:23:19Z",
-      "startedAt": "2026-12-06T19:00:43Z",
-      "endedAt": "2026-12-06T22:03:56Z",
-      "scheduledAt": "2026-12-06T19:00:29Z",
-      "duration": "PT3H3M9S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/qrqPOHuxJLA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=qrqPOHuxJLA",
-      "views": "83",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "gT840uFF-KE",
-      "title": "WHY DID HE SLOW DOWN!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-      "label": "YouTube",
-      "publishedAt": "2026-12-06T10:37:18Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT51S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/gT840uFF-KE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=gT840uFF-KE",
-      "views": "82",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -6225,7 +6187,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/HAG1kDGQB2M/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=HAG1kDGQB2M",
-      "views": "90",
+      "views": "91",
       "live": false,
       "wasLive": true
     },
@@ -6242,7 +6204,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
-      "views": "122",
+      "views": "127",
       "live": false,
       "wasLive": true
     },
@@ -6276,7 +6238,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/g5YX74YHKao/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=g5YX74YHKao",
-      "views": "46",
+      "views": "49",
       "live": false,
       "wasLive": true
     },
@@ -6293,7 +6255,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
-      "views": "52",
+      "views": "55",
       "live": false,
       "wasLive": true
     },
@@ -6310,7 +6272,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/z8DuSsDqOTg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=z8DuSsDqOTg",
-      "views": "50",
+      "views": "51",
       "live": false,
       "wasLive": true
     }
@@ -6329,7 +6291,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/HAG1kDGQB2M/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=HAG1kDGQB2M",
-      "views": "90",
+      "views": "91",
       "live": false,
       "wasLive": true
     },
@@ -6346,7 +6308,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
-      "views": "122",
+      "views": "127",
       "live": false,
       "wasLive": true
     },
@@ -6380,7 +6342,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/g5YX74YHKao/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=g5YX74YHKao",
-      "views": "46",
+      "views": "49",
       "live": false,
       "wasLive": true
     },
@@ -6397,7 +6359,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wJIk1uvm0h0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wJIk1uvm0h0",
-      "views": "52",
+      "views": "55",
       "live": false,
       "wasLive": true
     },
@@ -6414,7 +6376,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/z8DuSsDqOTg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=z8DuSsDqOTg",
-      "views": "50",
+      "views": "51",
       "live": false,
       "wasLive": true
     }
@@ -6422,8 +6384,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-23T03:19:18.970Z",
-    "expiresAt": "2026-12-23T04:04:18.970Z",
+    "checkedAt": "2026-12-23T10:56:26.633Z",
+    "expiresAt": "2026-12-23T11:41:26.633Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6434,7 +6396,217 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "RIyilj3YPpN0GDN2E8BNKimNXjI",
+      "etag": "P1VpwSOS_qSf7UFZ2VvqQgp_ero",
+      "id": "gr36sMkQIxI",
+      "snippet": {
+        "publishedAt": "2026-12-23T10:14:04Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "THIS MAP FEELS VERY DIFFERENT!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
+        "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gr36sMkQIxI/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "THIS MAP FEELS VERY DIFFERENT!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
+          "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT17M21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "Mxcpij8fLAKQaN5CTb-0NQizDIU",
+      "id": "-4A6GLRTsYY",
+      "snippet": {
+        "publishedAt": "2026-12-23T09:41:42Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "COMEBACK = COMPLETE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+        "description": "Good stuff!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-4A6GLRTsYY/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "COMEBACK = COMPLETE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+          "description": "Good stuff!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT37S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "193",
+        "likeCount": "2",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "iykeq_s8iiHwlJMIhBzWIShdAoo",
+      "id": "WoYfvqHl1t4",
+      "snippet": {
+        "publishedAt": "2026-12-23T09:30:21Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "BILLY WAS STILL ON MY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+        "description": "MY WHAT!?!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/WoYfvqHl1t4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "BILLY WAS STILL ON MY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
+          "description": "MY WHAT!?!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT47S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "62",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "UuucSAeDSY1Hyy_PLceabYXN1Oc",
       "id": "HAG1kDGQB2M",
       "snippet": {
         "publishedAt": "2026-12-22T23:28:55Z",
@@ -6512,8 +6684,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
-        "likeCount": "1",
+        "viewCount": "91",
+        "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
@@ -6526,7 +6698,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "9qOGsjgANY0Hc36Woyr2nkckEhE",
+      "etag": "cbvOeMsFaE_xK0IBNfzpvunUuA4",
       "id": "7LDyMPtld9A",
       "snippet": {
         "publishedAt": "2026-12-22T12:51:22Z",
@@ -6588,7 +6760,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "357",
+        "viewCount": "366",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6596,7 +6768,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "KYTVmTka2Li5hssku-eNSfPEij8",
+      "etag": "nIY9D6_D7FrdG6fTWnTUIAGOXfc",
       "id": "Kw393HBzmWc",
       "snippet": {
         "publishedAt": "2026-12-22T12:44:06Z",
@@ -6658,7 +6830,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "21",
+        "viewCount": "67",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -6666,7 +6838,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "oWNx65iA-MhKTMpZY_6IoE5YPK4",
+      "etag": "FREPHbpcEQfjiY33voCZRMfdxWA",
       "id": "pbteVjYmaSE",
       "snippet": {
         "publishedAt": "2026-12-21T22:08:15Z",
@@ -6741,7 +6913,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "122",
+        "viewCount": "127",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "4"
@@ -6843,7 +7015,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YxokYXW-MoDXonkqUAKG331SK0M",
+      "etag": "WpACHSJDgGCnhp1MCvb2wNO3kBQ",
       "id": "FvEEtlE8pj8",
       "snippet": {
         "publishedAt": "2026-12-21T09:55:31Z",
@@ -6905,7 +7077,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "667",
+        "viewCount": "695",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6913,7 +7085,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "04yEJZI7iI1azNevXZU-EdPUOgU",
+      "etag": "jbfPCPkJ-0kdPT5MLI6Sd7geTnI",
       "id": "ephcE-TWGY8",
       "snippet": {
         "publishedAt": "2026-12-21T09:51:24Z",
@@ -6975,7 +7147,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "63",
+        "viewCount": "64",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6983,7 +7155,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TlndUbeCn0STT2438H5A4s6mRJU",
+      "etag": "LxdnDdjsvJATNsz97gzIalh9-9g",
       "id": "wJIk1uvm0h0",
       "snippet": {
         "publishedAt": "2026-12-21T07:08:34Z",
@@ -7061,7 +7233,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "52",
+        "viewCount": "55",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7075,7 +7247,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "sAJc85EtWVGUJeoB70CVTG4tvAY",
+      "etag": "bq5lyNageZmQk-MgfCE9gG9mV9Y",
       "id": "g5YX74YHKao",
       "snippet": {
         "publishedAt": "2026-12-20T22:39:37Z",
@@ -7151,7 +7323,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "46",
+        "viewCount": "49",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7305,7 +7477,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Z605UzkzjI0hZZmEekNjnX9MhtI",
+      "etag": "X-Zy1TOB28D8z68wWrgPaOpkvEg",
       "id": "z8DuSsDqOTg",
       "snippet": {
         "publishedAt": "2026-12-19T23:04:47Z",
@@ -7379,7 +7551,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "50",
+        "viewCount": "51",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17589,214 +17761,6 @@
         "scheduledStartTime": "2026-11-11T18:00:16Z",
         "scheduledEndTime": "2026-11-11T22:22:24Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "26M2dKJOmMwXm6PJCHX-2niwGMg",
-      "id": "OZARQEtjG7o",
-      "snippet": {
-        "publishedAt": "2026-11-11T10:40:40Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "MY DBD LUCK HASN'T BEEN GREAT RECENTLY!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-        "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/OZARQEtjG7o/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/OZARQEtjG7o/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/OZARQEtjG7o/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/OZARQEtjG7o/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/OZARQEtjG7o/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "MY DBD LUCK HASN'T BEEN GREAT RECENTLY!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-          "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        },
-        "defaultAudioLanguage": "en"
-      },
-      "contentDetails": {
-        "duration": "PT11M45S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "26",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "3"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "R-C1VsINnwc-rNKPAmb3z8HXlPs",
-      "id": "uD013f3vhZE",
-      "snippet": {
-        "publishedAt": "2026-11-11T10:16:42Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "IS THAT AKINFENWA OR RONALDO!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #short",
-        "description": "I couldn't tell you!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/uD013f3vhZE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/uD013f3vhZE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/uD013f3vhZE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/uD013f3vhZE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/uD013f3vhZE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "IS THAT AKINFENWA OR RONALDO!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #short",
-          "description": "I couldn't tell you!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT30S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "894",
-        "likeCount": "8",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "ndC_blxOH6x4CJiXNlP1XebZdts",
-      "id": "CShQ6javncE",
-      "snippet": {
-        "publishedAt": "2026-11-11T10:14:09Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "A BUBBA JUMPSCARE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
-        "description": "He can be so sneaky!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/CShQ6javncE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/CShQ6javncE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/CShQ6javncE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/CShQ6javncE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/CShQ6javncE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "A BUBBA JUMPSCARE!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
-          "description": "He can be so sneaky!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT27S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "866",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -17805,21 +17769,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T03:19:18.970Z"
+      "updatedAt": "2026-12-23T10:56:26.633Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T03:19:18.970Z"
+      "updatedAt": "2026-12-23T10:56:26.633Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-23T03:19:18.970Z"
+      "updatedAt": "2026-12-23T10:56:26.633Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-23T03:19:18.970Z",
-    "evaluatedAt": "2026-12-23T03:19:21.695Z"
+    "observedAt": "2026-12-23T10:56:26.633Z",
+    "evaluatedAt": "2026-12-23T10:56:29.516Z"
   }
 }

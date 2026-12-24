@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-24T03:14:57.920Z",
+  "updatedAt": "2026-12-24T10:28:30.285Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "cqa04nkxWRVFS2kjeiGeaHi9feA",
+    "etag": "xxd-rSfXpiwq24jG7hYiMj96xLs",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,7 +42,7 @@
       }
     },
     "statistics": {
-      "viewCount": "110237",
+      "viewCount": "110220",
       "subscriberCount": "518",
       "hiddenSubscriberCount": false,
       "videoCount": "918"
@@ -1220,8 +1220,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-24T03:14:57.920Z",
-    "expiresAt": "2026-12-24T03:59:57.920Z",
+    "checkedAt": "2026-12-24T10:28:30.285Z",
+    "expiresAt": "2026-12-24T11:13:30.285Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6514,7 +6514,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lPw0PXgtBfLky6nmyuQTQYCAnC4",
+      "etag": "0k96b3yd0prGhBisG55oUDUmhxE",
       "id": "1XK8fCjpYyg",
       "snippet": {
         "publishedAt": "2026-10-29T05:15:59Z",
@@ -8139,7 +8139,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "nJ1pceMBtWQjg44n33V_kp-dlew",
+      "etag": "aCkFZtBfn5mlk3c2EeIQ06uW16Q",
       "id": "5aqCbrbkCmA",
       "snippet": {
         "publishedAt": "2026-10-10T04:14:48Z",
@@ -8215,7 +8215,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3q-4scrkPldmTJLOwA8cz5jGnCA",
+      "etag": "akC9ky18C-mEjJDnWwrDZvs5MWw",
       "id": "VfYRaAeXVD8",
       "snippet": {
         "publishedAt": "2026-10-09T04:57:59Z",
@@ -37636,21 +37636,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T03:14:57.920Z"
+      "updatedAt": "2026-12-24T10:28:30.285Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T03:14:57.920Z"
+      "updatedAt": "2026-12-24T10:28:30.285Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T03:14:57.920Z"
+      "updatedAt": "2026-12-24T10:28:30.285Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-24T03:14:57.920Z",
-    "evaluatedAt": "2026-12-24T03:15:00.997Z"
+    "observedAt": "2026-12-24T10:28:30.285Z",
+    "evaluatedAt": "2026-12-24T10:28:34.031Z"
   }
 }

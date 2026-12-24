@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-24T17:27:27.121Z",
+  "updatedAt": "2026-12-24T22:12:35.817Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-24T17:27:27.121Z",
-    "expiresAt": "2026-12-24T18:12:27.121Z",
+    "checkedAt": "2026-12-24T22:12:35.817Z",
+    "expiresAt": "2026-12-24T22:57:35.817Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6064,7 +6064,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UCXXFLsitj_ZCj1GYqVOKpeNaJg",
+      "etag": "AuPzQXTpjew3OGm3gtAt_b3s-9s",
       "id": "xLO-7saPnUI",
       "snippet": {
         "publishedAt": "2012-04-01T02:23:37Z",
@@ -6110,8 +6110,7 @@
         "localized": {
           "title": "Mumu the Bear - Love Me!",
           "description": "My brother is bored and has fun with one of my stuffed polar bears."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT15S",
@@ -6439,21 +6438,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T17:27:27.121Z"
+      "updatedAt": "2026-12-24T22:12:35.817Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T17:27:27.121Z"
+      "updatedAt": "2026-12-24T22:12:35.817Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T17:27:27.121Z"
+      "updatedAt": "2026-12-24T22:12:35.817Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-24T17:27:27.121Z",
-    "evaluatedAt": "2026-12-24T17:27:27.984Z"
+    "observedAt": "2026-12-24T22:12:35.817Z",
+    "evaluatedAt": "2026-12-24T22:12:36.570Z"
   }
 }

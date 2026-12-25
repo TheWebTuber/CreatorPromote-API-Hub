@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-24T22:12:24.368Z",
+  "updatedAt": "2026-12-25T02:34:51.417Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1220,8 +1220,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-24T22:12:24.368Z",
-    "expiresAt": "2026-12-24T22:57:24.368Z",
+    "checkedAt": "2026-12-25T02:34:51.417Z",
+    "expiresAt": "2026-12-25T03:19:51.417Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2332,7 +2332,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UxGD7OYgHtW4kLz-3K79JvLPo5A",
+      "etag": "M0QZX-NuVsSh4fS6w0Gq4eVKGjc",
       "id": "QmhXfXwp2eY",
       "snippet": {
         "publishedAt": "2026-12-10T18:41:09Z",
@@ -2409,7 +2409,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "212",
+        "viewCount": "214",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3925,7 +3925,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UzGkUM2J8Nt9Uy80WrDdU8Bg3W0",
+      "etag": "PaV2VzQxusmjmSPgAHr84e6gHoo",
       "id": "K0GtgIcNNB0",
       "snippet": {
         "publishedAt": "2026-11-27T18:15:32Z",
@@ -4003,7 +4003,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "519",
+        "viewCount": "521",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -37636,21 +37636,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T22:12:24.368Z"
+      "updatedAt": "2026-12-25T02:34:51.417Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T22:12:24.368Z"
+      "updatedAt": "2026-12-25T02:34:51.417Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-24T22:12:24.368Z"
+      "updatedAt": "2026-12-25T02:34:51.417Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-24T22:12:24.368Z",
-    "evaluatedAt": "2026-12-24T22:12:28.221Z"
+    "observedAt": "2026-12-25T02:34:51.417Z",
+    "evaluatedAt": "2026-12-25T02:34:54.794Z"
   }
 }

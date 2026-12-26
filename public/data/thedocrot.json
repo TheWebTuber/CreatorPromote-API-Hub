@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-26T09:05:59.822Z",
+  "updatedAt": "2026-12-26T15:41:34.744Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "Db9jFTWs_E7cre7iNLarEFa_28Y",
+    "etag": "mWlViJd8KnGT_ozvs6KcsfyRi4o",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1244320",
+      "viewCount": "1244821",
       "subscriberCount": "753",
       "hiddenSubscriberCount": false,
-      "videoCount": "3161"
+      "videoCount": "3163"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,147 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "v9-fUDiw284wDgAftQEtUUg3wTA",
+      "etag": "lLZjTpBHuufwn-czqf9i_dCXql0",
+      "id": "gbyO7QDuanw",
+      "snippet": {
+        "publishedAt": "2026-12-26T10:13:16Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "IT BOUNCED BACK TO THEM!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #short",
+        "description": "That reminds me of a different football game...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "IT BOUNCED BACK TO THEM!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #short",
+          "description": "That reminds me of a different football game..."
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT28S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "841",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "4fv4bLDBtRnggcElPZ0UmCioRzo",
+      "id": "wB-L7BlbKH8",
+      "snippet": {
+        "publishedAt": "2026-12-26T10:10:22Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "IS THAT MY BUDDY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+        "description": "THAT LOOKS LIKE MY BUDDY!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "IS THAT MY BUDDY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+          "description": "THAT LOOKS LIKE MY BUDDY!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "380",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "2"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "PrCFYCnbYppG6W_BhyFfB3NEPJ0",
       "id": "e5wl-Rv39ho",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:32Z",
@@ -122,7 +262,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "25",
+        "viewCount": "44",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -130,7 +270,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "OQm7396GR7CrogcRUKX3zSTDT4A",
+      "etag": "Yfl3HVxWJsPXwEBljRDUCWrYMGU",
       "id": "kjk-hsVkU_M",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:30Z",
@@ -191,7 +331,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "211",
+        "viewCount": "325",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -199,7 +339,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pDNin_JPoJH8J34PuqUJprev9LY",
+      "etag": "2sIRw0uzN5Q6xWTRKX9rzUkDbsY",
       "id": "D6R7L_fiwK4",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:18Z",
@@ -260,10 +400,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "761",
+        "viewCount": "807",
         "likeCount": "5",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "2"
       }
     },
     {
@@ -406,7 +546,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "G1rT6zXIe0Mya5bVBFEkGOy9Q04",
+      "etag": "U4pnrwjEFSWzA9ZhdA-n0mZJhbE",
       "id": "YTEgkbV9WkQ",
       "snippet": {
         "publishedAt": "2026-12-24T09:56:08Z",
@@ -467,7 +607,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "207",
+        "viewCount": "220",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -475,7 +615,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DMkNPnWiY1YAd2DC_EyM51hLMdo",
+      "etag": "lVPH2DmxWnnPRhm1fvYEqgeu3UM",
       "id": "bPrNe3vSNs4",
       "snippet": {
         "publishedAt": "2026-12-23T22:23:43Z",
@@ -555,7 +695,7 @@
         "viewCount": "58",
         "likeCount": "5",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-23T18:16:08Z",
@@ -4439,150 +4579,12 @@
         "scheduledStartTime": "2026-12-09T19:31:29Z",
         "scheduledEndTime": "2026-12-09T22:13:37Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "P50UhJP_ecZUCQI3YnfX4BOMYxI",
-      "id": "K-mhkUq2k2A",
-      "snippet": {
-        "publishedAt": "2026-12-09T09:18:34Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "ADEPTING IS PRETTY FUN!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-        "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/K-mhkUq2k2A/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/K-mhkUq2k2A/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/K-mhkUq2k2A/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/K-mhkUq2k2A/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/K-mhkUq2k2A/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "ADEPTING IS PRETTY FUN!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-          "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT12M46S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "16",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "2"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "nv9rqolMjfAJh-BtbOO0ps335fI",
-      "id": "6IEqhxyzJQs",
-      "snippet": {
-        "publishedAt": "2026-12-09T09:09:59Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "STAY ON YOUR LINE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-        "description": "ARRRGYLE!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/6IEqhxyzJQs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/6IEqhxyzJQs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/6IEqhxyzJQs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/6IEqhxyzJQs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/6IEqhxyzJQs/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "STAY ON YOUR LINE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-          "description": "ARRRGYLE!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT32S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "132",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "1"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "DMkNPnWiY1YAd2DC_EyM51hLMdo",
+      "etag": "lVPH2DmxWnnPRhm1fvYEqgeu3UM",
       "id": "bPrNe3vSNs4",
       "snippet": {
         "publishedAt": "2026-12-23T22:23:43Z",
@@ -4662,7 +4664,7 @@
         "viewCount": "58",
         "likeCount": "5",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-23T18:16:08Z",
@@ -5127,6 +5129,40 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "gbyO7QDuanw",
+      "title": "IT BOUNCED BACK TO THEM!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #short",
+      "label": "YouTube",
+      "publishedAt": "2026-12-26T10:13:16Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT28S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/gbyO7QDuanw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gbyO7QDuanw",
+      "views": "841",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "wB-L7BlbKH8",
+      "title": "IS THAT MY BUDDY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+      "label": "YouTube",
+      "publishedAt": "2026-12-26T10:10:22Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT1M",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/wB-L7BlbKH8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wB-L7BlbKH8",
+      "views": "380",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "e5wl-Rv39ho",
       "title": "A CHRISTMAS SPECIAL!?! | (FC27 PLAYER CAREER EPISODE 13)",
       "label": "YouTube",
@@ -5139,7 +5175,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/e5wl-Rv39ho/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=e5wl-Rv39ho",
-      "views": "25",
+      "views": "44",
       "live": false,
       "wasLive": false
     },
@@ -5156,7 +5192,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/kjk-hsVkU_M/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=kjk-hsVkU_M",
-      "views": "211",
+      "views": "325",
       "live": false,
       "wasLive": false
     },
@@ -5173,7 +5209,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/D6R7L_fiwK4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=D6R7L_fiwK4",
-      "views": "761",
+      "views": "807",
       "live": false,
       "wasLive": false
     },
@@ -5224,7 +5260,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/YTEgkbV9WkQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=YTEgkbV9WkQ",
-      "views": "207",
+      "views": "220",
       "live": false,
       "wasLive": false
     },
@@ -6111,40 +6147,6 @@
       "views": "140",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "K-mhkUq2k2A",
-      "title": "ADEPTING IS PRETTY FUN!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-      "label": "YouTube",
-      "publishedAt": "2026-12-09T09:18:34Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT12M46S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/K-mhkUq2k2A/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=K-mhkUq2k2A",
-      "views": "16",
-      "live": false,
-      "wasLive": false
-    },
-    {
-      "id": "6IEqhxyzJQs",
-      "title": "STAY ON YOUR LINE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-      "label": "YouTube",
-      "publishedAt": "2026-12-09T09:09:59Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT32S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/6IEqhxyzJQs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6IEqhxyzJQs",
-      "views": "132",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -6358,8 +6360,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-26T09:05:59.822Z",
-    "expiresAt": "2026-12-26T09:50:59.822Z",
+    "checkedAt": "2026-12-26T15:41:34.744Z",
+    "expiresAt": "2026-12-26T16:26:34.744Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6370,7 +6372,147 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "v9-fUDiw284wDgAftQEtUUg3wTA",
+      "etag": "lLZjTpBHuufwn-czqf9i_dCXql0",
+      "id": "gbyO7QDuanw",
+      "snippet": {
+        "publishedAt": "2026-12-26T10:13:16Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "IT BOUNCED BACK TO THEM!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #short",
+        "description": "That reminds me of a different football game...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gbyO7QDuanw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "IT BOUNCED BACK TO THEM!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #short",
+          "description": "That reminds me of a different football game..."
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT28S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "841",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "4fv4bLDBtRnggcElPZ0UmCioRzo",
+      "id": "wB-L7BlbKH8",
+      "snippet": {
+        "publishedAt": "2026-12-26T10:10:22Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "IS THAT MY BUDDY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+        "description": "THAT LOOKS LIKE MY BUDDY!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/wB-L7BlbKH8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "IS THAT MY BUDDY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+          "description": "THAT LOOKS LIKE MY BUDDY!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "380",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "2"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "PrCFYCnbYppG6W_BhyFfB3NEPJ0",
       "id": "e5wl-Rv39ho",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:32Z",
@@ -6431,7 +6573,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "25",
+        "viewCount": "44",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -6439,7 +6581,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "OQm7396GR7CrogcRUKX3zSTDT4A",
+      "etag": "Yfl3HVxWJsPXwEBljRDUCWrYMGU",
       "id": "kjk-hsVkU_M",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:30Z",
@@ -6500,7 +6642,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "211",
+        "viewCount": "325",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -6508,7 +6650,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pDNin_JPoJH8J34PuqUJprev9LY",
+      "etag": "2sIRw0uzN5Q6xWTRKX9rzUkDbsY",
       "id": "D6R7L_fiwK4",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:18Z",
@@ -6569,10 +6711,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "761",
+        "viewCount": "807",
         "likeCount": "5",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "2"
       }
     },
     {
@@ -6715,7 +6857,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "G1rT6zXIe0Mya5bVBFEkGOy9Q04",
+      "etag": "U4pnrwjEFSWzA9ZhdA-n0mZJhbE",
       "id": "YTEgkbV9WkQ",
       "snippet": {
         "publishedAt": "2026-12-24T09:56:08Z",
@@ -6776,7 +6918,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "207",
+        "viewCount": "220",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6784,7 +6926,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DMkNPnWiY1YAd2DC_EyM51hLMdo",
+      "etag": "lVPH2DmxWnnPRhm1fvYEqgeu3UM",
       "id": "bPrNe3vSNs4",
       "snippet": {
         "publishedAt": "2026-12-23T22:23:43Z",
@@ -6864,7 +7006,7 @@
         "viewCount": "58",
         "likeCount": "5",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-23T18:16:08Z",
@@ -17544,165 +17686,6 @@
         "scheduledStartTime": "2026-11-13T17:26:36Z",
         "scheduledEndTime": "2026-11-13T19:28:44Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "hBjl2v-pkOtND7sqOdq8SIUz1eQ",
-      "id": "5KooI0w2I70",
-      "snippet": {
-        "publishedAt": "2026-11-14T00:07:06Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "IT'S FRIDAY 13TH!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/5KooI0w2I70/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/5KooI0w2I70/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/5KooI0w2I70/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/5KooI0w2I70/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/5KooI0w2I70/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "IT'S FRIDAY 13TH!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT3H11M43S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "60",
-        "likeCount": "4",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-11-13T19:21:38Z",
-        "actualEndTime": "2026-11-13T22:33:28Z",
-        "scheduledStartTime": "2026-11-13T19:21:24Z",
-        "scheduledEndTime": "2026-11-13T22:23:32Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "rbaEqIz3ZGTSNX6uXithdButVeI",
-      "id": "eXCJqh1EggI",
-      "snippet": {
-        "publishedAt": "2026-11-13T10:13:33Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "THIS EVO LIED TO ME!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-        "description": "I was and still am fuming!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/eXCJqh1EggI/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/eXCJqh1EggI/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/eXCJqh1EggI/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/eXCJqh1EggI/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/eXCJqh1EggI/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "THIS EVO LIED TO ME!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-          "description": "I was and still am fuming!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT32S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "962",
-        "likeCount": "14",
-        "favoriteCount": "0",
-        "commentCount": "4"
-      }
     }
   ],
   "playlists": [],
@@ -17711,21 +17694,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T09:05:59.822Z"
+      "updatedAt": "2026-12-26T15:41:34.744Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T09:05:59.822Z"
+      "updatedAt": "2026-12-26T15:41:34.744Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T09:05:59.822Z"
+      "updatedAt": "2026-12-26T15:41:34.744Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-26T09:05:59.822Z",
-    "evaluatedAt": "2026-12-26T09:06:04.398Z"
+    "observedAt": "2026-12-26T15:41:34.744Z",
+    "evaluatedAt": "2026-12-26T15:41:36.506Z"
   }
 }

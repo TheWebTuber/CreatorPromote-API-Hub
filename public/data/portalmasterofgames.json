@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "portalmasterofgames",
   "label": "Portal Master Of Games",
-  "updatedAt": "2026-12-25T21:57:12.106Z",
+  "updatedAt": "2026-12-26T02:20:24.202Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1308,8 +1308,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-25T21:57:12.106Z",
-    "expiresAt": "2026-12-25T22:42:12.106Z",
+    "checkedAt": "2026-12-26T02:20:24.202Z",
+    "expiresAt": "2026-12-26T03:05:24.202Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1318,6 +1318,84 @@
   "scannedUploadCount": 100,
   "scanNote": "Only recent public uploads are scanned; some past/live broadcasts may not be indexed.",
   "catalog": [
+    {
+      "kind": "youtube#video",
+      "etag": "3EXWEGOqq7JlrKjouW8SNX1u9wU",
+      "id": "TUIjf5BCzt0",
+      "snippet": {
+        "publishedAt": "2026-12-26T02:16:18Z",
+        "channelId": "UCdOJvhjojFe3Z0yKeGEIERA",
+        "title": "🔴 Two Prisoners, One Brain Cell | The Escapists 2 – First Time Co-op ft. @DreamDropsCrew [VERTICAL]",
+        "description": "🔗 Links:\n📺 Subscribe to my channel → https://www.youtube.com/@PMOG\n🌐 Official Website → https://creatorpromote.com/portalmasterofgames/\n☕ Support / Donations PayPal → https://www.paypal.com/donate/?hosted_button_id=SMU6EYH4K844N\n\n🎨 Credits:\nModel Art & Rigging →  @DreamDropsCrew  \nhttps://www.youtube.com/@DreamDropsCrew\n\nBackground Music (BGM) →  @Djdigby  \nhttps://www.youtube.com/@Djdigby\n\nnew song (made by Djdigby and Milkcookie Brother):\nstarting soon, brb and end\n\n\nold songs:\n- Signals By Djdigby\n- Salutations By Djdigby\n- Chaos Fantasy By Djdigby\n\n\n- Time To Shine By Djdigby    New Year Special\n\nMinecraft server:\nhttps://duffball16.com/minecraft \n\n#portalmasterofgames",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/TUIjf5BCzt0/default.jpg?v=6b2f2372",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/TUIjf5BCzt0/mqdefault.jpg?v=6b2f2372",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/TUIjf5BCzt0/hqdefault.jpg?v=6b2f2372",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/TUIjf5BCzt0/sddefault.jpg?v=6b2f2372",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/TUIjf5BCzt0/maxresdefault.jpg?v=6b2f2372",
+            "width": 1280,
+            "height": 720
+          },
+          "qhd": {
+            "url": "https://i.ytimg.com/vi/TUIjf5BCzt0/qhddefault.jpg?v=6b2f2372",
+            "width": 2560,
+            "height": 1440
+          }
+        },
+        "channelTitle": "Portal Master Of Games",
+        "categoryId": "20",
+        "liveBroadcastContent": "upcoming",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "🔴 Two Prisoners, One Brain Cell | The Escapists 2 – First Time Co-op ft. @DreamDropsCrew [VERTICAL]",
+          "description": "🔗 Links:\n📺 Subscribe to my channel → https://www.youtube.com/@PMOG\n🌐 Official Website → https://creatorpromote.com/portalmasterofgames/\n☕ Support / Donations PayPal → https://www.paypal.com/donate/?hosted_button_id=SMU6EYH4K844N\n\n🎨 Credits:\nModel Art & Rigging →  @DreamDropsCrew  \nhttps://www.youtube.com/@DreamDropsCrew\n\nBackground Music (BGM) →  @Djdigby  \nhttps://www.youtube.com/@Djdigby\n\nnew song (made by Djdigby and Milkcookie Brother):\nstarting soon, brb and end\n\n\nold songs:\n- Signals By Djdigby\n- Salutations By Djdigby\n- Chaos Fantasy By Djdigby\n\n\n- Time To Shine By Djdigby    New Year Special\n\nMinecraft server:\nhttps://duffball16.com/minecraft \n\n#portalmasterofgames"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "P0D",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "activeLiveChatId": "Cg0KC1RVSWpmNUJDenQwKicKGFVDZE9Kdmhqb2pGZTNaMHlLZUdFSUVSQRILVFVJamY1QkN6dDA"
+      }
+    },
     {
       "kind": "youtube#video",
       "etag": "Xcz8crLEOCV4Pjr6kyFRXgyr4NI",
@@ -2559,7 +2637,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qMCgDv3w_7m4wCF1vPUfehwP5ZE",
+      "etag": "UhHd_9fEZK6g-6xS4fqvnZ3lVV4",
       "id": "9cC0y5hW84Q",
       "snippet": {
         "publishedAt": "2026-10-04T13:45:46Z",
@@ -2626,7 +2704,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "290",
+        "viewCount": "291",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8722,76 +8800,6 @@
         "favoriteCount": "0",
         "commentCount": "5"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "T7OSGmxv18KNCqjWy8Sg0V61lWA",
-      "id": "Q6d9VV2R3L8",
-      "snippet": {
-        "publishedAt": "2026-01-08T21:00:37Z",
-        "channelId": "UCdOJvhjojFe3Z0yKeGEIERA",
-        "title": "I finally made MERCH! 😱 (Not for sale... yet?) #portalmasterofgames #trend #shorts",
-        "description": "Finally got the first samples of the official #portalmasterofgames merch! 🎮🔥\nI’m just reviewing these for now to see how they look and feel. They aren't available for purchase yet, and I'm not 100% sure if I’ll be selling them—it all depends on what you guys think!\nLet me know in the comments:\nWhich design is your favorite?\nShould I actually drop these?\n#merch #unboxing #gaming #portalmasterofgames #shorts",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/Q6d9VV2R3L8/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/Q6d9VV2R3L8/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/Q6d9VV2R3L8/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/Q6d9VV2R3L8/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/Q6d9VV2R3L8/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Portal Master Of Games",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "I finally made MERCH! 😱 (Not for sale... yet?) #portalmasterofgames #trend #shorts",
-          "description": "Finally got the first samples of the official #portalmasterofgames merch! 🎮🔥\nI’m just reviewing these for now to see how they look and feel. They aren't available for purchase yet, and I'm not 100% sure if I’ll be selling them—it all depends on what you guys think!\nLet me know in the comments:\nWhich design is your favorite?\nShould I actually drop these?\n#merch #unboxing #gaming #portalmasterofgames #shorts"
-        },
-        "defaultAudioLanguage": "en"
-      },
-      "contentDetails": {
-        "duration": "PT40S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "242",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "3"
-      }
     }
   ],
   "playlists": [],
@@ -8800,21 +8808,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-25T21:57:12.106Z"
+      "updatedAt": "2026-12-26T02:20:24.202Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-25T21:57:12.106Z"
+      "updatedAt": "2026-12-26T02:20:24.202Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-25T21:57:12.106Z"
+      "updatedAt": "2026-12-26T02:20:24.202Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-25T21:57:12.106Z",
-    "evaluatedAt": "2026-12-25T21:57:13.267Z"
+    "observedAt": "2026-12-26T02:20:24.202Z",
+    "evaluatedAt": "2026-12-26T02:20:25.128Z"
   }
 }

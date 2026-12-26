@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-26T19:43:15.976Z",
+  "updatedAt": "2026-12-26T23:01:47.262Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "yzHqYH06tJW1Pf3NI7TjIZ5IotE",
+    "etag": "d8M4v3xswyN1BzP9zYTQSWK0VyQ",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,7 +42,7 @@
       }
     },
     "statistics": {
-      "viewCount": "110244",
+      "viewCount": "110253",
       "subscriberCount": "518",
       "hiddenSubscriberCount": false,
       "videoCount": "918"
@@ -1220,8 +1220,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-26T19:43:15.976Z",
-    "expiresAt": "2026-12-26T20:28:15.976Z",
+    "checkedAt": "2026-12-26T23:01:47.262Z",
+    "expiresAt": "2026-12-26T23:46:47.262Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2421,7 +2421,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "F0AgDQSVb4srzoHOISGGkBMfdd8",
+      "etag": "il6JepM-JSV4Ptb2yaZlmS2hzlw",
       "id": "cfHzJL2NRvU",
       "snippet": {
         "publishedAt": "2026-12-10T05:37:56Z",
@@ -2488,7 +2488,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "22",
+        "viewCount": "23",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6366,7 +6366,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vmcamWW5DZbQ5Xyc1xKy3LNUUoo",
+      "etag": "MdY3E_K-qERiDvUKwhWgYie6SAI",
       "id": "mGvp4sRB8U0",
       "snippet": {
         "publishedAt": "2026-10-30T04:36:34Z",
@@ -7039,7 +7039,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "x-vw35vKH06DVpMVSWq3ZjVPiXg",
+      "etag": "hGjgM0Yq8DVBCh3f3VXpytngeZA",
       "id": "VuZMQhzXWRU",
       "snippet": {
         "publishedAt": "2026-10-21T05:33:10Z",
@@ -37636,21 +37636,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T19:43:15.976Z"
+      "updatedAt": "2026-12-26T23:01:47.262Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T19:43:15.976Z"
+      "updatedAt": "2026-12-26T23:01:47.262Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T19:43:15.976Z"
+      "updatedAt": "2026-12-26T23:01:47.262Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-26T19:43:15.976Z",
-    "evaluatedAt": "2026-12-26T19:43:18.961Z"
+    "observedAt": "2026-12-26T23:01:47.262Z",
+    "evaluatedAt": "2026-12-26T23:01:50.486Z"
   }
 }

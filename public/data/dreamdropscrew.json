@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-26T23:01:47.262Z",
+  "updatedAt": "2026-12-27T02:34:03.418Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1220,8 +1220,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-26T23:01:47.262Z",
-    "expiresAt": "2026-12-26T23:46:47.262Z",
+    "checkedAt": "2026-12-27T02:34:03.418Z",
+    "expiresAt": "2026-12-27T03:19:03.418Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -4254,7 +4254,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BUT6o5-5c8E1M_jieMtdPmq2E2A",
+      "etag": "jCha_am0OsIAI-sS_neUDNu3Fpo",
       "id": "s8sv-gXvNc0",
       "snippet": {
         "publishedAt": "2026-11-25T18:09:09Z",
@@ -4325,7 +4325,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ttSjA2lVehopoJxJFd0nI99glJY",
+      "etag": "k3jsK_Vt2yYqDuuQ0NiedrqEWNE",
       "id": "hRGCl76_Xbg",
       "snippet": {
         "publishedAt": "2026-11-25T17:48:25Z",
@@ -37636,21 +37636,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T23:01:47.262Z"
+      "updatedAt": "2026-12-27T02:34:03.418Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T23:01:47.262Z"
+      "updatedAt": "2026-12-27T02:34:03.418Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-26T23:01:47.262Z"
+      "updatedAt": "2026-12-27T02:34:03.418Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-26T23:01:47.262Z",
-    "evaluatedAt": "2026-12-26T23:01:50.486Z"
+    "observedAt": "2026-12-27T02:34:03.418Z",
+    "evaluatedAt": "2026-12-27T02:34:06.594Z"
   }
 }

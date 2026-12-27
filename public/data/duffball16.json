@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "duffball16",
   "label": "Duffball16",
-  "updatedAt": "2026-12-27T02:34:08.460Z",
+  "updatedAt": "2026-12-27T09:27:37.784Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "CV3DPmYItxudXe9pAgBtcCrcHMA",
+    "etag": "IG3Zmb39mrP8sAvKvsGDgytI-7k",
     "id": "UC2iwDFfrVjWYFpXahr-o8cA",
     "snippet": {
       "title": "Duffball16",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "36992832",
+      "viewCount": "36995028",
       "subscriberCount": "30400",
       "hiddenSubscriberCount": false,
       "videoCount": "2983"
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "hK20US6s7cgR5D1P6qCpoz-uvmo",
+      "etag": "o29mn9Dp2Ycb3AaPo1bK5uDSeJk",
       "id": "ec53TIKdcIw",
       "snippet": {
         "publishedAt": "2026-12-27T01:25:14Z",
@@ -194,15 +194,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "314",
-        "likeCount": "5",
+        "viewCount": "1039",
+        "likeCount": "13",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "3"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "0y0WKe7q3dw7PdBIUU8tLJ1VebQ",
+      "etag": "AYETkVvZAy2JonKlADQJD9H_lfM",
       "id": "Vf28dGJjnXA",
       "snippet": {
         "publishedAt": "2026-12-26T10:16:14Z",
@@ -332,7 +332,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "902",
+        "viewCount": "904",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -340,7 +340,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7y0AsOePvEdA0vhYDOJINEwoDX8",
+      "etag": "jJZJM_lg6beQs3a1CaKePMDcDXg",
       "id": "MaIMsBVAKSE",
       "snippet": {
         "publishedAt": "2026-12-26T00:35:37Z",
@@ -468,7 +468,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1000",
+        "viewCount": "1003",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -476,7 +476,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Jxja0xfPPBXvBqJ8lVkcyLBeuso",
+      "etag": "42pGdoUx09d5m98d6lmDd7gAJQc",
       "id": "okGhUe2y7T8",
       "snippet": {
         "publishedAt": "2026-12-25T07:09:08Z",
@@ -606,7 +606,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "54",
+        "viewCount": "57",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "5"
@@ -614,7 +614,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MEddE9APYKjoYlZgv470yh_zOMk",
+      "etag": "ZvBfUn19taLMriUkWsMByDi_P9A",
       "id": "BAeHQadsDk4",
       "snippet": {
         "publishedAt": "2026-12-25T06:59:00Z",
@@ -744,7 +744,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1260",
+        "viewCount": "1263",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -752,7 +752,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MiV6K6LkfAQKZq1_mherL78Tc1U",
+      "etag": "LKppF5wUbo1wr0zTIzw_p3HcrSI",
       "id": "V5Zd5BrgQvU",
       "snippet": {
         "publishedAt": "2026-12-25T00:29:09Z",
@@ -890,7 +890,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "895",
+        "viewCount": "899",
         "likeCount": "14",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -1442,7 +1442,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/ec53TIKdcIw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ec53TIKdcIw",
-      "views": "314",
+      "views": "1039",
       "live": false,
       "wasLive": false
     },
@@ -1459,7 +1459,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/Vf28dGJjnXA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Vf28dGJjnXA",
-      "views": "902",
+      "views": "904",
       "live": false,
       "wasLive": false
     },
@@ -1476,7 +1476,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MaIMsBVAKSE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MaIMsBVAKSE",
-      "views": "1000",
+      "views": "1003",
       "live": false,
       "wasLive": false
     },
@@ -1493,7 +1493,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/okGhUe2y7T8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=okGhUe2y7T8",
-      "views": "54",
+      "views": "57",
       "live": false,
       "wasLive": false
     },
@@ -1510,7 +1510,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/BAeHQadsDk4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BAeHQadsDk4",
-      "views": "1260",
+      "views": "1263",
       "live": false,
       "wasLive": false
     },
@@ -1527,7 +1527,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/V5Zd5BrgQvU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=V5Zd5BrgQvU",
-      "views": "895",
+      "views": "899",
       "live": false,
       "wasLive": false
     }
@@ -1743,8 +1743,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-27T02:34:08.460Z",
-    "expiresAt": "2026-12-27T03:19:08.460Z",
+    "checkedAt": "2026-12-27T09:27:37.784Z",
+    "expiresAt": "2026-12-27T10:12:37.784Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1755,7 +1755,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "hK20US6s7cgR5D1P6qCpoz-uvmo",
+      "etag": "o29mn9Dp2Ycb3AaPo1bK5uDSeJk",
       "id": "ec53TIKdcIw",
       "snippet": {
         "publishedAt": "2026-12-27T01:25:14Z",
@@ -1885,15 +1885,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "314",
-        "likeCount": "5",
+        "viewCount": "1039",
+        "likeCount": "13",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "3"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "0y0WKe7q3dw7PdBIUU8tLJ1VebQ",
+      "etag": "AYETkVvZAy2JonKlADQJD9H_lfM",
       "id": "Vf28dGJjnXA",
       "snippet": {
         "publishedAt": "2026-12-26T10:16:14Z",
@@ -2023,7 +2023,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "902",
+        "viewCount": "904",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "3"
@@ -2031,7 +2031,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7y0AsOePvEdA0vhYDOJINEwoDX8",
+      "etag": "jJZJM_lg6beQs3a1CaKePMDcDXg",
       "id": "MaIMsBVAKSE",
       "snippet": {
         "publishedAt": "2026-12-26T00:35:37Z",
@@ -2159,7 +2159,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1000",
+        "viewCount": "1003",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -2167,7 +2167,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Jxja0xfPPBXvBqJ8lVkcyLBeuso",
+      "etag": "42pGdoUx09d5m98d6lmDd7gAJQc",
       "id": "okGhUe2y7T8",
       "snippet": {
         "publishedAt": "2026-12-25T07:09:08Z",
@@ -2297,7 +2297,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "54",
+        "viewCount": "57",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "5"
@@ -2305,7 +2305,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MEddE9APYKjoYlZgv470yh_zOMk",
+      "etag": "ZvBfUn19taLMriUkWsMByDi_P9A",
       "id": "BAeHQadsDk4",
       "snippet": {
         "publishedAt": "2026-12-25T06:59:00Z",
@@ -2435,7 +2435,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1260",
+        "viewCount": "1263",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -2443,7 +2443,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MiV6K6LkfAQKZq1_mherL78Tc1U",
+      "etag": "LKppF5wUbo1wr0zTIzw_p3HcrSI",
       "id": "V5Zd5BrgQvU",
       "snippet": {
         "publishedAt": "2026-12-25T00:29:09Z",
@@ -2581,7 +2581,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "895",
+        "viewCount": "899",
         "likeCount": "14",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -2725,7 +2725,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "fINFA-9GrKQkK8Bjsi_o3xsLdu4",
+      "etag": "QpTymnOa8c4V1FAmVXOatB3DahY",
       "id": "xRLvjCWiiTw",
       "snippet": {
         "publishedAt": "2026-12-24T01:20:24Z",
@@ -2857,15 +2857,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1238",
-        "likeCount": "17",
+        "viewCount": "1245",
+        "likeCount": "18",
         "favoriteCount": "0",
         "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "odLxCwXaW3gVMqZy3dMfO9MhKtE",
+      "etag": "mZLjEDfRvhn3b3GRofEgTgzweyc",
       "id": "GHuaFNOV_Z0",
       "snippet": {
         "publishedAt": "2026-12-23T09:33:13Z",
@@ -3001,7 +3001,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1070",
+        "viewCount": "1071",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3009,7 +3009,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "4C-OjK05cs10LZYFhM9j2PpWwvw",
+      "etag": "1Olu0uSXq612kMJm-GVYeAhkebQ",
       "id": "nMOmpZx-uu8",
       "snippet": {
         "publishedAt": "2026-12-23T00:02:03Z",
@@ -3139,7 +3139,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2790",
+        "viewCount": "2793",
         "likeCount": "66",
         "favoriteCount": "0",
         "commentCount": "8"
@@ -3923,7 +3923,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pAeBsntP97OgMav5IS4jp-o74lw",
+      "etag": "Ntj2PCq2cpm9OEsz9PhaOy6Ve4c",
       "id": "VwUQB6e7YEc",
       "snippet": {
         "publishedAt": "2026-12-20T00:08:16Z",
@@ -4053,7 +4053,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1181",
+        "viewCount": "1182",
         "likeCount": "15",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -8988,7 +8988,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "xyPZce0z6NY9W6YF6uLxCxkyYTc",
+      "etag": "aCDD5rTBzmXhbtS7_VJkIaOVouw",
       "id": "TdQNAtkVFEo",
       "snippet": {
         "publishedAt": "2026-12-05T00:01:30Z",
@@ -9119,7 +9119,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2704",
+        "viewCount": "2706",
         "likeCount": "62",
         "favoriteCount": "0",
         "commentCount": "6"
@@ -9757,7 +9757,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "E1t0HNbRlMrZLRYug5gGP6pk9kY",
+      "etag": "s27Onn7Y-Y9qWZQtaFxbNrF9St0",
       "id": "1d6lzq8zIlo",
       "snippet": {
         "publishedAt": "2026-12-03T11:29:06Z",
@@ -9887,7 +9887,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1530",
+        "viewCount": "1531",
         "likeCount": "46",
         "favoriteCount": "0",
         "commentCount": "10"
@@ -11599,7 +11599,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3C90Z1AVdZxmz52yUTDwuLdUyqw",
+      "etag": "sv9cobqk60u_qjViDNMX435Ures",
       "id": "xx3QqBDhbLY",
       "snippet": {
         "publishedAt": "2026-11-29T10:32:59Z",
@@ -11727,7 +11727,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "95",
+        "viewCount": "96",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -13065,7 +13065,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "u1dRtjgtejUH-vxJd89ljMBY_2Q",
+      "etag": "DxukX_xtodxu63m3OrbHN1BmNas",
       "id": "kVV4cknJhhI",
       "snippet": {
         "publishedAt": "2026-11-26T21:07:42Z",
@@ -13195,7 +13195,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1120",
+        "viewCount": "1122",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -13704,7 +13704,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Ekjims2XX2XQP4-DD9sK2Ef_nGs",
+      "etag": "BYsGjW7dBuZvTI3RMgl2369f7QQ",
       "id": "xvKWxuU3HS8",
       "snippet": {
         "publishedAt": "2026-11-25T14:05:53Z",
@@ -30024,7 +30024,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zi4IT6og68tmISe3_5a4W1_qkOs",
+      "etag": "4gRwHEJRE96kDOVw0hK41yv1Ivg",
       "id": "-HxIVijNAok",
       "snippet": {
         "publishedAt": "2026-10-09T23:00:54Z",
@@ -30152,8 +30152,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "6993",
-        "likeCount": "54",
+        "viewCount": "7048",
+        "likeCount": "55",
         "favoriteCount": "0",
         "commentCount": "17"
       }
@@ -36166,25 +36166,25 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T02:34:08.460Z"
+      "updatedAt": "2026-12-27T09:27:37.784Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T02:34:08.460Z"
+      "updatedAt": "2026-12-27T09:27:37.784Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T02:34:08.460Z"
+      "updatedAt": "2026-12-27T09:27:37.784Z"
     },
     "playlists": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T02:34:08.460Z"
+      "updatedAt": "2026-12-27T09:27:37.784Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-27T02:34:08.460Z",
-    "evaluatedAt": "2026-12-27T02:34:11.011Z"
+    "observedAt": "2026-12-27T09:27:37.784Z",
+    "evaluatedAt": "2026-12-27T09:27:40.761Z"
   }
 }

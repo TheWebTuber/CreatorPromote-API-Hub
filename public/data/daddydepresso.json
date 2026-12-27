@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "daddydepresso",
   "label": "Daddy Depresso",
-  "updatedAt": "2026-12-27T16:38:30.626Z",
+  "updatedAt": "2026-12-27T21:02:05.437Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -957,8 +957,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-27T16:38:30.626Z",
-    "expiresAt": "2026-12-27T17:23:30.626Z",
+    "checkedAt": "2026-12-27T21:02:05.437Z",
+    "expiresAt": "2026-12-27T21:47:05.437Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -4028,7 +4028,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rzIc-A9u_yMA1cE8Bfz-2AlK74Y",
+      "etag": "2WZ49Wfd-AGPqUAyJxr2CVaLWHo",
       "id": "qUtPLqIND_U",
       "snippet": {
         "publishedAt": "2026-03-15T15:13:54Z",
@@ -4595,7 +4595,7 @@
   "collabSources": {
     "PLdqlxY9kSpe0": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z",
+      "updatedAt": "2026-12-27T21:02:05.437Z",
       "items": [
         {
           "id": "FRVmoksciRg",
@@ -4619,7 +4619,7 @@
     },
     "PL5420N1feOV-FDdE10HxclroHEqg-GqKD": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z",
+      "updatedAt": "2026-12-27T21:02:05.437Z",
       "items": [
         {
           "id": "Q7gZ-ubMTSA",
@@ -5525,7 +5525,7 @@
     },
     "PLQOAzzoGRT6s": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z",
+      "updatedAt": "2026-12-27T21:02:05.437Z",
       "items": [
         {
           "id": "TqJk7cQ72e0",
@@ -5804,33 +5804,33 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z"
+      "updatedAt": "2026-12-27T21:02:05.437Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z"
+      "updatedAt": "2026-12-27T21:02:05.437Z"
     },
     "collab:PLdqlxY9kSpe0": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z"
+      "updatedAt": "2026-12-27T21:02:05.437Z"
     },
     "collab:PL5420N1feOV-FDdE10HxclroHEqg-GqKD": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z"
+      "updatedAt": "2026-12-27T21:02:05.437Z"
     },
     "collab:PLQOAzzoGRT6s": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z"
+      "updatedAt": "2026-12-27T21:02:05.437Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:30.626Z"
+      "updatedAt": "2026-12-27T21:02:05.437Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-27T16:38:30.626Z",
-    "evaluatedAt": "2026-12-27T16:38:31.906Z"
+    "observedAt": "2026-12-27T21:02:05.437Z",
+    "evaluatedAt": "2026-12-27T21:02:06.549Z"
   }
 }

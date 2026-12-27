@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-27T16:38:26.937Z",
+  "updatedAt": "2026-12-27T21:02:02.698Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "c2rSWD1zRKVJ7kYHW_UaHMK-bR8",
+    "etag": "e-hnGOMwxks31ngYLDEnisLZDPk",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,7 +42,7 @@
       }
     },
     "statistics": {
-      "viewCount": "110256",
+      "viewCount": "110259",
       "subscriberCount": "518",
       "hiddenSubscriberCount": false,
       "videoCount": "918"
@@ -1220,8 +1220,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-27T16:38:26.937Z",
-    "expiresAt": "2026-12-27T17:23:26.937Z",
+    "checkedAt": "2026-12-27T21:02:02.698Z",
+    "expiresAt": "2026-12-27T21:47:02.698Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -3925,7 +3925,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5ueKJmBK4vCD_dfuZHrQKvjMlsQ",
+      "etag": "kRGHNzH8_FYgsm-SsCfDQ0pweqU",
       "id": "K0GtgIcNNB0",
       "snippet": {
         "publishedAt": "2026-11-27T18:15:32Z",
@@ -4003,7 +4003,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "525",
+        "viewCount": "527",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -19090,7 +19090,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vMg5_SalyHxZuscs1ADYVC9orng",
+      "etag": "EmtwMWjAWBEhaNV5K_1e61Qf0KQ",
       "id": "WrPDdHEnXLg",
       "snippet": {
         "publishedAt": "2026-03-12T05:02:07Z",
@@ -19175,7 +19175,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1553",
+        "viewCount": "1554",
         "likeCount": "48",
         "favoriteCount": "0",
         "commentCount": "9"
@@ -21693,7 +21693,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "G0mv4ZcXVUdsOpU1x5HzKS36deg",
+      "etag": "d2LVrBLPuhlV1acfeuCcWdqfUqI",
       "id": "zGMNuKOM6sA",
       "snippet": {
         "publishedAt": "2026-01-23T05:20:30Z",
@@ -37637,21 +37637,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:26.937Z"
+      "updatedAt": "2026-12-27T21:02:02.698Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:26.937Z"
+      "updatedAt": "2026-12-27T21:02:02.698Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T16:38:26.937Z"
+      "updatedAt": "2026-12-27T21:02:02.698Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-27T16:38:26.937Z",
-    "evaluatedAt": "2026-12-27T16:38:30.605Z"
+    "observedAt": "2026-12-27T21:02:02.698Z",
+    "evaluatedAt": "2026-12-27T21:02:05.420Z"
   }
 }

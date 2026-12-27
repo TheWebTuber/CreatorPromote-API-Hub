@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-27T09:27:32.257Z",
+  "updatedAt": "2026-12-27T16:38:26.937Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1220,8 +1220,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-27T09:27:32.257Z",
-    "expiresAt": "2026-12-27T10:12:32.257Z",
+    "checkedAt": "2026-12-27T16:38:26.937Z",
+    "expiresAt": "2026-12-27T17:23:26.937Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -19090,7 +19090,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "x_KjaJrjbw1hRg1l9w9woF4VW4s",
+      "etag": "vMg5_SalyHxZuscs1ADYVC9orng",
       "id": "WrPDdHEnXLg",
       "snippet": {
         "publishedAt": "2026-03-12T05:02:07Z",
@@ -19175,7 +19175,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1552",
+        "viewCount": "1553",
         "likeCount": "48",
         "favoriteCount": "0",
         "commentCount": "9"
@@ -30373,7 +30373,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "e4ReAmpqxRxg4D4Qumm5kpO8H7s",
+      "etag": "R8Y4u7uxZc2ZyvIqMvnfbMo1NVU",
       "id": "2QibFvA2vFE",
       "snippet": {
         "publishedAt": "2025-07-30T16:08:15Z",
@@ -30467,7 +30467,8 @@
         "localized": {
           "title": "Nadar en el pantano con caimanes",
           "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT1H33M12S",
@@ -37636,21 +37637,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T09:27:32.257Z"
+      "updatedAt": "2026-12-27T16:38:26.937Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T09:27:32.257Z"
+      "updatedAt": "2026-12-27T16:38:26.937Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T09:27:32.257Z"
+      "updatedAt": "2026-12-27T16:38:26.937Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-27T09:27:32.257Z",
-    "evaluatedAt": "2026-12-27T09:27:35.412Z"
+    "observedAt": "2026-12-27T16:38:26.937Z",
+    "evaluatedAt": "2026-12-27T16:38:30.605Z"
   }
 }

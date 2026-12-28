@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-28T01:04:44.495Z",
+  "updatedAt": "2026-12-28T08:06:11.925Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "tL10H9IYSx4grlTwVsW2ghhDqrA",
+    "etag": "DT9YMj8y6rc1yHBPUYJTi9Sij_I",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "73849",
+      "viewCount": "73865",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
       "videoCount": "218"
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "yDbCzOQy7zV8hfli3rtwwwlPxjc",
+      "etag": "3-FNX5mpeGqFfd66IoDNbKgAXo0",
       "id": "MONxa1P0LjY",
       "snippet": {
         "publishedAt": "2026-12-26T11:30:05Z",
@@ -130,7 +130,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "344",
+        "viewCount": "347",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -962,7 +962,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MONxa1P0LjY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MONxa1P0LjY",
-      "views": "344",
+      "views": "347",
       "live": false,
       "wasLive": false
     },
@@ -1263,8 +1263,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-28T01:04:44.495Z",
-    "expiresAt": "2026-12-28T01:49:44.495Z",
+    "checkedAt": "2026-12-28T08:06:11.925Z",
+    "expiresAt": "2026-12-28T08:51:11.925Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1275,7 +1275,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "yDbCzOQy7zV8hfli3rtwwwlPxjc",
+      "etag": "3-FNX5mpeGqFfd66IoDNbKgAXo0",
       "id": "MONxa1P0LjY",
       "snippet": {
         "publishedAt": "2026-12-26T11:30:05Z",
@@ -1341,7 +1341,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "344",
+        "viewCount": "347",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8602,21 +8602,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T01:04:44.495Z"
+      "updatedAt": "2026-12-28T08:06:11.925Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T01:04:44.495Z"
+      "updatedAt": "2026-12-28T08:06:11.925Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T01:04:44.495Z"
+      "updatedAt": "2026-12-28T08:06:11.925Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-28T01:04:44.495Z",
-    "evaluatedAt": "2026-12-28T01:04:45.377Z"
+    "observedAt": "2026-12-28T08:06:11.925Z",
+    "evaluatedAt": "2026-12-28T08:06:12.720Z"
   }
 }

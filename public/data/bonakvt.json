@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-27T21:02:06.550Z",
+  "updatedAt": "2026-12-28T01:04:44.495Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -64,7 +64,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "DKw6Ywy8TGyryNGDOxpp25rho-s",
+      "etag": "yDbCzOQy7zV8hfli3rtwwwlPxjc",
       "id": "MONxa1P0LjY",
       "snippet": {
         "publishedAt": "2026-12-26T11:30:05Z",
@@ -110,8 +110,7 @@
         "localized": {
           "title": "nautilus jungle OP?  #vtuber #leagueoflegends #fyp",
           "description": ""
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT40S",
@@ -131,7 +130,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "342",
+        "viewCount": "344",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -963,7 +962,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/MONxa1P0LjY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=MONxa1P0LjY",
-      "views": "342",
+      "views": "344",
       "live": false,
       "wasLive": false
     },
@@ -1264,8 +1263,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-27T21:02:06.550Z",
-    "expiresAt": "2026-12-27T21:47:06.550Z",
+    "checkedAt": "2026-12-28T01:04:44.495Z",
+    "expiresAt": "2026-12-28T01:49:44.495Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1276,7 +1275,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "DKw6Ywy8TGyryNGDOxpp25rho-s",
+      "etag": "yDbCzOQy7zV8hfli3rtwwwlPxjc",
       "id": "MONxa1P0LjY",
       "snippet": {
         "publishedAt": "2026-12-26T11:30:05Z",
@@ -1322,8 +1321,7 @@
         "localized": {
           "title": "nautilus jungle OP?  #vtuber #leagueoflegends #fyp",
           "description": ""
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT40S",
@@ -1343,7 +1341,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "342",
+        "viewCount": "344",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8604,21 +8602,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T21:02:06.550Z"
+      "updatedAt": "2026-12-28T01:04:44.495Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T21:02:06.550Z"
+      "updatedAt": "2026-12-28T01:04:44.495Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-27T21:02:06.550Z"
+      "updatedAt": "2026-12-28T01:04:44.495Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-27T21:02:06.550Z",
-    "evaluatedAt": "2026-12-27T21:02:07.409Z"
+    "observedAt": "2026-12-28T01:04:44.495Z",
+    "evaluatedAt": "2026-12-28T01:04:45.377Z"
   }
 }

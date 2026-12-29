@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-29T10:01:35.778Z",
+  "updatedAt": "2026-12-29T17:59:58.775Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "1PxUrwvEkdW1LjEn2oGPzvrY48M",
+    "etag": "yiTYfHHr23uTqOHWO2V4h9xJkIc",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1249096",
+      "viewCount": "1249218",
       "subscriberCount": "757",
       "hiddenSubscriberCount": false,
-      "videoCount": "3170"
+      "videoCount": "3171"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,77 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "bYz43lheg0JE-gBuxWDCJRrkF0g",
+      "etag": "QXuNEmMkVZanvo45P7Og3q2bYGc",
+      "id": "N_QIWARacMA",
+      "snippet": {
+        "publishedAt": "2026-12-29T10:04:13Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "A WANYAMA BANGER!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+        "description": "That's my GOAT!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "A WANYAMA BANGER!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+          "description": "That's my GOAT!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "749",
+        "likeCount": "8",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "IhC63UE83oMEjE7pQu2S9NZ5j9A",
       "id": "6kWOYgESQjQ",
       "snippet": {
         "publishedAt": "2026-12-29T09:52:56Z",
@@ -123,15 +193,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "36",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "SlTHcvHIJn2bwUbP_cVVGWsRNBw",
+      "etag": "fZEcxemPCXdqnGr_Xv5AuPAm1sw",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -206,7 +276,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "142",
+        "viewCount": "146",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -220,7 +290,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6Qhwlg9nFRuqrZRshAeEBfv--yQ",
+      "etag": "35hgowH1fyxEPXnOLHQ0BlLUsQw",
       "id": "FAHxKiiY0vQ",
       "snippet": {
         "publishedAt": "2026-12-28T10:13:26Z",
@@ -282,7 +352,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "793",
+        "viewCount": "790",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -290,7 +360,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "oDt_oM828uKRXcVUf7mOTaNDxEU",
+      "etag": "VGOmyCLtozPEvcjY6Q2eYfryYFw",
       "id": "feWtcFD6isk",
       "snippet": {
         "publishedAt": "2026-12-28T10:09:14Z",
@@ -352,15 +422,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "74",
+        "viewCount": "70",
         "likeCount": "1",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "hpuT8fN67KBSnwRPBiwKoluhZlw",
+      "etag": "YtQyLQ2bGpLs4Kd3ySdR4o3AuZM",
       "id": "ShMQEOk-IOQ",
       "snippet": {
         "publishedAt": "2026-12-27T10:15:59Z",
@@ -422,7 +492,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "854",
+        "viewCount": "961",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -430,7 +500,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YqXVS1-YMonTxAIPVAwGigvDwk8",
+      "etag": "JUEMmFIpohB6WWQJ-a_4U3jkSd0",
       "id": "o22g0ROJZ60",
       "snippet": {
         "publishedAt": "2026-12-27T10:10:07Z",
@@ -492,15 +562,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "406",
-        "likeCount": "4",
+        "viewCount": "416",
+        "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "zkpzV0F_-kioAS3c81qdHPUDFto",
+      "etag": "UhoLZtQ-rzHhUv9IDKyZRrlvJVk",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -578,7 +648,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "83",
+        "viewCount": "85",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4515,81 +4585,12 @@
         "scheduledStartTime": "2026-12-11T19:56:02Z",
         "scheduledEndTime": "2026-12-11T20:58:09Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "vONsrDe0np7Rs7TqwnAydGE4bpk",
-      "id": "XA5Zh4WjLxs",
-      "snippet": {
-        "publishedAt": "2026-12-11T10:28:22Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "THE EXTRA TIME HERO!?! | (FC27 PLAYER CAREER EPISODE 11)",
-        "description": "What's good everyone, it's your boy thedocrot, and we're THE EXTRA TIME HERO!?!\n\nIt's just what I do!\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/XA5Zh4WjLxs/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/XA5Zh4WjLxs/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/XA5Zh4WjLxs/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/XA5Zh4WjLxs/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/XA5Zh4WjLxs/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "THE EXTRA TIME HERO!?! | (FC27 PLAYER CAREER EPISODE 11)",
-          "description": "What's good everyone, it's your boy thedocrot, and we're THE EXTRA TIME HERO!?!\n\nIt's just what I do!\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT25M41S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "57",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "2"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "SlTHcvHIJn2bwUbP_cVVGWsRNBw",
+      "etag": "fZEcxemPCXdqnGr_Xv5AuPAm1sw",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -4664,7 +4665,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "142",
+        "viewCount": "146",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4678,7 +4679,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zkpzV0F_-kioAS3c81qdHPUDFto",
+      "etag": "UhoLZtQ-rzHhUv9IDKyZRrlvJVk",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -4756,7 +4757,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "83",
+        "viewCount": "85",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5133,6 +5134,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "N_QIWARacMA",
+      "title": "A WANYAMA BANGER!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+      "label": "YouTube",
+      "publishedAt": "2026-12-29T10:04:13Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT1M",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/N_QIWARacMA/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=N_QIWARacMA",
+      "views": "749",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "6kWOYgESQjQ",
       "title": "SHE SWUNG FOR THAT!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
       "label": "YouTube",
@@ -5145,7 +5163,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6kWOYgESQjQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6kWOYgESQjQ",
-      "views": "0",
+      "views": "36",
       "live": false,
       "wasLive": false
     },
@@ -5162,7 +5180,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "142",
+      "views": "146",
       "live": false,
       "wasLive": true
     },
@@ -5179,7 +5197,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/FAHxKiiY0vQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FAHxKiiY0vQ",
-      "views": "793",
+      "views": "790",
       "live": false,
       "wasLive": false
     },
@@ -5196,7 +5214,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/feWtcFD6isk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=feWtcFD6isk",
-      "views": "74",
+      "views": "70",
       "live": false,
       "wasLive": false
     },
@@ -5213,7 +5231,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/ShMQEOk-IOQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ShMQEOk-IOQ",
-      "views": "854",
+      "views": "961",
       "live": false,
       "wasLive": false
     },
@@ -5230,7 +5248,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/o22g0ROJZ60/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=o22g0ROJZ60",
-      "views": "406",
+      "views": "416",
       "live": false,
       "wasLive": false
     },
@@ -5247,7 +5265,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "83",
+      "views": "85",
       "live": false,
       "wasLive": true
     },
@@ -6134,23 +6152,6 @@
       "views": "37",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "XA5Zh4WjLxs",
-      "title": "THE EXTRA TIME HERO!?! | (FC27 PLAYER CAREER EPISODE 11)",
-      "label": "YouTube",
-      "publishedAt": "2026-12-11T10:28:22Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT25M41S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/XA5Zh4WjLxs/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=XA5Zh4WjLxs",
-      "views": "57",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -6167,7 +6168,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "142",
+      "views": "146",
       "live": false,
       "wasLive": true
     },
@@ -6184,7 +6185,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "83",
+      "views": "85",
       "live": false,
       "wasLive": true
     },
@@ -6271,7 +6272,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "142",
+      "views": "146",
       "live": false,
       "wasLive": true
     },
@@ -6288,7 +6289,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "83",
+      "views": "85",
       "live": false,
       "wasLive": true
     },
@@ -6364,8 +6365,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-29T10:01:35.778Z",
-    "expiresAt": "2026-12-29T10:46:35.778Z",
+    "checkedAt": "2026-12-29T17:59:58.775Z",
+    "expiresAt": "2026-12-29T18:44:58.775Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6376,7 +6377,77 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "bYz43lheg0JE-gBuxWDCJRrkF0g",
+      "etag": "QXuNEmMkVZanvo45P7Og3q2bYGc",
+      "id": "N_QIWARacMA",
+      "snippet": {
+        "publishedAt": "2026-12-29T10:04:13Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "A WANYAMA BANGER!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+        "description": "That's my GOAT!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/N_QIWARacMA/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "A WANYAMA BANGER!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
+          "description": "That's my GOAT!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT1M",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "749",
+        "likeCount": "8",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "IhC63UE83oMEjE7pQu2S9NZ5j9A",
       "id": "6kWOYgESQjQ",
       "snippet": {
         "publishedAt": "2026-12-29T09:52:56Z",
@@ -6438,15 +6509,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
+        "viewCount": "36",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "SlTHcvHIJn2bwUbP_cVVGWsRNBw",
+      "etag": "fZEcxemPCXdqnGr_Xv5AuPAm1sw",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -6521,7 +6592,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "142",
+        "viewCount": "146",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6535,7 +6606,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6Qhwlg9nFRuqrZRshAeEBfv--yQ",
+      "etag": "35hgowH1fyxEPXnOLHQ0BlLUsQw",
       "id": "FAHxKiiY0vQ",
       "snippet": {
         "publishedAt": "2026-12-28T10:13:26Z",
@@ -6597,7 +6668,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "793",
+        "viewCount": "790",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6605,7 +6676,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "oDt_oM828uKRXcVUf7mOTaNDxEU",
+      "etag": "VGOmyCLtozPEvcjY6Q2eYfryYFw",
       "id": "feWtcFD6isk",
       "snippet": {
         "publishedAt": "2026-12-28T10:09:14Z",
@@ -6667,15 +6738,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "74",
+        "viewCount": "70",
         "likeCount": "1",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "4"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "hpuT8fN67KBSnwRPBiwKoluhZlw",
+      "etag": "YtQyLQ2bGpLs4Kd3ySdR4o3AuZM",
       "id": "ShMQEOk-IOQ",
       "snippet": {
         "publishedAt": "2026-12-27T10:15:59Z",
@@ -6737,7 +6808,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "854",
+        "viewCount": "961",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6745,7 +6816,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YqXVS1-YMonTxAIPVAwGigvDwk8",
+      "etag": "JUEMmFIpohB6WWQJ-a_4U3jkSd0",
       "id": "o22g0ROJZ60",
       "snippet": {
         "publishedAt": "2026-12-27T10:10:07Z",
@@ -6807,15 +6878,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "406",
-        "likeCount": "4",
+        "viewCount": "416",
+        "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "zkpzV0F_-kioAS3c81qdHPUDFto",
+      "etag": "UhoLZtQ-rzHhUv9IDKyZRrlvJVk",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -6893,7 +6964,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "83",
+        "viewCount": "85",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17606,75 +17677,6 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "BQHQDCie6sPNVXJGMkb0LNqN0ZY",
-      "id": "vnWCf8PTbdw",
-      "snippet": {
-        "publishedAt": "2026-11-16T09:37:58Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "PURE 2V1!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel #horror",
-        "description": "Longest of days!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/vnWCf8PTbdw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/vnWCf8PTbdw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/vnWCf8PTbdw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/vnWCf8PTbdw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/vnWCf8PTbdw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "PURE 2V1!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel #horror",
-          "description": "Longest of days!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT23S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "98",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -17683,21 +17685,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T10:01:35.778Z"
+      "updatedAt": "2026-12-29T17:59:58.775Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T10:01:35.778Z"
+      "updatedAt": "2026-12-29T17:59:58.775Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T10:01:35.778Z"
+      "updatedAt": "2026-12-29T17:59:58.775Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-29T10:01:35.778Z",
-    "evaluatedAt": "2026-12-29T10:01:37.690Z"
+    "observedAt": "2026-12-29T17:59:58.775Z",
+    "evaluatedAt": "2026-12-29T18:00:01.422Z"
   }
 }

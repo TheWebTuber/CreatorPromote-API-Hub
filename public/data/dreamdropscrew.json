@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-29T18:00:01.434Z",
+  "updatedAt": "2026-12-29T23:37:10.494Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -62,7 +62,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "5HfxzD0KA1WLWKNY0GNf0R4D_Vk",
+      "etag": "x8ijTNLkHi-36G0wxYkccCA6DPY",
       "id": "DQ1y8ZGhjGk",
       "snippet": {
         "publishedAt": "2026-12-29T06:23:17Z",
@@ -129,7 +129,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "9",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -137,7 +137,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3tem_axzMTWZQizp1RwAL2Dogng",
+      "etag": "Tf8UyLwgQ8cMJTk4bxrCX9RuyNg",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -213,7 +213,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "145",
+        "viewCount": "158",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -517,7 +517,7 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "3tem_axzMTWZQizp1RwAL2Dogng",
+      "etag": "Tf8UyLwgQ8cMJTk4bxrCX9RuyNg",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -593,7 +593,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "145",
+        "viewCount": "158",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -975,7 +975,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/DQ1y8ZGhjGk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=DQ1y8ZGhjGk",
-      "views": "4",
+      "views": "9",
       "live": false,
       "wasLive": false
     },
@@ -992,7 +992,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "145",
+      "views": "158",
       "live": false,
       "wasLive": true
     },
@@ -1079,7 +1079,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "145",
+      "views": "158",
       "live": false,
       "wasLive": true
     },
@@ -1183,7 +1183,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "145",
+      "views": "158",
       "live": false,
       "wasLive": true
     },
@@ -1276,8 +1276,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-29T18:00:01.434Z",
-    "expiresAt": "2026-12-29T18:45:01.434Z",
+    "checkedAt": "2026-12-29T23:37:10.494Z",
+    "expiresAt": "2026-12-30T00:22:10.494Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1288,7 +1288,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "5HfxzD0KA1WLWKNY0GNf0R4D_Vk",
+      "etag": "x8ijTNLkHi-36G0wxYkccCA6DPY",
       "id": "DQ1y8ZGhjGk",
       "snippet": {
         "publishedAt": "2026-12-29T06:23:17Z",
@@ -1355,7 +1355,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "4",
+        "viewCount": "9",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1363,7 +1363,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3tem_axzMTWZQizp1RwAL2Dogng",
+      "etag": "Tf8UyLwgQ8cMJTk4bxrCX9RuyNg",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -1439,7 +1439,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "145",
+        "viewCount": "158",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -3446,7 +3446,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jmRcXSD1quSp7o3_PiUdYo1D3Oo",
+      "etag": "HHVzme7zbc58oU7vf81uR1WV49I",
       "id": "N5xIp-ljQYM",
       "snippet": {
         "publishedAt": "2026-12-03T17:35:01Z",
@@ -3912,7 +3912,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zu5wtIr4Xn-0jeZQ-8vYUCYIwdg",
+      "etag": "gboqjWYFwj5UX4xpBeIecAvyPxQ",
       "id": "gUG9Oa6mDZc",
       "snippet": {
         "publishedAt": "2026-11-28T05:55:52Z",
@@ -3988,7 +3988,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "k0vHtWt9oSA4S1_h_qGPN1PIq2k",
+      "etag": "Qa68DlsFPQxjycpxY0Vx1UKOIfY",
       "id": "x8zaJSwiysE",
       "snippet": {
         "publishedAt": "2026-11-28T05:38:23Z",
@@ -4064,7 +4064,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "xwSOayflTAMsM4R3qSHyxWuBacE",
+      "etag": "boVvf9Q0fFi50PoErDf4RB49Gv4",
       "id": "K0GtgIcNNB0",
       "snippet": {
         "publishedAt": "2026-11-27T18:15:32Z",
@@ -4142,7 +4142,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "531",
+        "viewCount": "532",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -37655,21 +37655,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:01.434Z"
+      "updatedAt": "2026-12-29T23:37:10.494Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:01.434Z"
+      "updatedAt": "2026-12-29T23:37:10.494Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:01.434Z"
+      "updatedAt": "2026-12-29T23:37:10.494Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-29T18:00:01.434Z",
-    "evaluatedAt": "2026-12-29T18:00:04.942Z"
+    "observedAt": "2026-12-29T23:37:10.494Z",
+    "evaluatedAt": "2026-12-29T23:37:13.965Z"
   }
 }

@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-29T18:00:06.235Z",
+  "updatedAt": "2026-12-29T23:37:15.349Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "IF43CDpLVHtj0wH7stSm655Gg14",
+    "etag": "svM5u-Vou0l23wcZ3nd5Eck8naA",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "73869",
+      "viewCount": "73870",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
       "videoCount": "218"
@@ -874,7 +874,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZzcDZk1yR7Thf4sdSITp4JPH_yg",
+      "etag": "AN1_61B2t34HkHoJbymJ1IKK1WA",
       "id": "xd36eXXJqu0",
       "snippet": {
         "publishedAt": "2026-11-15T05:06:35Z",
@@ -915,8 +915,7 @@
         "localized": {
           "title": "playing crack cocai-i mean league #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "und"
+        }
       },
       "contentDetails": {
         "duration": "PT2H19M43S",
@@ -1264,8 +1263,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-29T18:00:06.235Z",
-    "expiresAt": "2026-12-29T18:45:06.235Z",
+    "checkedAt": "2026-12-29T23:37:15.349Z",
+    "expiresAt": "2026-12-30T00:22:15.349Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2519,7 +2518,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZzcDZk1yR7Thf4sdSITp4JPH_yg",
+      "etag": "AN1_61B2t34HkHoJbymJ1IKK1WA",
       "id": "xd36eXXJqu0",
       "snippet": {
         "publishedAt": "2026-11-15T05:06:35Z",
@@ -2560,8 +2559,7 @@
         "localized": {
           "title": "playing crack cocai-i mean league #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "und"
+        }
       },
       "contentDetails": {
         "duration": "PT2H19M43S",
@@ -2741,7 +2739,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pdyAhaWItjVmSXDuri_EMTQkQ04",
+      "etag": "Iv_LRIg-j6upzeZSilEyJ5gpGAo",
       "id": "YDibgw7mSKI",
       "snippet": {
         "publishedAt": "2026-11-09T22:50:33Z",
@@ -2782,8 +2780,7 @@
         "localized": {
           "title": "why do I both love and hate this game #vtuber #leagueoflegends",
           "description": "Twitch stream here https://www.twitch.tv/bonakvt"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1H47M2S",
@@ -8605,21 +8602,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:06.235Z"
+      "updatedAt": "2026-12-29T23:37:15.349Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:06.235Z"
+      "updatedAt": "2026-12-29T23:37:15.349Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:06.235Z"
+      "updatedAt": "2026-12-29T23:37:15.349Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-29T18:00:06.235Z",
-    "evaluatedAt": "2026-12-29T18:00:07.565Z"
+    "observedAt": "2026-12-29T23:37:15.349Z",
+    "evaluatedAt": "2026-12-29T23:37:16.160Z"
   }
 }

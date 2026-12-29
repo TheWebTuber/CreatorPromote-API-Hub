@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-29T18:00:12.500Z",
+  "updatedAt": "2026-12-29T23:37:21.547Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-29T18:00:12.500Z",
-    "expiresAt": "2026-12-29T18:45:12.500Z",
+    "checkedAt": "2026-12-29T23:37:21.547Z",
+    "expiresAt": "2026-12-30T00:22:21.547Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -5758,7 +5758,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "y77FIPrOedQFk6hPGTb7IwvpBkU",
+      "etag": "23GMIbP8549wkdxEiyppJ9ccsog",
       "id": "42OgjFRDFak",
       "snippet": {
         "publishedAt": "2012-07-24T01:37:49Z",
@@ -5802,8 +5802,7 @@
         "localized": {
           "title": "Rainekitty and foam horns",
           "description": "Crappy phone video is crappy.\nSo I stopped by Rainekitty's location to talk a little about Yukata!Stuck while she was whittling away her Vriska horns out of foam. It was a glorious mess."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT37S",
@@ -6439,21 +6438,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:12.500Z"
+      "updatedAt": "2026-12-29T23:37:21.547Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:12.500Z"
+      "updatedAt": "2026-12-29T23:37:21.547Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T18:00:12.500Z"
+      "updatedAt": "2026-12-29T23:37:21.547Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-29T18:00:12.500Z",
-    "evaluatedAt": "2026-12-29T18:00:13.216Z"
+    "observedAt": "2026-12-29T23:37:21.547Z",
+    "evaluatedAt": "2026-12-29T23:37:22.244Z"
   }
 }

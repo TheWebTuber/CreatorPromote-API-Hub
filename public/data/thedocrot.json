@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-29T17:59:58.775Z",
+  "updatedAt": "2026-12-29T23:37:08.196Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "yiTYfHHr23uTqOHWO2V4h9xJkIc",
+    "etag": "citwWQq59fk9LVhWEyK_KSKDx7g",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -43,9 +43,9 @@
     },
     "statistics": {
       "viewCount": "1249218",
-      "subscriberCount": "757",
+      "subscriberCount": "758",
       "hiddenSubscriberCount": false,
-      "videoCount": "3171"
+      "videoCount": "3172"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,97 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "QXuNEmMkVZanvo45P7Og3q2bYGc",
+      "etag": "SiRejWjajOV5BwbMZwDz-mXjuGk",
+      "id": "-gdJlw6B3Bw",
+      "snippet": {
+        "publishedAt": "2026-12-29T23:20:56Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H21M11S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "29",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-29T18:27:39Z",
+        "actualEndTime": "2026-12-29T21:49:01Z",
+        "scheduledStartTime": "2026-12-29T18:27:25Z",
+        "scheduledEndTime": "2026-12-29T22:09:32Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "r23F2bWxN6PUsyhgaV5bJwgcDmE",
       "id": "N_QIWARacMA",
       "snippet": {
         "publishedAt": "2026-12-29T10:04:13Z",
@@ -123,7 +213,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "749",
+        "viewCount": "757",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -131,7 +221,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IhC63UE83oMEjE7pQu2S9NZ5j9A",
+      "etag": "P-h8rSgzS3zswZ4-idA1dFeHarE",
       "id": "6kWOYgESQjQ",
       "snippet": {
         "publishedAt": "2026-12-29T09:52:56Z",
@@ -193,15 +283,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "36",
-        "likeCount": "1",
+        "viewCount": "48",
+        "likeCount": "2",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "fZEcxemPCXdqnGr_Xv5AuPAm1sw",
+      "etag": "3KWypVD5XhmtpduY1O6c5tv0OTo",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -276,7 +366,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "146",
+        "viewCount": "151",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -430,7 +520,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YtQyLQ2bGpLs4Kd3ySdR4o3AuZM",
+      "etag": "Cgxoo14oYEn4JxBtvSQBraD29As",
       "id": "ShMQEOk-IOQ",
       "snippet": {
         "publishedAt": "2026-12-27T10:15:59Z",
@@ -471,8 +561,7 @@
         "localized": {
           "title": "WHY DO THEY SMACK IT TO MARS!?! #efootball #soccer #shorts #reels #entertainment #football #soccer",
           "description": "Like another football game..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT44S",
@@ -500,7 +589,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "JUEMmFIpohB6WWQJ-a_4U3jkSd0",
+      "etag": "k186dKvjmIksCwiuS_9Ssf5x7Zs",
       "id": "o22g0ROJZ60",
       "snippet": {
         "publishedAt": "2026-12-27T10:10:07Z",
@@ -541,8 +630,7 @@
         "localized": {
           "title": "MY BUDDY GOT ME!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "He earnt it!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT48S",
@@ -570,7 +658,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UhoLZtQ-rzHhUv9IDKyZRrlvJVk",
+      "etag": "1Ho3aI4ij72ruXnSZEIS9NtEzlc",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -648,7 +736,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "85",
+        "viewCount": "90",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -800,7 +888,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5L2Q527yNH6BBUpLLlRqvppZDiI",
+      "etag": "iOEyiROmIt-iSwSSzsE6Ve97TAc",
       "id": "e5wl-Rv39ho",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:32Z",
@@ -861,7 +949,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "167",
+        "viewCount": "168",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -869,7 +957,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-gmCuCfAhiQ-KRvL5E1BJ-iqbAo",
+      "etag": "XE3kv4Msj1Kv8fMc1uRhK58XG8E",
       "id": "kjk-hsVkU_M",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:30Z",
@@ -938,7 +1026,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "oFUiX0h8HL05bIB0IXuko_MFSz8",
+      "etag": "ZWVY2ULNQ70UvsjO0apuZie0flo",
       "id": "D6R7L_fiwK4",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:18Z",
@@ -3904,7 +3992,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DqxJj0fu-obqhf1S6hgN_QxJJ7Y",
+      "etag": "2Y63sE9dvxBKkuTDv2z1gEBqDcY",
       "id": "XaEIBmH-u4Y",
       "snippet": {
         "publishedAt": "2026-12-14T10:04:23Z",
@@ -3965,7 +4053,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "538",
+        "viewCount": "539",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4495,39 +4583,41 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
+    }
+  ],
+  "replays": [
     {
       "kind": "youtube#video",
-      "etag": "_8aHF41YTGrezEd6nYo6ZYLE4Bk",
-      "id": "aH-M3WguWnA",
+      "etag": "SiRejWjajOV5BwbMZwDz-mXjuGk",
+      "id": "-gdJlw6B3Bw",
       "snippet": {
-        "publishedAt": "2026-12-12T08:53:52Z",
+        "publishedAt": "2026-12-29T23:20:56Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+        "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/default.jpg",
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/sddefault.jpg",
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/aH-M3WguWnA/maxresdefault.jpg",
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -4551,13 +4641,13 @@
         "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
-          "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
+          "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
           "description": "GOOD VIBES!!! :)"
         },
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT42M40S",
+        "duration": "PT3H21M11S",
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
@@ -4574,23 +4664,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "37",
-        "likeCount": "2",
+        "viewCount": "29",
+        "likeCount": "4",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "0"
       },
       "liveStreamingDetails": {
-        "actualStartTime": "2026-12-11T19:56:16Z",
-        "actualEndTime": "2026-12-11T20:39:03Z",
-        "scheduledStartTime": "2026-12-11T19:56:02Z",
-        "scheduledEndTime": "2026-12-11T20:58:09Z"
+        "actualStartTime": "2026-12-29T18:27:39Z",
+        "actualEndTime": "2026-12-29T21:49:01Z",
+        "scheduledStartTime": "2026-12-29T18:27:25Z",
+        "scheduledEndTime": "2026-12-29T22:09:32Z"
       }
-    }
-  ],
-  "replays": [
+    },
     {
       "kind": "youtube#video",
-      "etag": "fZEcxemPCXdqnGr_Xv5AuPAm1sw",
+      "etag": "3KWypVD5XhmtpduY1O6c5tv0OTo",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -4665,7 +4753,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "146",
+        "viewCount": "151",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4679,7 +4767,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UhoLZtQ-rzHhUv9IDKyZRrlvJVk",
+      "etag": "1Ho3aI4ij72ruXnSZEIS9NtEzlc",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -4757,7 +4845,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "85",
+        "viewCount": "90",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5040,99 +5128,28 @@
         "scheduledStartTime": "2026-12-21T19:52:36Z",
         "scheduledEndTime": "2026-12-21T22:14:44Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "BMUxvwxAAEl2Bk4h7AFrKdpoJaY",
-      "id": "9ThAB7kMAaw",
-      "snippet": {
-        "publishedAt": "2026-12-21T20:27:52Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "A MINECRAFT CHRISTMAS SPECIAL!?! | Minecraft",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/9ThAB7kMAaw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/9ThAB7kMAaw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/9ThAB7kMAaw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/9ThAB7kMAaw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/9ThAB7kMAaw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#CHRISTMAS",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#MINECRAFT",
-          "#PS5Live",
-          "Minecraft",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "A MINECRAFT CHRISTMAS SPECIAL!?! | Minecraft",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT2H1M1S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "47",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-21T17:47:36Z",
-        "actualEndTime": "2026-12-21T19:48:35Z",
-        "scheduledStartTime": "2026-12-21T17:47:21Z",
-        "scheduledEndTime": "2026-12-21T20:09:29Z"
-      }
     }
   ],
   "live": null,
   "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "-gdJlw6B3Bw",
+      "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
+      "label": "YouTube",
+      "publishedAt": "2026-12-29T23:20:56Z",
+      "startedAt": "2026-12-29T18:27:39Z",
+      "endedAt": "2026-12-29T21:49:01Z",
+      "scheduledAt": "2026-12-29T18:27:25Z",
+      "duration": "PT3H21M11S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
+      "views": "29",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "N_QIWARacMA",
       "title": "A WANYAMA BANGER!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #reel",
@@ -5146,7 +5163,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/N_QIWARacMA/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=N_QIWARacMA",
-      "views": "749",
+      "views": "757",
       "live": false,
       "wasLive": false
     },
@@ -5163,7 +5180,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6kWOYgESQjQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6kWOYgESQjQ",
-      "views": "36",
+      "views": "48",
       "live": false,
       "wasLive": false
     },
@@ -5180,7 +5197,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "146",
+      "views": "151",
       "live": false,
       "wasLive": true
     },
@@ -5265,7 +5282,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "85",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -5316,7 +5333,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/e5wl-Rv39ho/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=e5wl-Rv39ho",
-      "views": "167",
+      "views": "168",
       "live": false,
       "wasLive": false
     },
@@ -6013,7 +6030,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/XaEIBmH-u4Y/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=XaEIBmH-u4Y",
-      "views": "538",
+      "views": "539",
       "live": false,
       "wasLive": false
     },
@@ -6135,26 +6152,26 @@
       "views": "1064",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "aH-M3WguWnA",
-      "title": "SCOOBY-DOO IS IN DEAD BY DAYLIGHT!?! | Dead By Daylight",
-      "label": "YouTube",
-      "publishedAt": "2026-12-12T08:53:52Z",
-      "startedAt": "2026-12-11T19:56:16Z",
-      "endedAt": "2026-12-11T20:39:03Z",
-      "scheduledAt": "2026-12-11T19:56:02Z",
-      "duration": "PT42M40S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/aH-M3WguWnA/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=aH-M3WguWnA",
-      "views": "37",
-      "live": false,
-      "wasLive": true
     }
   ],
   "latestLivestreams": [
+    {
+      "id": "-gdJlw6B3Bw",
+      "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
+      "label": "Livestream",
+      "publishedAt": "2026-12-29T23:20:56Z",
+      "startedAt": "2026-12-29T18:27:39Z",
+      "endedAt": "2026-12-29T21:49:01Z",
+      "scheduledAt": "2026-12-29T18:27:25Z",
+      "duration": "PT3H21M11S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
+      "views": "29",
+      "live": false,
+      "wasLive": true
+    },
     {
       "id": "6Zh2yvjjc9c",
       "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
@@ -6168,7 +6185,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "146",
+      "views": "151",
       "live": false,
       "wasLive": true
     },
@@ -6185,7 +6202,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "85",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -6237,29 +6254,29 @@
       "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
       "views": "192",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "9ThAB7kMAaw",
-      "title": "A MINECRAFT CHRISTMAS SPECIAL!?! | Minecraft",
-      "label": "Livestream",
-      "publishedAt": "2026-12-21T20:27:52Z",
-      "startedAt": "2026-12-21T17:47:36Z",
-      "endedAt": "2026-12-21T19:48:35Z",
-      "scheduledAt": "2026-12-21T17:47:21Z",
-      "duration": "PT2H1M1S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/9ThAB7kMAaw/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=9ThAB7kMAaw",
-      "views": "47",
       "live": false,
       "wasLive": true
     }
   ],
   "latestReplays": [
     {
+      "id": "-gdJlw6B3Bw",
+      "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
+      "label": "Replay",
+      "publishedAt": "2026-12-29T23:20:56Z",
+      "startedAt": "2026-12-29T18:27:39Z",
+      "endedAt": "2026-12-29T21:49:01Z",
+      "scheduledAt": "2026-12-29T18:27:25Z",
+      "duration": "PT3H21M11S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
+      "views": "29",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "6Zh2yvjjc9c",
       "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
       "label": "Replay",
@@ -6272,7 +6289,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "146",
+      "views": "151",
       "live": false,
       "wasLive": true
     },
@@ -6289,7 +6306,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "85",
+      "views": "90",
       "live": false,
       "wasLive": true
     },
@@ -6341,23 +6358,6 @@
       "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
       "views": "192",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "9ThAB7kMAaw",
-      "title": "A MINECRAFT CHRISTMAS SPECIAL!?! | Minecraft",
-      "label": "Replay",
-      "publishedAt": "2026-12-21T20:27:52Z",
-      "startedAt": "2026-12-21T17:47:36Z",
-      "endedAt": "2026-12-21T19:48:35Z",
-      "scheduledAt": "2026-12-21T17:47:21Z",
-      "duration": "PT2H1M1S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/9ThAB7kMAaw/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=9ThAB7kMAaw",
-      "views": "47",
       "live": false,
       "wasLive": true
     }
@@ -6365,8 +6365,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-29T17:59:58.775Z",
-    "expiresAt": "2026-12-29T18:44:58.775Z",
+    "checkedAt": "2026-12-29T23:37:08.196Z",
+    "expiresAt": "2026-12-30T00:22:08.196Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6377,7 +6377,97 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "QXuNEmMkVZanvo45P7Og3q2bYGc",
+      "etag": "SiRejWjajOV5BwbMZwDz-mXjuGk",
+      "id": "-gdJlw6B3Bw",
+      "snippet": {
+        "publishedAt": "2026-12-29T23:20:56Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/-gdJlw6B3Bw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H21M11S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "29",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-29T18:27:39Z",
+        "actualEndTime": "2026-12-29T21:49:01Z",
+        "scheduledStartTime": "2026-12-29T18:27:25Z",
+        "scheduledEndTime": "2026-12-29T22:09:32Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "r23F2bWxN6PUsyhgaV5bJwgcDmE",
       "id": "N_QIWARacMA",
       "snippet": {
         "publishedAt": "2026-12-29T10:04:13Z",
@@ -6439,7 +6529,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "749",
+        "viewCount": "757",
         "likeCount": "8",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6447,7 +6537,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IhC63UE83oMEjE7pQu2S9NZ5j9A",
+      "etag": "P-h8rSgzS3zswZ4-idA1dFeHarE",
       "id": "6kWOYgESQjQ",
       "snippet": {
         "publishedAt": "2026-12-29T09:52:56Z",
@@ -6509,15 +6599,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "36",
-        "likeCount": "1",
+        "viewCount": "48",
+        "likeCount": "2",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "fZEcxemPCXdqnGr_Xv5AuPAm1sw",
+      "etag": "3KWypVD5XhmtpduY1O6c5tv0OTo",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -6592,7 +6682,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "146",
+        "viewCount": "151",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6746,7 +6836,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "YtQyLQ2bGpLs4Kd3ySdR4o3AuZM",
+      "etag": "Cgxoo14oYEn4JxBtvSQBraD29As",
       "id": "ShMQEOk-IOQ",
       "snippet": {
         "publishedAt": "2026-12-27T10:15:59Z",
@@ -6787,8 +6877,7 @@
         "localized": {
           "title": "WHY DO THEY SMACK IT TO MARS!?! #efootball #soccer #shorts #reels #entertainment #football #soccer",
           "description": "Like another football game..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT44S",
@@ -6816,7 +6905,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "JUEMmFIpohB6WWQJ-a_4U3jkSd0",
+      "etag": "k186dKvjmIksCwiuS_9Ssf5x7Zs",
       "id": "o22g0ROJZ60",
       "snippet": {
         "publishedAt": "2026-12-27T10:10:07Z",
@@ -6857,8 +6946,7 @@
         "localized": {
           "title": "MY BUDDY GOT ME!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "He earnt it!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT48S",
@@ -6886,7 +6974,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "UhoLZtQ-rzHhUv9IDKyZRrlvJVk",
+      "etag": "1Ho3aI4ij72ruXnSZEIS9NtEzlc",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -6964,7 +7052,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "85",
+        "viewCount": "90",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7116,7 +7204,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "5L2Q527yNH6BBUpLLlRqvppZDiI",
+      "etag": "iOEyiROmIt-iSwSSzsE6Ve97TAc",
       "id": "e5wl-Rv39ho",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:32Z",
@@ -7177,7 +7265,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "167",
+        "viewCount": "168",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -7185,7 +7273,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-gmCuCfAhiQ-KRvL5E1BJ-iqbAo",
+      "etag": "XE3kv4Msj1Kv8fMc1uRhK58XG8E",
       "id": "kjk-hsVkU_M",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:30Z",
@@ -7254,7 +7342,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "oFUiX0h8HL05bIB0IXuko_MFSz8",
+      "etag": "ZWVY2ULNQ70UvsjO0apuZie0flo",
       "id": "D6R7L_fiwK4",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:18Z",
@@ -10220,7 +10308,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "DqxJj0fu-obqhf1S6hgN_QxJJ7Y",
+      "etag": "2Y63sE9dvxBKkuTDv2z1gEBqDcY",
       "id": "XaEIBmH-u4Y",
       "snippet": {
         "publishedAt": "2026-12-14T10:04:23Z",
@@ -10281,7 +10369,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "538",
+        "viewCount": "539",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -14464,7 +14552,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zpsGVecFSoHKICZTwioe_Q3vfJQ",
+      "etag": "TJs1276_zo3szpymrVX4kZ4UhL4",
       "id": "h9oPhonI-24",
       "snippet": {
         "publishedAt": "2026-11-28T10:16:51Z",
@@ -14533,7 +14621,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "0-tspcCHUXA8AsLylXl4XObhlhQ",
+      "etag": "xPFellAqV0wRPT7o4h3tQodJ-N8",
       "id": "gMESutv_gQc",
       "snippet": {
         "publishedAt": "2026-11-28T10:13:52Z",
@@ -14602,7 +14690,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "s5Y9kBq3eY5lc-4buf_oqkBj5-A",
+      "etag": "MESihvC3zXQrYO3GZk1l0Ei3Vxo",
       "id": "skOsWafUFdY",
       "snippet": {
         "publishedAt": "2026-11-27T23:13:36Z",
@@ -16403,7 +16491,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Hmz8G9Mf9dyJBp08qQEK5HK7I6o",
+      "etag": "lnttqCZnvQHVQiubLHC5XtRhiI8",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -16444,7 +16532,8 @@
         "localized": {
           "title": "WHY DO I KEEP GETTING INJURED!?! | (FC27 PLAYER CAREER EPISODE 8)",
           "description": "What's good everyone, it's your boy thedocrot, and WHY DO I KEEP GETTING INJURED!?!\n\nI actually don't understand it!\n\nLet me know what you thought anyway and what you would've done or what other games you might want me to play!\n\nThank you again for watching and I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n\n#eafc27 #fc27 #football #soccer #foryou #gaming #entertainment #playercareer #brighton #bhafc #brightonandhovealbion"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT21M30S",
@@ -16700,7 +16789,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TTpIJcIQg_cqVIHrSL7ljlnSUaM",
+      "etag": "rwz8jHv9171yex61FuL7Re2OWAY",
       "id": "niX2Ed_LY5Q",
       "snippet": {
         "publishedAt": "2026-11-19T11:39:14Z",
@@ -16741,8 +16830,7 @@
         "localized": {
           "title": "MY HARDEST WWE FIGHT IN HISTORY!?! | WWE2K26",
           "description": "What is good my people, it's your boy thedocrot and this time we are back with a WWE2K26 video!\n\nThis time it is a fight on my faction which took me FOREVER to win! \n\nAs you will be able to tell the quality isn't great as it was clipped from a stream but it felt like a moment that was worthy of its own video!\n\nLet me know if you want to see more WWE2K26 content, I have been trying to stream it once a week recently but if you would like to see any other content on it then comment down below!\n\nFor now though it has been your boy thedocrot, I hope you have an amazing day or an amazing evening and I shall see you all in the next one!\n\nLove and Peace my people!\n\n\n\n\n\n\n\n\n\n#wwe #wwe2k26 #wrestling #stephanievaquer #funny #wwefan #wrestler #wrestlinggame"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT21M4S",
@@ -17521,7 +17609,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "qcXF9LijmBCMCNaKTurfBWgb_Uw",
+      "etag": "Yj8VL50u_t6fCzAsErE7vFwlxxc",
       "id": "S4e6-yav3Y4",
       "snippet": {
         "publishedAt": "2026-11-16T20:33:38Z",
@@ -17580,7 +17668,7 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT2H6M54S",
+        "duration": "PT2H6M55S",
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
@@ -17608,75 +17696,6 @@
         "scheduledStartTime": "2026-11-16T17:00:28Z",
         "scheduledEndTime": "2026-11-16T19:02:35Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "3KeB62amWmvU_30kIwvLRxIsssE",
-      "id": "MQCq7s8tTZw",
-      "snippet": {
-        "publishedAt": "2026-11-16T09:40:39Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "I HAVEN'T HEARD THAT BEFORE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-        "description": "That's a new one!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/MQCq7s8tTZw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/MQCq7s8tTZw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/MQCq7s8tTZw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/MQCq7s8tTZw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/MQCq7s8tTZw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "I HAVEN'T HEARD THAT BEFORE!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-          "description": "That's a new one!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT15S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "137",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -17685,21 +17704,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T17:59:58.775Z"
+      "updatedAt": "2026-12-29T23:37:08.196Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T17:59:58.775Z"
+      "updatedAt": "2026-12-29T23:37:08.196Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-29T17:59:58.775Z"
+      "updatedAt": "2026-12-29T23:37:08.196Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-29T17:59:58.775Z",
-    "evaluatedAt": "2026-12-29T18:00:01.422Z"
+    "observedAt": "2026-12-29T23:37:08.196Z",
+    "evaluatedAt": "2026-12-29T23:37:10.486Z"
   }
 }

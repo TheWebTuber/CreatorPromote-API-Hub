@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-28T19:00:09.659Z",
+  "updatedAt": "2026-12-29T02:24:11.264Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "dyPW5M8k__825lo3YF_-rJak83A",
+    "etag": "r0KDD3Hv4ltX39x1mRH3FDh6vwI",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -45,7 +45,7 @@
       "viewCount": "1248011",
       "subscriberCount": "756",
       "hiddenSubscriberCount": false,
-      "videoCount": "3168"
+      "videoCount": "3169"
     },
     "brandingSettings": {
       "channel": {
@@ -61,36 +61,36 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "hWKiSb2iN7tD3BiwzFsgOHUAkOk",
+      "etag": "3dQgoFHJOKIlD1VuEqWwM4csKcU",
       "id": "6Zh2yvjjc9c",
       "snippet": {
-        "publishedAt": "2026-12-28T17:57:39Z",
+        "publishedAt": "2026-12-28T22:19:22Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/default.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/hqdefault.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/sddefault.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/maxresdefault.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -110,7 +110,7 @@
           "eFootball™"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
           "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
@@ -119,16 +119,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT3H33M54S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -136,22 +136,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "15",
-        "likeCount": "2",
+        "viewCount": "141",
+        "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-28T17:57:53Z",
+        "actualEndTime": "2026-12-28T21:31:55Z",
         "scheduledStartTime": "2026-12-28T17:57:38Z",
-        "scheduledEndTime": "2026-12-28T19:19:46Z",
-        "concurrentViewers": "3",
-        "activeLiveChatId": "Cg0KCzZaaDJ5dmpqYzljKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILNlpoMnl2ampjOWM"
+        "scheduledEndTime": "2026-12-28T21:39:46Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "NEr_uZbtTEbRDaXAMxg5JhEkOWk",
+      "etag": "N3Ccm0lw8l25_Z0wjszgl2iZcT8",
       "id": "FAHxKiiY0vQ",
       "snippet": {
         "publishedAt": "2026-12-28T10:13:26Z",
@@ -213,7 +212,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "754",
+        "viewCount": "792",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -361,7 +360,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "33hTsVCdFGydr59_wAbMB4fEXWs",
+      "etag": "iq79rrfDpNsPGg_YdwVI7hSz26U",
       "id": "o22g0ROJZ60",
       "snippet": {
         "publishedAt": "2026-12-27T10:10:07Z",
@@ -423,7 +422,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "382",
+        "viewCount": "398",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -431,7 +430,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3evVHfEir-YQ0Ry56eE_XXL57wY",
+      "etag": "2-LZu-W9MNFx4ml98OUx9Ol7zRg",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -509,7 +508,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "68",
+        "viewCount": "80",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -523,7 +522,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hWvlE5sdW9tZGWWb2neq5RgY00w",
+      "etag": "BZvqPZRovNpVy_zpSqXgnTDRoU0",
       "id": "gbyO7QDuanw",
       "snippet": {
         "publishedAt": "2026-12-26T10:13:16Z",
@@ -564,8 +563,7 @@
         "localized": {
           "title": "IT BOUNCED BACK TO THEM!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #short",
           "description": "That reminds me of a different football game..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT28S",
@@ -593,7 +591,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-RLZmdF1BLHk2Vp8xNZ82X9cJ-4",
+      "etag": "x8koMc4pDdj71dyZtuMYqW3PRAw",
       "id": "wB-L7BlbKH8",
       "snippet": {
         "publishedAt": "2026-12-26T10:10:22Z",
@@ -634,8 +632,7 @@
         "localized": {
           "title": "IS THAT MY BUDDY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "THAT LOOKS LIKE MY BUDDY!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1M",
@@ -663,7 +660,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BCgbeMuxNMYr0AQqOvN5pFLEJho",
+      "etag": "5L2Q527yNH6BBUpLLlRqvppZDiI",
       "id": "e5wl-Rv39ho",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:32Z",
@@ -724,7 +721,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "157",
+        "viewCount": "167",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -1008,7 +1005,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "U4pnrwjEFSWzA9ZhdA-n0mZJhbE",
+      "etag": "dudMsTdfc77_bDBDggHYHY0x1S8",
       "id": "YTEgkbV9WkQ",
       "snippet": {
         "publishedAt": "2026-12-24T09:56:08Z",
@@ -1237,7 +1234,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zkBivISuTN3ImwdiL2oySMHNftQ",
+      "etag": "2gc0nlYXcn40BX6oueHNu9jYmBI",
       "id": "-4A6GLRTsYY",
       "snippet": {
         "publishedAt": "2026-12-23T09:41:42Z",
@@ -1298,7 +1295,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1004",
+        "viewCount": "1005",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4591,7 +4588,96 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "3evVHfEir-YQ0Ry56eE_XXL57wY",
+      "etag": "3dQgoFHJOKIlD1VuEqWwM4csKcU",
+      "id": "6Zh2yvjjc9c",
+      "snippet": {
+        "publishedAt": "2026-12-28T22:19:22Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#EFOOTBALL",
+          "#ENTERTAINMENT",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#PS5Live",
+          "#SOCCER",
+          "PlayStation 5",
+          "Sony Interactive Entertainment",
+          "eFootball™"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H33M54S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "141",
+        "likeCount": "5",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-28T17:57:53Z",
+        "actualEndTime": "2026-12-28T21:31:55Z",
+        "scheduledStartTime": "2026-12-28T17:57:38Z",
+        "scheduledEndTime": "2026-12-28T21:39:46Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "2-LZu-W9MNFx4ml98OUx9Ol7zRg",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -4669,7 +4755,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "68",
+        "viewCount": "80",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5040,205 +5126,26 @@
         "scheduledStartTime": "2026-12-21T17:47:21Z",
         "scheduledEndTime": "2026-12-21T20:09:29Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "ycyuOcrUiHw_kBremslelWPPPpE",
-      "id": "g5YX74YHKao",
-      "snippet": {
-        "publishedAt": "2026-12-20T22:39:37Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "BACK ON DBD AGAIN!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/g5YX74YHKao/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/g5YX74YHKao/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/g5YX74YHKao/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/g5YX74YHKao/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/g5YX74YHKao/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "BACK ON DBD AGAIN!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT3H33S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "57",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-20T19:04:25Z",
-        "actualEndTime": "2026-12-20T22:05:06Z",
-        "scheduledStartTime": "2026-12-20T19:04:10Z",
-        "scheduledEndTime": "2026-12-20T22:26:18Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "hWKiSb2iN7tD3BiwzFsgOHUAkOk",
-    "id": "6Zh2yvjjc9c",
-    "snippet": {
-      "publishedAt": "2026-12-28T17:57:39Z",
-      "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-      "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
-      "description": "GOOD VIBES!!! :)",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/default.jpg?v=6b32a333",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg?v=6b32a333",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/hqdefault.jpg?v=6b32a333",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/sddefault.jpg?v=6b32a333",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/maxresdefault.jpg?v=6b32a333",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "the docrot",
-      "tags": [
-        "#EFOOTBALL",
-        "#ENTERTAINMENT",
-        "#FOOTBALL",
-        "#FORYOU",
-        "#FUNNY",
-        "#GAMING",
-        "#PS5Live",
-        "#SOCCER",
-        "PlayStation 5",
-        "Sony Interactive Entertainment",
-        "eFootball™"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-GB",
-      "localized": {
-        "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
-        "description": "GOOD VIBES!!! :)"
-      },
-      "defaultAudioLanguage": "en-GB"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "15",
-      "likeCount": "2",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-28T17:57:53Z",
-      "scheduledStartTime": "2026-12-28T17:57:38Z",
-      "scheduledEndTime": "2026-12-28T19:19:46Z",
-      "concurrentViewers": "3",
-      "activeLiveChatId": "Cg0KCzZaaDJ5dmpqYzljKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILNlpoMnl2ampjOWM"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
     {
       "id": "6Zh2yvjjc9c",
       "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
       "label": "YouTube",
-      "publishedAt": "2026-12-28T17:57:39Z",
+      "publishedAt": "2026-12-28T22:19:22Z",
       "startedAt": "2026-12-28T17:57:53Z",
-      "endedAt": null,
+      "endedAt": "2026-12-28T21:31:55Z",
       "scheduledAt": "2026-12-28T17:57:38Z",
-      "duration": "P0D",
+      "duration": "PT3H33M54S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg?v=6b32a333",
+      "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "15",
-      "live": true,
+      "views": "141",
+      "live": false,
       "wasLive": true
     },
     {
@@ -5254,7 +5161,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/FAHxKiiY0vQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FAHxKiiY0vQ",
-      "views": "754",
+      "views": "792",
       "live": false,
       "wasLive": false
     },
@@ -5305,7 +5212,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/o22g0ROJZ60/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=o22g0ROJZ60",
-      "views": "382",
+      "views": "398",
       "live": false,
       "wasLive": false
     },
@@ -5322,7 +5229,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "68",
+      "views": "80",
       "live": false,
       "wasLive": true
     },
@@ -5373,7 +5280,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/e5wl-Rv39ho/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=e5wl-Rv39ho",
-      "views": "157",
+      "views": "167",
       "live": false,
       "wasLive": false
     },
@@ -5509,7 +5416,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-4A6GLRTsYY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-4A6GLRTsYY",
-      "views": "1004",
+      "views": "1005",
       "live": false,
       "wasLive": false
     },
@@ -6250,17 +6157,17 @@
       "id": "6Zh2yvjjc9c",
       "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
       "label": "Livestream",
-      "publishedAt": "2026-12-28T17:57:39Z",
+      "publishedAt": "2026-12-28T22:19:22Z",
       "startedAt": "2026-12-28T17:57:53Z",
-      "endedAt": null,
+      "endedAt": "2026-12-28T21:31:55Z",
       "scheduledAt": "2026-12-28T17:57:38Z",
-      "duration": "P0D",
+      "duration": "PT3H33M54S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg?v=6b32a333",
+      "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "15",
-      "live": true,
+      "views": "141",
+      "live": false,
       "wasLive": true
     },
     {
@@ -6276,7 +6183,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "68",
+      "views": "80",
       "live": false,
       "wasLive": true
     },
@@ -6351,6 +6258,23 @@
   ],
   "latestReplays": [
     {
+      "id": "6Zh2yvjjc9c",
+      "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
+      "label": "Replay",
+      "publishedAt": "2026-12-28T22:19:22Z",
+      "startedAt": "2026-12-28T17:57:53Z",
+      "endedAt": "2026-12-28T21:31:55Z",
+      "scheduledAt": "2026-12-28T17:57:38Z",
+      "duration": "PT3H33M54S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
+      "views": "141",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "wfCnD_Y6jl0",
       "title": "DAY 2 (I THINK) OF TRYING TO WIN THE UCL WITH WREXHAM!?! | FC27 Manager Career Mode",
       "label": "Replay",
@@ -6363,7 +6287,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wfCnD_Y6jl0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wfCnD_Y6jl0",
-      "views": "68",
+      "views": "80",
       "live": false,
       "wasLive": true
     },
@@ -6434,46 +6358,13 @@
       "views": "47",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "g5YX74YHKao",
-      "title": "BACK ON DBD AGAIN!?! | Dead By Daylight",
-      "label": "Replay",
-      "publishedAt": "2026-12-20T22:39:37Z",
-      "startedAt": "2026-12-20T19:04:25Z",
-      "endedAt": "2026-12-20T22:05:06Z",
-      "scheduledAt": "2026-12-20T19:04:10Z",
-      "duration": "PT3H33S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/g5YX74YHKao/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=g5YX74YHKao",
-      "views": "57",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "6Zh2yvjjc9c",
-      "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
-      "label": "Live now",
-      "publishedAt": "2026-12-28T17:57:39Z",
-      "startedAt": "2026-12-28T17:57:53Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-28T17:57:38Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg?v=6b32a333",
-      "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "15",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-28T19:00:09.659Z",
-    "expiresAt": "2026-12-28T19:45:09.659Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-29T02:24:11.264Z",
+    "expiresAt": "2026-12-29T03:09:11.264Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6484,36 +6375,36 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "hWKiSb2iN7tD3BiwzFsgOHUAkOk",
+      "etag": "3dQgoFHJOKIlD1VuEqWwM4csKcU",
       "id": "6Zh2yvjjc9c",
       "snippet": {
-        "publishedAt": "2026-12-28T17:57:39Z",
+        "publishedAt": "2026-12-28T22:19:22Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/default.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/hqdefault.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/sddefault.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/maxresdefault.jpg?v=6b32a333",
+            "url": "https://i.ytimg.com/vi/6Zh2yvjjc9c/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -6533,7 +6424,7 @@
           "eFootball™"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
           "title": "TRYING TO GET A NEW MANAGER!?! | eFootball",
@@ -6542,16 +6433,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT3H33M54S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -6559,22 +6450,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "15",
-        "likeCount": "2",
+        "viewCount": "141",
+        "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-28T17:57:53Z",
+        "actualEndTime": "2026-12-28T21:31:55Z",
         "scheduledStartTime": "2026-12-28T17:57:38Z",
-        "scheduledEndTime": "2026-12-28T19:19:46Z",
-        "concurrentViewers": "3",
-        "activeLiveChatId": "Cg0KCzZaaDJ5dmpqYzljKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILNlpoMnl2ampjOWM"
+        "scheduledEndTime": "2026-12-28T21:39:46Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "NEr_uZbtTEbRDaXAMxg5JhEkOWk",
+      "etag": "N3Ccm0lw8l25_Z0wjszgl2iZcT8",
       "id": "FAHxKiiY0vQ",
       "snippet": {
         "publishedAt": "2026-12-28T10:13:26Z",
@@ -6636,7 +6526,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "754",
+        "viewCount": "792",
         "likeCount": "9",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6784,7 +6674,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "33hTsVCdFGydr59_wAbMB4fEXWs",
+      "etag": "iq79rrfDpNsPGg_YdwVI7hSz26U",
       "id": "o22g0ROJZ60",
       "snippet": {
         "publishedAt": "2026-12-27T10:10:07Z",
@@ -6846,7 +6736,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "382",
+        "viewCount": "398",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6854,7 +6744,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "3evVHfEir-YQ0Ry56eE_XXL57wY",
+      "etag": "2-LZu-W9MNFx4ml98OUx9Ol7zRg",
       "id": "wfCnD_Y6jl0",
       "snippet": {
         "publishedAt": "2026-12-26T22:55:40Z",
@@ -6932,7 +6822,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "68",
+        "viewCount": "80",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6946,7 +6836,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hWvlE5sdW9tZGWWb2neq5RgY00w",
+      "etag": "BZvqPZRovNpVy_zpSqXgnTDRoU0",
       "id": "gbyO7QDuanw",
       "snippet": {
         "publishedAt": "2026-12-26T10:13:16Z",
@@ -6987,8 +6877,7 @@
         "localized": {
           "title": "IT BOUNCED BACK TO THEM!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #short",
           "description": "That reminds me of a different football game..."
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT28S",
@@ -7016,7 +6905,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "-RLZmdF1BLHk2Vp8xNZ82X9cJ-4",
+      "etag": "x8koMc4pDdj71dyZtuMYqW3PRAw",
       "id": "wB-L7BlbKH8",
       "snippet": {
         "publishedAt": "2026-12-26T10:10:22Z",
@@ -7057,8 +6946,7 @@
         "localized": {
           "title": "IS THAT MY BUDDY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
           "description": "THAT LOOKS LIKE MY BUDDY!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1M",
@@ -7086,7 +6974,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BCgbeMuxNMYr0AQqOvN5pFLEJho",
+      "etag": "5L2Q527yNH6BBUpLLlRqvppZDiI",
       "id": "e5wl-Rv39ho",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:32Z",
@@ -7147,7 +7035,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "157",
+        "viewCount": "167",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -7431,7 +7319,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "U4pnrwjEFSWzA9ZhdA-n0mZJhbE",
+      "etag": "dudMsTdfc77_bDBDggHYHY0x1S8",
       "id": "YTEgkbV9WkQ",
       "snippet": {
         "publishedAt": "2026-12-24T09:56:08Z",
@@ -7660,7 +7548,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "zkBivISuTN3ImwdiL2oySMHNftQ",
+      "etag": "2gc0nlYXcn40BX6oueHNu9jYmBI",
       "id": "-4A6GLRTsYY",
       "snippet": {
         "publishedAt": "2026-12-23T09:41:42Z",
@@ -7721,7 +7609,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1004",
+        "viewCount": "1005",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -14662,7 +14550,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Wl4v6fruFYcmc3hOsaRnT7ls8gU",
+      "etag": "vJIq-dpX5K7Avn-Fl4IQd4H7dSc",
       "id": "3qXKXiEaHgs",
       "snippet": {
         "publishedAt": "2026-11-27T10:13:01Z",
@@ -14731,7 +14619,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "H9DNS67KzcHxD9_LTuFnoG6RDkU",
+      "etag": "ITWWTz4rdl0lxY6jFIVagec1WdQ",
       "id": "D5mHeWrLySc",
       "snippet": {
         "publishedAt": "2026-11-27T09:43:45Z",
@@ -14800,7 +14688,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "7dTr4z4WJkJxZftHFqr7vFYd0pY",
+      "etag": "FzWZe7pXCbyyoVdaG6fWlX-SXNA",
       "id": "q6PXt7FT3lE",
       "snippet": {
         "publishedAt": "2026-11-27T09:41:30Z",
@@ -14869,7 +14757,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TelifsOFt45E3WUrBu3_gKdqy9I",
+      "etag": "BWUBISTKF0K8WacHMsS3d86nw54",
       "id": "WPOGMb9rgrM",
       "snippet": {
         "publishedAt": "2026-11-26T22:26:27Z",
@@ -16968,7 +16856,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BLrtJpjPROKEoljCpSfX493rL7E",
+      "etag": "tjkWvc1mUtS0THVoBVPitG_fgJE",
       "id": "8ec7wR5ao2c",
       "snippet": {
         "publishedAt": "2026-11-18T10:35:00Z",
@@ -17009,8 +16897,7 @@
         "localized": {
           "title": "HALLOWEEN IS OVER!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
           "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT12M51S",
@@ -17815,21 +17702,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T19:00:09.659Z"
+      "updatedAt": "2026-12-29T02:24:11.264Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T19:00:09.659Z"
+      "updatedAt": "2026-12-29T02:24:11.264Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T19:00:09.659Z"
+      "updatedAt": "2026-12-29T02:24:11.264Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-28T19:00:09.659Z",
-    "evaluatedAt": "2026-12-28T19:00:12.391Z"
+    "observedAt": "2026-12-29T02:24:11.264Z",
+    "evaluatedAt": "2026-12-29T02:24:13.749Z"
   }
 }

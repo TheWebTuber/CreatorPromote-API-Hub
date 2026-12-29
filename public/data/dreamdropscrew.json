@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-28T19:00:12.407Z",
+  "updatedAt": "2026-12-29T02:24:13.763Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1220,8 +1220,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-28T19:00:12.407Z",
-    "expiresAt": "2026-12-28T19:45:12.407Z",
+    "checkedAt": "2026-12-29T02:24:13.763Z",
+    "expiresAt": "2026-12-29T03:09:13.763Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -2088,86 +2088,6 @@
         "actualStartTime": "2026-12-15T02:38:19Z",
         "actualEndTime": "2026-12-15T05:10:38Z",
         "scheduledStartTime": "2026-12-15T02:35:50Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "r-5jBBFZKPV4z95bw6yGv-gZP68",
-      "id": "anJmxqK0ol4",
-      "snippet": {
-        "publishedAt": "2026-12-15T02:36:19Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Will Maniac survive??? Sal Plays Wing Commander",
-        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/anJmxqK0ol4/default.jpg?v=6b23438b",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg?v=6b23438b",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/anJmxqK0ol4/hqdefault.jpg?v=6b23438b",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/anJmxqK0ol4/sddefault.jpg?v=6b23438b",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "gameplay",
-          "games",
-          "vtuber",
-          "png tuber",
-          "dungeons and dragons",
-          "dnd",
-          "d&d",
-          "role play",
-          "tabletop",
-          "roll20"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "upcoming",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Will Maniac survive??? Sal Plays Wing Commander",
-          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "activeLiveChatId": "Cg0KC2FuSm14cUswb2w0KicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILYW5KbXhxSzBvbDQ"
       }
     },
     {
@@ -3925,7 +3845,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "fhUKGNNi11keLoFvo81rcgYtepc",
+      "etag": "DaDb3BB7D7Dxh8VeBR7-j7SASOw",
       "id": "K0GtgIcNNB0",
       "snippet": {
         "publishedAt": "2026-11-27T18:15:32Z",
@@ -4015,7 +3935,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "EWCeS8fSO27ZK42NbusFyG3Ym2s",
+      "etag": "Md4TiGbjlVH5yscOUtbwVKiOaxo",
       "id": "uOKqIUcIgO0",
       "snippet": {
         "publishedAt": "2026-11-27T06:05:06Z",
@@ -30373,7 +30293,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "R8Y4u7uxZc2ZyvIqMvnfbMo1NVU",
+      "etag": "Zn1d06fw1fYgRwDU_JNnAfVjph8",
       "id": "2QibFvA2vFE",
       "snippet": {
         "publishedAt": "2025-07-30T16:08:15Z",
@@ -30467,8 +30387,7 @@
         "localized": {
           "title": "Nadar en el pantano con caimanes",
           "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT1H33M12S",
@@ -37629,6 +37548,126 @@
         "actualStartTime": "2025-05-14T00:59:08Z",
         "actualEndTime": "2025-05-14T02:54:06Z"
       }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "ISghusRcXqIOceX4EP6dI5PUBo0",
+      "id": "_GljGFRdlqQ",
+      "snippet": {
+        "publishedAt": "2025-05-13T04:35:58Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Going back to check on Dark Cacao",
+        "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/_GljGFRdlqQ/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/_GljGFRdlqQ/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/_GljGFRdlqQ/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/_GljGFRdlqQ/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "art stream",
+          "podcast",
+          "chatting",
+          "genshin",
+          "genshin impact",
+          "impact",
+          "star",
+          "rail",
+          "star rail",
+          "hoyo",
+          "late",
+          "nite",
+          "latenite",
+          "ff14",
+          "ffxiv",
+          "final",
+          "fantasy",
+          "Roblox",
+          "Kingdom hearts",
+          "kingdom",
+          "hearts",
+          "contents",
+          "we were here",
+          "zenless",
+          "zone",
+          "zero",
+          "zenless zone zero",
+          "doulingo",
+          ".hack",
+          ".hack//sign",
+          ".hack//infection",
+          "dot hack",
+          "minecraft",
+          "bedrock",
+          "learning chinese",
+          "learning spanish",
+          "chinese",
+          "spanish",
+          "bahamut",
+          "heavensward",
+          "hw",
+          "hwffxiv",
+          "monster",
+          "hunter",
+          "monster hunter",
+          "crk",
+          "cookie run kingdom",
+          "cookie run"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Going back to check on Dark Cacao",
+          "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT3H16M59S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "166",
+        "likeCount": "12",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2025-05-13T01:08:32Z",
+        "actualEndTime": "2025-05-13T04:25:26Z"
+      }
     }
   ],
   "playlists": [],
@@ -37637,21 +37676,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T19:00:12.407Z"
+      "updatedAt": "2026-12-29T02:24:13.763Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T19:00:12.407Z"
+      "updatedAt": "2026-12-29T02:24:13.763Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-28T19:00:12.407Z"
+      "updatedAt": "2026-12-29T02:24:13.763Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-28T19:00:12.407Z",
-    "evaluatedAt": "2026-12-28T19:00:16.882Z"
+    "observedAt": "2026-12-29T02:24:13.763Z",
+    "evaluatedAt": "2026-12-29T02:24:16.583Z"
   }
 }

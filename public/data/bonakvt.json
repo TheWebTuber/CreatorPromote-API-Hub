@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "bonakvt",
   "label": "BonakVT",
-  "updatedAt": "2026-12-30T03:45:03.748Z",
+  "updatedAt": "2026-12-30T11:19:03.134Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "svM5u-Vou0l23wcZ3nd5Eck8naA",
+    "etag": "VG-rMM3-DYr_zG1RCiIZJ7SpO90",
     "id": "UCKE1MnwHQBM8i7Or5K_zcmA",
     "snippet": {
       "title": "BonakVT",
@@ -43,7 +43,7 @@
       }
     },
     "statistics": {
-      "viewCount": "73870",
+      "viewCount": "73871",
       "subscriberCount": "103",
       "hiddenSubscriberCount": false,
       "videoCount": "218"
@@ -1263,8 +1263,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-30T03:45:03.748Z",
-    "expiresAt": "2026-12-30T04:30:03.748Z",
+    "checkedAt": "2026-12-30T11:19:03.134Z",
+    "expiresAt": "2026-12-30T12:04:03.134Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -8602,21 +8602,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T03:45:03.748Z"
+      "updatedAt": "2026-12-30T11:19:03.134Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T03:45:03.748Z"
+      "updatedAt": "2026-12-30T11:19:03.134Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T03:45:03.748Z"
+      "updatedAt": "2026-12-30T11:19:03.134Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-30T03:45:03.748Z",
-    "evaluatedAt": "2026-12-30T03:45:04.581Z"
+    "observedAt": "2026-12-30T11:19:03.134Z",
+    "evaluatedAt": "2026-12-30T11:19:03.880Z"
   }
 }

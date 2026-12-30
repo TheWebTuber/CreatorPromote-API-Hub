@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-30T03:44:58.837Z",
+  "updatedAt": "2026-12-30T11:18:58.918Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "mKgi1DXlwKxcWdlYjAW6rTtbBso",
+    "etag": "_vrFPQMchvCW_w_TWEIlEJyTSJw",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "110420",
+      "viewCount": "110447",
       "subscriberCount": "519",
       "hiddenSubscriberCount": false,
-      "videoCount": "920"
+      "videoCount": "921"
     },
     "brandingSettings": {
       "channel": {
@@ -62,7 +62,82 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "5zYQ3AIF6-6AM0GYOSp9Jq7R4BU",
+      "etag": "nMTc7cWMI4xEO7ZzJJPEAksGY44",
+      "id": "hmxtCvlsZd4",
+      "snippet": {
+        "publishedAt": "2026-12-30T04:34:55Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "(Portrait) Against a true Champion - Pokemon Shining Pearl",
+        "description": "Its us vs Cynthia...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "qhd": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/qhddefault.jpg",
+            "width": 2560,
+            "height": 1440
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "(Portrait) Against a true Champion - Pokemon Shining Pearl",
+          "description": "Its us vs Cynthia..."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT1H38M15S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "m8eqh0GF42Q3_H5TK8z-An7GaY0",
       "id": "VqtLc__MxkY",
       "snippet": {
         "publishedAt": "2026-12-30T01:58:57Z",
@@ -113,7 +188,7 @@
           "Vs. Cynthia"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
           "title": "Against a true Champion! - Pokemon Shining Pearl",
@@ -122,7 +197,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT1H39M47S",
         "dimension": "2d",
         "definition": "sd",
         "caption": "false",
@@ -139,20 +214,19 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "11",
+        "viewCount": "30",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-30T02:05:40Z",
-        "concurrentViewers": "3",
-        "activeLiveChatId": "Cg0KC1ZxdExjX19NeGtZKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILVnF0TGNfX014a1k"
+        "actualEndTime": "2026-12-30T03:45:27Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "t9u2yM-xkjZNw4s3qh36WaGK5pU",
+      "etag": "hLTPpK_8WH7-xCkoVHqVtTz3gfk",
       "id": "DQ1y8ZGhjGk",
       "snippet": {
         "publishedAt": "2026-12-29T06:23:17Z",
@@ -219,7 +293,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "12",
+        "viewCount": "16",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -227,7 +301,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "muBRMwYd9FZJbhyxpzIs1k0DXzw",
+      "etag": "Ol9C7rxoyY6babX0W4NX0MpFPdY",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -303,7 +377,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "160",
+        "viewCount": "161",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -460,60 +534,81 @@
         "actualEndTime": "2026-12-23T05:19:56Z",
         "scheduledStartTime": "2026-12-23T02:11:42Z"
       }
-    },
+    }
+  ],
+  "replays": [
     {
       "kind": "youtube#video",
-      "etag": "uDyZfmE5ew4_UKg0yIvTq9VORu8",
-      "id": "Lz78_KPKihY",
+      "etag": "m8eqh0GF42Q3_H5TK8z-An7GaY0",
+      "id": "VqtLc__MxkY",
       "snippet": {
-        "publishedAt": "2026-12-22T06:11:56Z",
+        "publishedAt": "2026-12-30T01:58:57Z",
         "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Trying pay off my debts, Gamble with your friends (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "title": "Against a true Champion! - Pokemon Shining Pearl",
+        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/Lz78_KPKihY/default.jpg",
+            "url": "https://i.ytimg.com/vi/VqtLc__MxkY/default.jpg?v=6b3466d8",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/Lz78_KPKihY/mqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg?v=6b3466d8",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/Lz78_KPKihY/hqdefault.jpg",
+            "url": "https://i.ytimg.com/vi/VqtLc__MxkY/hqdefault.jpg?v=6b3466d8",
             "width": 480,
             "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/VqtLc__MxkY/sddefault.jpg?v=6b3466d8",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/VqtLc__MxkY/maxresdefault.jpg?v=6b3466d8",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/VqtLc__MxkY/fhddefault.jpg?v=6b3466d8",
+            "width": 1920,
+            "height": 1080
           }
         },
         "channelTitle": "Dream Drops Crew",
         "tags": [
-          "gamble",
-          "friends",
-          "indie",
-          "game"
+          "gameplay",
+          "games",
+          "vtuber",
+          "png tuber",
+          "Pokemon",
+          "Shining Pearl",
+          "Switch",
+          "Vs. Cynthia"
         ],
         "categoryId": "20",
         "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
-          "title": "Trying pay off my debts, Gamble with your friends (Portrait)",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+          "title": "Against a true Champion! - Pokemon Shining Pearl",
+          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
         },
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "PT2H52M22S",
+        "duration": "PT1H39M47S",
         "dimension": "2d",
-        "definition": "hd",
+        "definition": "sd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "processed",
+        "uploadStatus": "uploaded",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -521,22 +616,19 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "226",
+        "viewCount": "30",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
-        "actualStartTime": "2026-12-22T02:14:02Z",
-        "actualEndTime": "2026-12-22T05:06:17Z",
-        "scheduledStartTime": "2026-12-22T02:08:50Z"
+        "actualStartTime": "2026-12-30T02:05:40Z",
+        "actualEndTime": "2026-12-30T03:45:27Z"
       }
-    }
-  ],
-  "replays": [
+    },
     {
       "kind": "youtube#video",
-      "etag": "muBRMwYd9FZJbhyxpzIs1k0DXzw",
+      "etag": "Ol9C7rxoyY6babX0W4NX0MpFPdY",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -612,7 +704,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "160",
+        "viewCount": "161",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -911,180 +1003,43 @@
         "actualEndTime": "2026-12-22T05:06:14Z",
         "scheduledStartTime": "2026-12-22T02:08:40Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "T_qzuO7Crbeiu3z73ihj7kZODUI",
-      "id": "6hT7HTbpGKE",
-      "snippet": {
-        "publishedAt": "2026-12-18T05:18:48Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Yes it's more Petit Planet",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/6hT7HTbpGKE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/6hT7HTbpGKE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/6hT7HTbpGKE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Yes it's more Petit Planet",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "PT2H16M39S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "68",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-18T02:39:28Z",
-        "actualEndTime": "2026-12-18T04:55:58Z",
-        "scheduledStartTime": "2026-12-18T02:37:55Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "5zYQ3AIF6-6AM0GYOSp9Jq7R4BU",
-    "id": "VqtLc__MxkY",
-    "snippet": {
-      "publishedAt": "2026-12-30T01:58:57Z",
-      "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-      "title": "Against a true Champion! - Pokemon Shining Pearl",
-      "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/VqtLc__MxkY/default.jpg?v=6b3466d8",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg?v=6b3466d8",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/VqtLc__MxkY/hqdefault.jpg?v=6b3466d8",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/VqtLc__MxkY/sddefault.jpg?v=6b3466d8",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/VqtLc__MxkY/maxresdefault.jpg?v=6b3466d8",
-          "width": 1280,
-          "height": 720
-        },
-        "fhd": {
-          "url": "https://i.ytimg.com/vi/VqtLc__MxkY/fhddefault.jpg?v=6b3466d8",
-          "width": 1920,
-          "height": 1080
-        }
-      },
-      "channelTitle": "Dream Drops Crew",
-      "tags": [
-        "gameplay",
-        "games",
-        "vtuber",
-        "png tuber",
-        "Pokemon",
-        "Shining Pearl",
-        "Switch",
-        "Vs. Cynthia"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-US",
-      "localized": {
-        "title": "Against a true Champion! - Pokemon Shining Pearl",
-        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-      },
-      "defaultAudioLanguage": "en-US"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "11",
-      "likeCount": "2",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-30T02:05:40Z",
-      "concurrentViewers": "3",
-      "activeLiveChatId": "Cg0KC1ZxdExjX19NeGtZKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILVnF0TGNfX014a1k"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
+    {
+      "id": "hmxtCvlsZd4",
+      "title": "(Portrait) Against a true Champion - Pokemon Shining Pearl",
+      "label": "YouTube",
+      "publishedAt": "2026-12-30T04:34:55Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT1H38M15S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/hmxtCvlsZd4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=hmxtCvlsZd4",
+      "views": "0",
+      "live": false,
+      "wasLive": false
+    },
     {
       "id": "VqtLc__MxkY",
       "title": "Against a true Champion! - Pokemon Shining Pearl",
       "label": "YouTube",
       "publishedAt": "2026-12-30T01:58:57Z",
       "startedAt": "2026-12-30T02:05:40Z",
-      "endedAt": null,
+      "endedAt": "2026-12-30T03:45:27Z",
       "scheduledAt": null,
-      "duration": "P0D",
+      "duration": "PT1H39M47S",
       "embeddable": true,
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg?v=6b3466d8",
       "url": "https://www.youtube.com/watch?v=VqtLc__MxkY",
-      "views": "11",
-      "live": true,
+      "views": "30",
+      "live": false,
       "wasLive": true
     },
     {
@@ -1100,7 +1055,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/DQ1y8ZGhjGk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=DQ1y8ZGhjGk",
-      "views": "12",
+      "views": "16",
       "live": false,
       "wasLive": false
     },
@@ -1117,7 +1072,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "160",
+      "views": "161",
       "live": false,
       "wasLive": true
     },
@@ -1154,23 +1109,6 @@
       "views": "371",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "Lz78_KPKihY",
-      "title": "Trying pay off my debts, Gamble with your friends (Portrait)",
-      "label": "YouTube",
-      "publishedAt": "2026-12-22T06:11:56Z",
-      "startedAt": "2026-12-22T02:14:02Z",
-      "endedAt": "2026-12-22T05:06:17Z",
-      "scheduledAt": "2026-12-22T02:08:50Z",
-      "duration": "PT2H52M22S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/Lz78_KPKihY/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Lz78_KPKihY",
-      "views": "226",
-      "live": false,
-      "wasLive": true
     }
   ],
   "latestLivestreams": [
@@ -1180,15 +1118,15 @@
       "label": "Livestream",
       "publishedAt": "2026-12-30T01:58:57Z",
       "startedAt": "2026-12-30T02:05:40Z",
-      "endedAt": null,
+      "endedAt": "2026-12-30T03:45:27Z",
       "scheduledAt": null,
-      "duration": "P0D",
+      "duration": "PT1H39M47S",
       "embeddable": true,
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg?v=6b3466d8",
       "url": "https://www.youtube.com/watch?v=VqtLc__MxkY",
-      "views": "11",
-      "live": true,
+      "views": "30",
+      "live": false,
       "wasLive": true
     },
     {
@@ -1204,7 +1142,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "160",
+      "views": "161",
       "live": false,
       "wasLive": true
     },
@@ -1279,6 +1217,23 @@
   ],
   "latestReplays": [
     {
+      "id": "VqtLc__MxkY",
+      "title": "Against a true Champion! - Pokemon Shining Pearl",
+      "label": "Replay",
+      "publishedAt": "2026-12-30T01:58:57Z",
+      "startedAt": "2026-12-30T02:05:40Z",
+      "endedAt": "2026-12-30T03:45:27Z",
+      "scheduledAt": null,
+      "duration": "PT1H39M47S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg?v=6b3466d8",
+      "url": "https://www.youtube.com/watch?v=VqtLc__MxkY",
+      "views": "30",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "anJmxqK0ol4",
       "title": "We get our Game On! - Lumen's call, a Yu-Gi-Oh! rougelike",
       "label": "Replay",
@@ -1291,7 +1246,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "160",
+      "views": "161",
       "live": false,
       "wasLive": true
     },
@@ -1362,46 +1317,13 @@
       "views": "26",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "6hT7HTbpGKE",
-      "title": "Yes it's more Petit Planet",
-      "label": "Replay",
-      "publishedAt": "2026-12-18T05:18:48Z",
-      "startedAt": "2026-12-18T02:39:28Z",
-      "endedAt": "2026-12-18T04:55:58Z",
-      "scheduledAt": "2026-12-18T02:37:55Z",
-      "duration": "PT2H16M39S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/6hT7HTbpGKE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=6hT7HTbpGKE",
-      "views": "68",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "VqtLc__MxkY",
-      "title": "Against a true Champion! - Pokemon Shining Pearl",
-      "label": "Live now",
-      "publishedAt": "2026-12-30T01:58:57Z",
-      "startedAt": "2026-12-30T02:05:40Z",
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg?v=6b3466d8",
-      "url": "https://www.youtube.com/watch?v=VqtLc__MxkY",
-      "views": "11",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-30T03:44:58.837Z",
-    "expiresAt": "2026-12-30T04:29:58.837Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-30T11:18:58.918Z",
+    "expiresAt": "2026-12-30T12:03:58.918Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1412,7 +1334,170 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "5zYQ3AIF6-6AM0GYOSp9Jq7R4BU",
+      "etag": "nMTc7cWMI4xEO7ZzJJPEAksGY44",
+      "id": "hmxtCvlsZd4",
+      "snippet": {
+        "publishedAt": "2026-12-30T04:34:55Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "(Portrait) Against a true Champion - Pokemon Shining Pearl",
+        "description": "Its us vs Cynthia...",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          },
+          "qhd": {
+            "url": "https://i.ytimg.com/vi/hmxtCvlsZd4/qhddefault.jpg",
+            "width": 2560,
+            "height": 1440
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "(Portrait) Against a true Champion - Pokemon Shining Pearl",
+          "description": "Its us vs Cynthia..."
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "PT1H38M15S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "ospSHb_NPMvjhBRJyT1hvmPYHpE",
+      "id": "gEO6rtAebYk",
+      "snippet": {
+        "publishedAt": "2026-12-30T03:46:01Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Against a true Champion! - Pokemon Shining Pearl",
+        "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/gEO6rtAebYk/default.jpg?v=6b347e79",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/gEO6rtAebYk/mqdefault.jpg?v=6b347e79",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/gEO6rtAebYk/hqdefault.jpg?v=6b347e79",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/gEO6rtAebYk/sddefault.jpg?v=6b347e79",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/gEO6rtAebYk/maxresdefault.jpg?v=6b347e79",
+            "width": 1280,
+            "height": 720
+          },
+          "fhd": {
+            "url": "https://i.ytimg.com/vi/gEO6rtAebYk/fhddefault.jpg?v=6b347e79",
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "vtuber",
+          "png tuber",
+          "Pokemon",
+          "Shining Pearl",
+          "Switch",
+          "Vs. Cynthia"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "upcoming",
+        "defaultLanguage": "en-US",
+        "localized": {
+          "title": "Against a true Champion! - Pokemon Shining Pearl",
+          "description": "The Crew's individual channels! \n\nDepresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
+        },
+        "defaultAudioLanguage": "en-US"
+      },
+      "contentDetails": {
+        "duration": "P0D",
+        "dimension": "2d",
+        "definition": "sd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "uploaded",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "0",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "activeLiveChatId": "Cg0KC2dFTzZydEFlYllrKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILZ0VPNnJ0QWViWWs"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "m8eqh0GF42Q3_H5TK8z-An7GaY0",
       "id": "VqtLc__MxkY",
       "snippet": {
         "publishedAt": "2026-12-30T01:58:57Z",
@@ -1463,7 +1548,7 @@
           "Vs. Cynthia"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-US",
         "localized": {
           "title": "Against a true Champion! - Pokemon Shining Pearl",
@@ -1472,7 +1557,7 @@
         "defaultAudioLanguage": "en-US"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT1H39M47S",
         "dimension": "2d",
         "definition": "sd",
         "caption": "false",
@@ -1489,20 +1574,19 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "11",
+        "viewCount": "30",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-30T02:05:40Z",
-        "concurrentViewers": "3",
-        "activeLiveChatId": "Cg0KC1ZxdExjX19NeGtZKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILVnF0TGNfX014a1k"
+        "actualEndTime": "2026-12-30T03:45:27Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "t9u2yM-xkjZNw4s3qh36WaGK5pU",
+      "etag": "hLTPpK_8WH7-xCkoVHqVtTz3gfk",
       "id": "DQ1y8ZGhjGk",
       "snippet": {
         "publishedAt": "2026-12-29T06:23:17Z",
@@ -1569,7 +1653,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "12",
+        "viewCount": "16",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1577,7 +1661,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "muBRMwYd9FZJbhyxpzIs1k0DXzw",
+      "etag": "Ol9C7rxoyY6babX0W4NX0MpFPdY",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -1653,7 +1737,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "160",
+        "viewCount": "161",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -12112,7 +12196,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "iTL1uZ9EZCfUHjYvpPIDeIUATxg",
+      "etag": "hZHOocZ3F-xBD5AMSBscOtPqCTc",
       "id": "3Qy8q69ey9w",
       "snippet": {
         "publishedAt": "2026-08-28T04:07:03Z",
@@ -23133,7 +23217,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "j2sq_DbiyrNhLRNGWZlAdkBKNPk",
+      "etag": "IhR65M0W7yxjck1411IoaAJNJM0",
       "id": "08q1BhMoPNA",
       "snippet": {
         "publishedAt": "2025-12-18T05:05:36Z",
@@ -23218,7 +23302,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "196",
+        "viewCount": "197",
         "likeCount": "11",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -37496,251 +37580,6 @@
         "actualStartTime": "2025-05-16T00:58:14Z",
         "actualEndTime": "2025-05-16T01:40:26Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "S7U0dxLfGYy8iFv2tecNARleds4",
-      "id": "CCPlnwXSS7s",
-      "snippet": {
-        "publishedAt": "2025-05-15T17:13:52Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Drawing stuff!",
-        "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/CCPlnwXSS7s/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/CCPlnwXSS7s/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/CCPlnwXSS7s/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/CCPlnwXSS7s/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "gameplay",
-          "games",
-          "art stream",
-          "podcast",
-          "chatting",
-          "genshin",
-          "genshin impact",
-          "impact",
-          "star",
-          "rail",
-          "star rail",
-          "hoyo",
-          "late",
-          "nite",
-          "latenite",
-          "ff14",
-          "ffxiv",
-          "final",
-          "fantasy",
-          "Roblox",
-          "Kingdom hearts",
-          "kingdom",
-          "hearts",
-          "contents",
-          "we were here",
-          "zenless",
-          "zone",
-          "zero",
-          "zenless zone zero",
-          "doulingo",
-          ".hack",
-          ".hack//sign",
-          ".hack//infection",
-          "dot hack",
-          "minecraft",
-          "bedrock",
-          "learning chinese",
-          "learning spanish",
-          "chinese",
-          "spanish",
-          "bahamut",
-          "heavensward",
-          "hw",
-          "hwffxiv",
-          "monster",
-          "hunter",
-          "monster hunter",
-          "crk",
-          "cookie run kingdom",
-          "cookie run"
-        ],
-        "categoryId": "24",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Drawing stuff!",
-          "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT1H53M11S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "41",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2025-05-15T03:11:05Z",
-        "actualEndTime": "2025-05-15T05:04:10Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "qnDCo7OcWqZ3YpS6I26N9sKMo9U",
-      "id": "sTQuO-y4FU4",
-      "snippet": {
-        "publishedAt": "2025-05-15T15:10:25Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Still trying to prove Albedo's innocence",
-        "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/sTQuO-y4FU4/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/sTQuO-y4FU4/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/sTQuO-y4FU4/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/sTQuO-y4FU4/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/sTQuO-y4FU4/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "tags": [
-          "gameplay",
-          "games",
-          "art stream",
-          "podcast",
-          "chatting",
-          "genshin",
-          "genshin impact",
-          "impact",
-          "star",
-          "rail",
-          "star rail",
-          "hoyo",
-          "late",
-          "nite",
-          "latenite",
-          "ff14",
-          "ffxiv",
-          "final",
-          "fantasy",
-          "Roblox",
-          "Kingdom hearts",
-          "kingdom",
-          "hearts",
-          "contents",
-          "we were here",
-          "zenless",
-          "zone",
-          "zero",
-          "zenless zone zero",
-          "doulingo",
-          ".hack",
-          ".hack//sign",
-          ".hack//infection",
-          "dot hack",
-          "minecraft",
-          "bedrock",
-          "learning chinese",
-          "learning spanish",
-          "chinese",
-          "spanish",
-          "bahamut",
-          "heavensward",
-          "hw",
-          "hwffxiv",
-          "monster",
-          "hunter",
-          "monster hunter",
-          "crk",
-          "cookie run kingdom",
-          "cookie run"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "Still trying to prove Albedo's innocence",
-          "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT1H52M42S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "30",
-        "likeCount": "7",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2025-05-15T01:04:55Z",
-        "actualEndTime": "2025-05-15T02:57:31Z"
-      }
     }
   ],
   "playlists": [],
@@ -37749,21 +37588,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T03:44:58.837Z"
+      "updatedAt": "2026-12-30T11:18:58.918Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T03:44:58.837Z"
+      "updatedAt": "2026-12-30T11:18:58.918Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T03:44:58.837Z"
+      "updatedAt": "2026-12-30T11:18:58.918Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-30T03:44:58.837Z",
-    "evaluatedAt": "2026-12-30T03:45:02.294Z"
+    "observedAt": "2026-12-30T11:18:58.918Z",
+    "evaluatedAt": "2026-12-30T11:19:02.045Z"
   }
 }

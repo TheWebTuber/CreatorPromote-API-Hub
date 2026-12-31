@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "salahare",
   "label": "Salahare",
-  "updatedAt": "2026-12-31T06:20:04.050Z",
+  "updatedAt": "2026-12-31T14:55:01.214Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1496,8 +1496,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-31T06:20:04.050Z",
-    "expiresAt": "2026-12-31T07:05:04.050Z",
+    "checkedAt": "2026-12-31T14:55:01.214Z",
+    "expiresAt": "2026-12-31T15:40:01.214Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -5022,7 +5022,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "eLzraLgCMfqFyH-cXA9BRaRDvgw",
+      "etag": "bgaxGX_lxwesuvxUpxPWYrouq00",
       "id": "D0re9cyjp_w",
       "snippet": {
         "publishedAt": "2016-02-26T22:00:57Z",
@@ -5073,7 +5073,8 @@
         "localized": {
           "title": "Sal explains how eyes work",
           "description": "-- Watch live at http://www.twitch.tv/salaharedrawstoo"
-        }
+        },
+        "defaultAudioLanguage": "en"
       },
       "contentDetails": {
         "duration": "PT5M1S",
@@ -6438,21 +6439,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-31T06:20:04.050Z"
+      "updatedAt": "2026-12-31T14:55:01.214Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-31T06:20:04.050Z"
+      "updatedAt": "2026-12-31T14:55:01.214Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-31T06:20:04.050Z"
+      "updatedAt": "2026-12-31T14:55:01.214Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-31T06:20:04.050Z",
-    "evaluatedAt": "2026-12-31T06:20:04.593Z"
+    "observedAt": "2026-12-31T14:55:01.214Z",
+    "evaluatedAt": "2026-12-31T14:55:02.066Z"
   }
 }

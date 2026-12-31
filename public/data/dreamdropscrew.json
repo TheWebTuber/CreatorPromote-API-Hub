@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "dreamdropscrew",
   "label": "Dream Drops Crew",
-  "updatedAt": "2026-12-31T00:04:56.251Z",
+  "updatedAt": "2026-12-31T06:19:55.475Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "hy0HZZrLKVLQFAoW4ymEqIIhCHQ",
+    "etag": "JxlUqKihqOxVUnKDZwvSF13kVO4",
     "id": "UCuK6uJXgGlJd4TLNjTwtluA",
     "snippet": {
       "title": "Dream Drops Crew",
@@ -42,7 +42,7 @@
       }
     },
     "statistics": {
-      "viewCount": "110489",
+      "viewCount": "110507",
       "subscriberCount": "519",
       "hiddenSubscriberCount": false,
       "videoCount": "922"
@@ -62,7 +62,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "TFIaMcCXU7AkYM4WNftxxJitTgA",
+      "etag": "4-AXlTPBfSHm2GyFx9OqLqwtEqQ",
       "id": "VqtLc__MxkY",
       "snippet": {
         "publishedAt": "2026-12-30T19:46:59Z",
@@ -139,7 +139,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "31",
+        "viewCount": "32",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -151,7 +151,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "cXGkdjn-HceXD5xBlDcYkE_efm4",
+      "etag": "MWUhG0F_2gtLInvDG5PsajEQJVI",
       "id": "hmxtCvlsZd4",
       "snippet": {
         "publishedAt": "2026-12-30T04:34:55Z",
@@ -218,15 +218,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
+        "viewCount": "3",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "sqRXKuDqrkCgg7hU2JRqJ53f2-c",
+      "etag": "kkXFN5qTxksgph0GFyfUUtrZxvk",
       "id": "DQ1y8ZGhjGk",
       "snippet": {
         "publishedAt": "2026-12-29T06:23:17Z",
@@ -293,7 +293,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "23",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -301,7 +301,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TNfrbAncLkfn92KWJZlR_Ce4WSk",
+      "etag": "CQHGi4BNtQYNyMqtLy8Gkdb8e6c",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -377,7 +377,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "170",
+        "viewCount": "171",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -539,7 +539,7 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "TFIaMcCXU7AkYM4WNftxxJitTgA",
+      "etag": "4-AXlTPBfSHm2GyFx9OqLqwtEqQ",
       "id": "VqtLc__MxkY",
       "snippet": {
         "publishedAt": "2026-12-30T19:46:59Z",
@@ -616,7 +616,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "31",
+        "viewCount": "32",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -628,7 +628,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TNfrbAncLkfn92KWJZlR_Ce4WSk",
+      "etag": "CQHGi4BNtQYNyMqtLy8Gkdb8e6c",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -704,7 +704,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "170",
+        "viewCount": "171",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1021,7 +1021,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=VqtLc__MxkY",
-      "views": "31",
+      "views": "32",
       "live": false,
       "wasLive": true
     },
@@ -1038,7 +1038,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/hmxtCvlsZd4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=hmxtCvlsZd4",
-      "views": "2",
+      "views": "3",
       "live": false,
       "wasLive": false
     },
@@ -1055,7 +1055,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/DQ1y8ZGhjGk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=DQ1y8ZGhjGk",
-      "views": "19",
+      "views": "23",
       "live": false,
       "wasLive": false
     },
@@ -1072,7 +1072,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "170",
+      "views": "171",
       "live": false,
       "wasLive": true
     },
@@ -1125,7 +1125,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=VqtLc__MxkY",
-      "views": "31",
+      "views": "32",
       "live": false,
       "wasLive": true
     },
@@ -1142,7 +1142,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "170",
+      "views": "171",
       "live": false,
       "wasLive": true
     },
@@ -1229,7 +1229,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/VqtLc__MxkY/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=VqtLc__MxkY",
-      "views": "31",
+      "views": "32",
       "live": false,
       "wasLive": true
     },
@@ -1246,7 +1246,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/anJmxqK0ol4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=anJmxqK0ol4",
-      "views": "170",
+      "views": "171",
       "live": false,
       "wasLive": true
     },
@@ -1322,8 +1322,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-31T00:04:56.251Z",
-    "expiresAt": "2026-12-31T00:49:56.251Z",
+    "checkedAt": "2026-12-31T06:19:55.475Z",
+    "expiresAt": "2026-12-31T07:04:55.475Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1334,135 +1334,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "IF1UKy08ltlf-bN3GH2kaEL9tXQ",
-      "id": "dn7SF4-fshM",
-      "snippet": {
-        "publishedAt": "2026-12-30T20:51:48Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Change name here (Portrait)",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/dn7SF4-fshM/default.jpg?v=6b356ee6",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/dn7SF4-fshM/mqdefault.jpg?v=6b356ee6",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/dn7SF4-fshM/hqdefault.jpg?v=6b356ee6",
-            "width": 480,
-            "height": 360
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "categoryId": "20",
-        "liveBroadcastContent": "upcoming",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Change name here (Portrait)",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "scheduledStartTime": "2026-12-30T20:51:48Z",
-        "activeLiveChatId": "Cg0KC2RuN1NGNC1mc2hNKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILZG43U0Y0LWZzaE0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "KLrd-oEtWSkK3a3xdU36wQd_ets",
-      "id": "2yTFVjknMpc",
-      "snippet": {
-        "publishedAt": "2026-12-30T20:51:38Z",
-        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
-        "title": "Change name here",
-        "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/2yTFVjknMpc/default.jpg?v=6b356edd",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/2yTFVjknMpc/mqdefault.jpg?v=6b356edd",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/2yTFVjknMpc/hqdefault.jpg?v=6b356edd",
-            "width": 480,
-            "height": 360
-          }
-        },
-        "channelTitle": "Dream Drops Crew",
-        "categoryId": "20",
-        "liveBroadcastContent": "upcoming",
-        "defaultLanguage": "en-US",
-        "localized": {
-          "title": "Change name here",
-          "description": "The Crew's individual channels! \n\nDaddy Depresso:\nhttps://www.youtube.com/@daddydepresso\n(Depresso is also available as a Game/Dungeon master. For more information, please email josephpenax@gmail.com )\n\nCrystal's Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nBlackjack's Channel:\nhttps://www.youtube.com/@blackjacksetzer\n\nPortal Master of Games channel:\nhttps://www.youtube.com/@PMOG\n\n\n\n-------------------------------------------------------------------------------------------------------------------------------------------\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\n---------------------------------------------------------------\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\n------------------------------------------------------------------------------------------------------------------------------------------\n\nFollow us on Tiktok\n@DreamDropsCrew\n\nCheck out our fan made website!: \nhttps://creatorpromote.com/dreamdropscrew/"
-        },
-        "defaultAudioLanguage": "en-US"
-      },
-      "contentDetails": {
-        "duration": "P0D",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "0",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "scheduledStartTime": "2026-12-30T20:51:37Z",
-        "activeLiveChatId": "Cg0KCzJ5VEZWamtuTXBjKicKGFVDdUs2dUpYZ0dsSmQ0VExOalR3dGx1QRILMnlURlZqa25NcGM"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "TFIaMcCXU7AkYM4WNftxxJitTgA",
+      "etag": "4-AXlTPBfSHm2GyFx9OqLqwtEqQ",
       "id": "VqtLc__MxkY",
       "snippet": {
         "publishedAt": "2026-12-30T19:46:59Z",
@@ -1539,7 +1411,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "31",
+        "viewCount": "32",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1551,7 +1423,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "cXGkdjn-HceXD5xBlDcYkE_efm4",
+      "etag": "MWUhG0F_2gtLInvDG5PsajEQJVI",
       "id": "hmxtCvlsZd4",
       "snippet": {
         "publishedAt": "2026-12-30T04:34:55Z",
@@ -1618,8 +1490,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2",
-        "likeCount": "0",
+        "viewCount": "3",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
@@ -1714,7 +1586,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "sqRXKuDqrkCgg7hU2JRqJ53f2-c",
+      "etag": "kkXFN5qTxksgph0GFyfUUtrZxvk",
       "id": "DQ1y8ZGhjGk",
       "snippet": {
         "publishedAt": "2026-12-29T06:23:17Z",
@@ -1781,7 +1653,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "19",
+        "viewCount": "23",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1789,7 +1661,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "TNfrbAncLkfn92KWJZlR_Ce4WSk",
+      "etag": "CQHGi4BNtQYNyMqtLy8Gkdb8e6c",
       "id": "anJmxqK0ol4",
       "snippet": {
         "publishedAt": "2026-12-29T06:21:36Z",
@@ -1865,7 +1737,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "170",
+        "viewCount": "171",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -12092,7 +11964,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "WpoDzI6h7oI1H6pYVG5Q5oJp2LQ",
+      "etag": "RwvEu83FNxR1ht4HZXMxjuRC11s",
       "id": "HRLpD8oE8FI",
       "snippet": {
         "publishedAt": "2026-09-02T17:22:17Z",
@@ -19655,7 +19527,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "fNBls1DE6rS_EhybAllE6oqOwoc",
+      "etag": "EOeK38demVIl1sIlm27OaBfwUH4",
       "id": "WrPDdHEnXLg",
       "snippet": {
         "publishedAt": "2026-03-12T05:02:07Z",
@@ -19740,7 +19612,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1556",
+        "viewCount": "1557",
         "likeCount": "48",
         "favoriteCount": "0",
         "commentCount": "9"
@@ -37468,6 +37340,246 @@
         "actualStartTime": "2025-05-16T03:07:54Z",
         "actualEndTime": "2025-05-16T05:04:36Z"
       }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "C6kj8lvAnYM26J0Yofs5FDKuavw",
+      "id": "NzMnlf91q4g",
+      "snippet": {
+        "publishedAt": "2025-05-16T15:08:41Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Telling the princess to \"excuse me\" pt",
+        "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/NzMnlf91q4g/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/NzMnlf91q4g/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/NzMnlf91q4g/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/NzMnlf91q4g/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "art stream",
+          "podcast",
+          "chatting",
+          "genshin",
+          "genshin impact",
+          "impact",
+          "star",
+          "rail",
+          "star rail",
+          "hoyo",
+          "late",
+          "nite",
+          "latenite",
+          "ff14",
+          "ffxiv",
+          "final",
+          "fantasy",
+          "Roblox",
+          "Kingdom hearts",
+          "kingdom",
+          "hearts",
+          "contents",
+          "we were here",
+          "zenless",
+          "zone",
+          "zero",
+          "zenless zone zero",
+          "doulingo",
+          ".hack",
+          ".hack//sign",
+          ".hack//infection",
+          "dot hack",
+          "minecraft",
+          "bedrock",
+          "learning chinese",
+          "learning spanish",
+          "chinese",
+          "spanish",
+          "bahamut",
+          "heavensward",
+          "hw",
+          "hwffxiv",
+          "monster",
+          "hunter",
+          "monster hunter",
+          "crk",
+          "cookie run kingdom",
+          "cookie run"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Telling the princess to \"excuse me\" pt",
+          "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT1H14M45S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "49",
+        "likeCount": "5",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2025-05-16T01:43:37Z",
+        "actualEndTime": "2025-05-16T02:58:14Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "qQGITc7K6HBTshF7MgS5rXgp8l0",
+      "id": "OZxZfWqWniY",
+      "snippet": {
+        "publishedAt": "2025-05-16T13:51:19Z",
+        "channelId": "UCuK6uJXgGlJd4TLNjTwtluA",
+        "title": "Telling the princess to \"excuse me\"",
+        "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/OZxZfWqWniY/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/OZxZfWqWniY/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/OZxZfWqWniY/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/OZxZfWqWniY/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          }
+        },
+        "channelTitle": "Dream Drops Crew",
+        "tags": [
+          "gameplay",
+          "games",
+          "art stream",
+          "podcast",
+          "chatting",
+          "genshin",
+          "genshin impact",
+          "impact",
+          "star",
+          "rail",
+          "star rail",
+          "hoyo",
+          "late",
+          "nite",
+          "latenite",
+          "ff14",
+          "ffxiv",
+          "final",
+          "fantasy",
+          "Roblox",
+          "Kingdom hearts",
+          "kingdom",
+          "hearts",
+          "contents",
+          "we were here",
+          "zenless",
+          "zone",
+          "zero",
+          "zenless zone zero",
+          "doulingo",
+          ".hack",
+          ".hack//sign",
+          ".hack//infection",
+          "dot hack",
+          "minecraft",
+          "bedrock",
+          "learning chinese",
+          "learning spanish",
+          "chinese",
+          "spanish",
+          "bahamut",
+          "heavensward",
+          "hw",
+          "hwffxiv",
+          "monster",
+          "hunter",
+          "monster hunter",
+          "crk",
+          "cookie run kingdom",
+          "cookie run"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "Telling the princess to \"excuse me\"",
+          "description": "Crystal’s Channel:\nhttps://www.youtube.com/@Crystalsdreamdrops\n\nSalahare’s Channel:\nhttps://www.youtube.com/@Salahare\n\nTwitch Channel:\nhttps://www.twitch.tv/dreamdropsdrifters\n\nJoin our Discord!\nhttps://discord.gg/vYk7fXn9Qc\n\nDonate at Streamlabs:\nhttps://streamlabs.com/jdsdreamdrops\n\nPatreon:\npatreon.com/DreamDropsDrifters\n\nFollow us on Tiktok\n@DreamDropsCrew"
+        }
+      },
+      "contentDetails": {
+        "duration": "PT42M6S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "46",
+        "likeCount": "4",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2025-05-16T00:58:14Z",
+        "actualEndTime": "2025-05-16T01:40:26Z"
+      }
     }
   ],
   "playlists": [],
@@ -37476,21 +37588,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-31T00:04:56.251Z"
+      "updatedAt": "2026-12-31T06:19:55.475Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-31T00:04:56.251Z"
+      "updatedAt": "2026-12-31T06:19:55.475Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-31T00:04:56.251Z"
+      "updatedAt": "2026-12-31T06:19:55.475Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-31T00:04:56.251Z",
-    "evaluatedAt": "2026-12-31T00:04:59.465Z"
+    "observedAt": "2026-12-31T06:19:55.475Z",
+    "evaluatedAt": "2026-12-31T06:19:57.941Z"
   }
 }

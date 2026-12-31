@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "portalmasterofgames",
   "label": "Portal Master Of Games",
-  "updatedAt": "2026-12-30T18:43:18.428Z",
+  "updatedAt": "2026-12-31T00:05:04.400Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -65,7 +65,7 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "zgY8Wx4FqimCccgs_F4-7wnLpqs",
+      "etag": "EIpjWQKC0Cx9HGUDnT3OA2W7rvE",
       "id": "ob6KeU55RlU",
       "snippet": {
         "publishedAt": "2026-12-26T19:52:33Z",
@@ -132,7 +132,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "57",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -539,7 +539,7 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "zgY8Wx4FqimCccgs_F4-7wnLpqs",
+      "etag": "EIpjWQKC0Cx9HGUDnT3OA2W7rvE",
       "id": "ob6KeU55RlU",
       "snippet": {
         "publishedAt": "2026-12-26T19:52:33Z",
@@ -606,7 +606,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "57",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1026,7 +1026,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/ob6KeU55RlU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ob6KeU55RlU",
-      "views": "56",
+      "views": "57",
       "live": false,
       "wasLive": true
     },
@@ -1130,7 +1130,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/ob6KeU55RlU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ob6KeU55RlU",
-      "views": "56",
+      "views": "57",
       "live": false,
       "wasLive": true
     },
@@ -1234,7 +1234,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/ob6KeU55RlU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ob6KeU55RlU",
-      "views": "56",
+      "views": "57",
       "live": false,
       "wasLive": true
     },
@@ -1327,8 +1327,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2026-12-30T18:43:18.428Z",
-    "expiresAt": "2026-12-30T19:28:18.428Z",
+    "checkedAt": "2026-12-31T00:05:04.400Z",
+    "expiresAt": "2026-12-31T00:50:04.400Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -1339,7 +1339,7 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "zgY8Wx4FqimCccgs_F4-7wnLpqs",
+      "etag": "EIpjWQKC0Cx9HGUDnT3OA2W7rvE",
       "id": "ob6KeU55RlU",
       "snippet": {
         "publishedAt": "2026-12-26T19:52:33Z",
@@ -1406,7 +1406,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "56",
+        "viewCount": "57",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4888,7 +4888,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "h8Dkof7vK-pE03GAROSUIJwpZqs",
+      "etag": "0qUCCFPLHspEVSMJC6ZClFua8VE",
       "id": "rTV71pKWIgg",
       "snippet": {
         "publishedAt": "2026-05-15T23:39:45Z",
@@ -4950,7 +4950,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "90",
+        "viewCount": "95",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8838,21 +8838,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T18:43:18.428Z"
+      "updatedAt": "2026-12-31T00:05:04.400Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T18:43:18.428Z"
+      "updatedAt": "2026-12-31T00:05:04.400Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T18:43:18.428Z"
+      "updatedAt": "2026-12-31T00:05:04.400Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-30T18:43:18.428Z",
-    "evaluatedAt": "2026-12-30T18:43:19.492Z"
+    "observedAt": "2026-12-31T00:05:04.400Z",
+    "evaluatedAt": "2026-12-31T00:05:05.246Z"
   }
 }

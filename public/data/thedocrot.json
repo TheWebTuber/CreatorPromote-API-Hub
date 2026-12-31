@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2026-12-30T18:43:07.741Z",
+  "updatedAt": "2026-12-31T00:04:54.422Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "MFtaHmiGa9URgwwX3dfMW7Xml-o",
+    "etag": "A2e7LfzTJxlf9in-Wp19vtuaVC0",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -45,7 +45,7 @@
       "viewCount": "1250373",
       "subscriberCount": "758",
       "hiddenSubscriberCount": false,
-      "videoCount": "3175"
+      "videoCount": "3176"
     },
     "brandingSettings": {
       "channel": {
@@ -61,36 +61,36 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "RcGjc_tznIcY8atTnFi05ns9YW0",
+      "etag": "vitMyF9nzfGa4808Vf-epCtqbbk",
       "id": "U10AoQlGYHg",
       "snippet": {
-        "publishedAt": "2026-12-30T17:49:11Z",
+        "publishedAt": "2026-12-30T23:53:50Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/default.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/hqdefault.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/sddefault.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/maxresdefault.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -113,7 +113,7 @@
           "Sony Interactive Entertainment"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
           "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
@@ -122,16 +122,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT3H44M49S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -139,22 +139,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "6",
-        "likeCount": "2",
+        "viewCount": "38",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-30T17:49:24Z",
+        "actualEndTime": "2026-12-30T21:34:12Z",
         "scheduledStartTime": "2026-12-30T17:49:10Z",
-        "scheduledEndTime": "2026-12-30T18:51:17Z",
-        "concurrentViewers": "2",
-        "activeLiveChatId": "Cg0KC1UxMEFvUWxHWUhnKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILVTEwQW9RbEdZSGc"
+        "scheduledEndTime": "2026-12-30T21:51:17Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "6nLZjlCNlrkB71pYqv0tdng3M4k",
+      "etag": "657YQi3Jbal1HEpDbd5pwI3MzU4",
       "id": "xqqFzBdh6FI",
       "snippet": {
         "publishedAt": "2026-12-30T11:55:45Z",
@@ -216,15 +215,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "786",
-        "likeCount": "10",
+        "viewCount": "806",
+        "likeCount": "11",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "3"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "eL3gRbhJ02ujTjuoEL-dBuzBC0g",
+      "etag": "cCtJLLKygrCKDBqrzuC7SvWTw9M",
       "id": "IIJ67skY1SQ",
       "snippet": {
         "publishedAt": "2026-12-30T11:51:34Z",
@@ -286,7 +285,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "25",
+        "viewCount": "34",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -294,7 +293,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "bQmT8Khlts_TRA4Gfl13iLYgeYo",
+      "etag": "OfEHSzNhLmw04MSGylP4hGtU6GE",
       "id": "wbybQf9cQrE",
       "snippet": {
         "publishedAt": "2026-12-30T11:48:50Z",
@@ -356,7 +355,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -364,7 +363,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "E4LeIfygcF25-6hAx4AgBm1TrgE",
+      "etag": "xOFCjGe70dmXFJOrq7lAzctq03s",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -440,7 +439,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "48",
+        "viewCount": "51",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -524,7 +523,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vcEfcymiH2zotdd_MLu6IzcVUNQ",
+      "etag": "YQVaaS0u44NodSHLgfvynUyMLKU",
       "id": "6kWOYgESQjQ",
       "snippet": {
         "publishedAt": "2026-12-29T09:52:56Z",
@@ -586,7 +585,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "267",
+        "viewCount": "299",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -594,7 +593,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "LwsVd7zmQrDxV0RFwgqDFKuye5Q",
+      "etag": "ew-ghIvnAB7UrV_GGONRNUoKc0M",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -669,7 +668,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "158",
+        "viewCount": "159",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -683,7 +682,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "35hgowH1fyxEPXnOLHQ0BlLUsQw",
+      "etag": "fa11BaxcCfPJme4S7-NzNVeCGR0",
       "id": "FAHxKiiY0vQ",
       "snippet": {
         "publishedAt": "2026-12-28T10:13:26Z",
@@ -724,8 +723,7 @@
         "localized": {
           "title": "THAT'S SO UNLUCKY!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer",
           "description": "They defended well to be fair!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT25S",
@@ -1053,7 +1051,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BZvqPZRovNpVy_zpSqXgnTDRoU0",
+      "etag": "EO7VRZWPycKliGckWveSqAGBN6I",
       "id": "gbyO7QDuanw",
       "snippet": {
         "publishedAt": "2026-12-26T10:13:16Z",
@@ -1122,7 +1120,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "x8koMc4pDdj71dyZtuMYqW3PRAw",
+      "etag": "d2EZYNoxxoDbk2vidRA3ekd7xb0",
       "id": "wB-L7BlbKH8",
       "snippet": {
         "publishedAt": "2026-12-26T10:10:22Z",
@@ -1834,7 +1832,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "f3elBNdThBT798oniYM_QYTj4Qo",
+      "etag": "GHL5M7fPi3ER68nn2vSOmaBuj7Q",
       "id": "WoYfvqHl1t4",
       "snippet": {
         "publishedAt": "2026-12-23T09:30:21Z",
@@ -1895,7 +1893,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "105",
+        "viewCount": "106",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -2222,7 +2220,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BMUxvwxAAEl2Bk4h7AFrKdpoJaY",
+      "etag": "mqbkv46hcWSwPKmmHbhAOG_6e1Y",
       "id": "9ThAB7kMAaw",
       "snippet": {
         "publishedAt": "2026-12-21T20:27:52Z",
@@ -2296,10 +2294,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "47",
+        "viewCount": "48",
         "likeCount": "2",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-21T17:47:36Z",
@@ -4594,7 +4592,99 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "E4LeIfygcF25-6hAx4AgBm1TrgE",
+      "etag": "vitMyF9nzfGa4808Vf-epCtqbbk",
+      "id": "U10AoQlGYHg",
+      "snippet": {
+        "publishedAt": "2026-12-30T23:53:50Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#ENTERTAINMENT",
+          "#FC",
+          "#FC27",
+          "#FOOTBALL",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#MANAGERCAREER",
+          "#PS5Live",
+          "#SOCCER",
+          "#WREXHAM",
+          "EA SPORTS FC 27",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT3H44M49S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "38",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-30T17:49:24Z",
+        "actualEndTime": "2026-12-30T21:34:12Z",
+        "scheduledStartTime": "2026-12-30T17:49:10Z",
+        "scheduledEndTime": "2026-12-30T21:51:17Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "xOFCjGe70dmXFJOrq7lAzctq03s",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -4670,7 +4760,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "48",
+        "viewCount": "51",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4684,7 +4774,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "LwsVd7zmQrDxV0RFwgqDFKuye5Q",
+      "etag": "ew-ghIvnAB7UrV_GGONRNUoKc0M",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -4759,7 +4849,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "158",
+        "viewCount": "159",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5045,207 +5135,26 @@
         "scheduledStartTime": "2026-12-22T18:01:05Z",
         "scheduledEndTime": "2026-12-22T23:03:13Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "rsEwHJGZcbeqERfO-Gsw_ZM-1Y0",
-      "id": "pbteVjYmaSE",
-      "snippet": {
-        "publishedAt": "2026-12-21T22:08:15Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/pbteVjYmaSE/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#EFOOTBALL",
-          "#ENTERTAINMENT",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "PlayStation 5",
-          "Sony Interactive Entertainment",
-          "eFootball™"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT2H6M4S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "192",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "4"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-21T19:52:52Z",
-        "actualEndTime": "2026-12-21T21:58:54Z",
-        "scheduledStartTime": "2026-12-21T19:52:36Z",
-        "scheduledEndTime": "2026-12-21T22:14:44Z"
-      }
     }
   ],
-  "live": {
-    "kind": "youtube#video",
-    "etag": "RcGjc_tznIcY8atTnFi05ns9YW0",
-    "id": "U10AoQlGYHg",
-    "snippet": {
-      "publishedAt": "2026-12-30T17:49:11Z",
-      "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-      "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
-      "description": "GOOD VIBES!!! :)",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/U10AoQlGYHg/default.jpg?v=6b354450",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg?v=6b354450",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/U10AoQlGYHg/hqdefault.jpg?v=6b354450",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/U10AoQlGYHg/sddefault.jpg?v=6b354450",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/U10AoQlGYHg/maxresdefault.jpg?v=6b354450",
-          "width": 1280,
-          "height": 720
-        }
-      },
-      "channelTitle": "the docrot",
-      "tags": [
-        "#ENTERTAINMENT",
-        "#FC",
-        "#FC27",
-        "#FOOTBALL",
-        "#FORYOU",
-        "#FUNNY",
-        "#GAMING",
-        "#MANAGERCAREER",
-        "#PS5Live",
-        "#SOCCER",
-        "#WREXHAM",
-        "EA SPORTS FC 27",
-        "PlayStation 5",
-        "Sony Interactive Entertainment"
-      ],
-      "categoryId": "20",
-      "liveBroadcastContent": "live",
-      "defaultLanguage": "en-GB",
-      "localized": {
-        "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
-        "description": "GOOD VIBES!!! :)"
-      },
-      "defaultAudioLanguage": "en-GB"
-    },
-    "contentDetails": {
-      "duration": "P0D",
-      "dimension": "2d",
-      "definition": "sd",
-      "caption": "false",
-      "licensedContent": false,
-      "contentRating": {},
-      "projection": "rectangular"
-    },
-    "status": {
-      "uploadStatus": "uploaded",
-      "privacyStatus": "public",
-      "license": "youtube",
-      "embeddable": true,
-      "publicStatsViewable": true,
-      "madeForKids": false
-    },
-    "statistics": {
-      "viewCount": "6",
-      "likeCount": "2",
-      "favoriteCount": "0",
-      "commentCount": "0"
-    },
-    "liveStreamingDetails": {
-      "actualStartTime": "2026-12-30T17:49:24Z",
-      "scheduledStartTime": "2026-12-30T17:49:10Z",
-      "scheduledEndTime": "2026-12-30T18:51:17Z",
-      "concurrentViewers": "2",
-      "activeLiveChatId": "Cg0KC1UxMEFvUWxHWUhnKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILVTEwQW9RbEdZSGc"
-    }
-  },
-  "liveChecked": true,
+  "live": null,
+  "liveChecked": false,
   "latestVideos": [
     {
       "id": "U10AoQlGYHg",
       "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
       "label": "YouTube",
-      "publishedAt": "2026-12-30T17:49:11Z",
+      "publishedAt": "2026-12-30T23:53:50Z",
       "startedAt": "2026-12-30T17:49:24Z",
-      "endedAt": null,
+      "endedAt": "2026-12-30T21:34:12Z",
       "scheduledAt": "2026-12-30T17:49:10Z",
-      "duration": "P0D",
+      "duration": "PT3H44M49S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg?v=6b354450",
+      "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "6",
-      "live": true,
+      "views": "38",
+      "live": false,
       "wasLive": true
     },
     {
@@ -5261,7 +5170,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/xqqFzBdh6FI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xqqFzBdh6FI",
-      "views": "786",
+      "views": "806",
       "live": false,
       "wasLive": false
     },
@@ -5278,7 +5187,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/IIJ67skY1SQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=IIJ67skY1SQ",
-      "views": "25",
+      "views": "34",
       "live": false,
       "wasLive": false
     },
@@ -5295,7 +5204,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/wbybQf9cQrE/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=wbybQf9cQrE",
-      "views": "2",
+      "views": "7",
       "live": false,
       "wasLive": false
     },
@@ -5312,7 +5221,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "48",
+      "views": "51",
       "live": false,
       "wasLive": true
     },
@@ -5346,7 +5255,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6kWOYgESQjQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6kWOYgESQjQ",
-      "views": "267",
+      "views": "299",
       "live": false,
       "wasLive": false
     },
@@ -5363,7 +5272,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "158",
+      "views": "159",
       "live": false,
       "wasLive": true
     },
@@ -5652,7 +5561,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/WoYfvqHl1t4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=WoYfvqHl1t4",
-      "views": "105",
+      "views": "106",
       "live": false,
       "wasLive": false
     },
@@ -5737,7 +5646,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/9ThAB7kMAaw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=9ThAB7kMAaw",
-      "views": "47",
+      "views": "48",
       "live": false,
       "wasLive": true
     },
@@ -6257,17 +6166,17 @@
       "id": "U10AoQlGYHg",
       "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
       "label": "Livestream",
-      "publishedAt": "2026-12-30T17:49:11Z",
+      "publishedAt": "2026-12-30T23:53:50Z",
       "startedAt": "2026-12-30T17:49:24Z",
-      "endedAt": null,
+      "endedAt": "2026-12-30T21:34:12Z",
       "scheduledAt": "2026-12-30T17:49:10Z",
-      "duration": "P0D",
+      "duration": "PT3H44M49S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg?v=6b354450",
+      "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "6",
-      "live": true,
+      "views": "38",
+      "live": false,
       "wasLive": true
     },
     {
@@ -6283,7 +6192,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "48",
+      "views": "51",
       "live": false,
       "wasLive": true
     },
@@ -6300,7 +6209,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "158",
+      "views": "159",
       "live": false,
       "wasLive": true
     },
@@ -6358,6 +6267,23 @@
   ],
   "latestReplays": [
     {
+      "id": "U10AoQlGYHg",
+      "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
+      "label": "Replay",
+      "publishedAt": "2026-12-30T23:53:50Z",
+      "startedAt": "2026-12-30T17:49:24Z",
+      "endedAt": "2026-12-30T21:34:12Z",
+      "scheduledAt": "2026-12-30T17:49:10Z",
+      "duration": "PT3H44M49S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
+      "views": "38",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "-gdJlw6B3Bw",
       "title": "THIS GAME HAS BEEN TOUGH RECENTLY!?! | Dead By Daylight",
       "label": "Replay",
@@ -6370,7 +6296,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "48",
+      "views": "51",
       "live": false,
       "wasLive": true
     },
@@ -6387,7 +6313,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "158",
+      "views": "159",
       "live": false,
       "wasLive": true
     },
@@ -6441,46 +6367,13 @@
       "views": "149",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "pbteVjYmaSE",
-      "title": "I'M SCARED TO PLAY ONLINE!?! | eFootball",
-      "label": "Replay",
-      "publishedAt": "2026-12-21T22:08:15Z",
-      "startedAt": "2026-12-21T19:52:52Z",
-      "endedAt": "2026-12-21T21:58:54Z",
-      "scheduledAt": "2026-12-21T19:52:36Z",
-      "duration": "PT2H6M4S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/pbteVjYmaSE/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=pbteVjYmaSE",
-      "views": "192",
-      "live": false,
-      "wasLive": true
     }
   ],
   "liveStatus": {
-    "status": "live",
-    "video": {
-      "id": "U10AoQlGYHg",
-      "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
-      "label": "Live now",
-      "publishedAt": "2026-12-30T17:49:11Z",
-      "startedAt": "2026-12-30T17:49:24Z",
-      "endedAt": null,
-      "scheduledAt": "2026-12-30T17:49:10Z",
-      "duration": "P0D",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg?v=6b354450",
-      "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "6",
-      "live": true,
-      "wasLive": true
-    },
-    "checkedAt": "2026-12-30T18:43:07.741Z",
-    "expiresAt": "2026-12-30T19:28:07.741Z",
+    "status": "unknown",
+    "video": null,
+    "checkedAt": "2026-12-31T00:04:54.422Z",
+    "expiresAt": "2026-12-31T00:49:54.422Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6491,36 +6384,36 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "RcGjc_tznIcY8atTnFi05ns9YW0",
+      "etag": "vitMyF9nzfGa4808Vf-epCtqbbk",
       "id": "U10AoQlGYHg",
       "snippet": {
-        "publishedAt": "2026-12-30T17:49:11Z",
+        "publishedAt": "2026-12-30T23:53:50Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/default.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/hqdefault.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/sddefault.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/maxresdefault.jpg?v=6b354450",
+            "url": "https://i.ytimg.com/vi/U10AoQlGYHg/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -6543,7 +6436,7 @@
           "Sony Interactive Entertainment"
         ],
         "categoryId": "20",
-        "liveBroadcastContent": "live",
+        "liveBroadcastContent": "none",
         "defaultLanguage": "en-GB",
         "localized": {
           "title": "DAY 3 OF TRYING TO WIN THE UCL WITH WREXAM!?! | FC27 Manager Career Mode",
@@ -6552,16 +6445,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "P0D",
+        "duration": "PT3H44M49S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -6569,22 +6462,21 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "6",
-        "likeCount": "2",
+        "viewCount": "38",
+        "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-30T17:49:24Z",
+        "actualEndTime": "2026-12-30T21:34:12Z",
         "scheduledStartTime": "2026-12-30T17:49:10Z",
-        "scheduledEndTime": "2026-12-30T18:51:17Z",
-        "concurrentViewers": "2",
-        "activeLiveChatId": "Cg0KC1UxMEFvUWxHWUhnKicKGFVDaVhlVi1qVXdfeUNxU2N1WkdvcHZWURILVTEwQW9RbEdZSGc"
+        "scheduledEndTime": "2026-12-30T21:51:17Z"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "6nLZjlCNlrkB71pYqv0tdng3M4k",
+      "etag": "657YQi3Jbal1HEpDbd5pwI3MzU4",
       "id": "xqqFzBdh6FI",
       "snippet": {
         "publishedAt": "2026-12-30T11:55:45Z",
@@ -6646,15 +6538,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "786",
-        "likeCount": "10",
+        "viewCount": "806",
+        "likeCount": "11",
         "favoriteCount": "0",
-        "commentCount": "2"
+        "commentCount": "3"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "eL3gRbhJ02ujTjuoEL-dBuzBC0g",
+      "etag": "cCtJLLKygrCKDBqrzuC7SvWTw9M",
       "id": "IIJ67skY1SQ",
       "snippet": {
         "publishedAt": "2026-12-30T11:51:34Z",
@@ -6716,7 +6608,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "25",
+        "viewCount": "34",
         "likeCount": "2",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -6724,7 +6616,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "bQmT8Khlts_TRA4Gfl13iLYgeYo",
+      "etag": "OfEHSzNhLmw04MSGylP4hGtU6GE",
       "id": "wbybQf9cQrE",
       "snippet": {
         "publishedAt": "2026-12-30T11:48:50Z",
@@ -6786,7 +6678,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "2",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -6794,7 +6686,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "E4LeIfygcF25-6hAx4AgBm1TrgE",
+      "etag": "xOFCjGe70dmXFJOrq7lAzctq03s",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -6870,7 +6762,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "48",
+        "viewCount": "51",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6954,7 +6846,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "vcEfcymiH2zotdd_MLu6IzcVUNQ",
+      "etag": "YQVaaS0u44NodSHLgfvynUyMLKU",
       "id": "6kWOYgESQjQ",
       "snippet": {
         "publishedAt": "2026-12-29T09:52:56Z",
@@ -7016,7 +6908,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "267",
+        "viewCount": "299",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "1"
@@ -7024,7 +6916,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "LwsVd7zmQrDxV0RFwgqDFKuye5Q",
+      "etag": "ew-ghIvnAB7UrV_GGONRNUoKc0M",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -7099,7 +6991,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "158",
+        "viewCount": "159",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7113,7 +7005,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "35hgowH1fyxEPXnOLHQ0BlLUsQw",
+      "etag": "fa11BaxcCfPJme4S7-NzNVeCGR0",
       "id": "FAHxKiiY0vQ",
       "snippet": {
         "publishedAt": "2026-12-28T10:13:26Z",
@@ -7154,8 +7046,7 @@
         "localized": {
           "title": "THAT'S SO UNLUCKY!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer",
           "description": "They defended well to be fair!"
-        },
-        "defaultAudioLanguage": "en"
+        }
       },
       "contentDetails": {
         "duration": "PT25S",
@@ -7483,7 +7374,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BZvqPZRovNpVy_zpSqXgnTDRoU0",
+      "etag": "EO7VRZWPycKliGckWveSqAGBN6I",
       "id": "gbyO7QDuanw",
       "snippet": {
         "publishedAt": "2026-12-26T10:13:16Z",
@@ -7552,7 +7443,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "x8koMc4pDdj71dyZtuMYqW3PRAw",
+      "etag": "d2EZYNoxxoDbk2vidRA3ekd7xb0",
       "id": "wB-L7BlbKH8",
       "snippet": {
         "publishedAt": "2026-12-26T10:10:22Z",
@@ -8264,7 +8155,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "f3elBNdThBT798oniYM_QYTj4Qo",
+      "etag": "GHL5M7fPi3ER68nn2vSOmaBuj7Q",
       "id": "WoYfvqHl1t4",
       "snippet": {
         "publishedAt": "2026-12-23T09:30:21Z",
@@ -8325,7 +8216,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "105",
+        "viewCount": "106",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8652,7 +8543,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "BMUxvwxAAEl2Bk4h7AFrKdpoJaY",
+      "etag": "mqbkv46hcWSwPKmmHbhAOG_6e1Y",
       "id": "9ThAB7kMAaw",
       "snippet": {
         "publishedAt": "2026-12-21T20:27:52Z",
@@ -8726,10 +8617,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "47",
+        "viewCount": "48",
         "likeCount": "2",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-21T17:47:36Z",
@@ -14741,7 +14632,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "lBBwUYqITX9CbG0mwMDyhlluS5I",
+      "etag": "KxDYzjXtmEKnXZlgnx8Q5EPbBq4",
       "id": "3TiQ_EKpxAA",
       "snippet": {
         "publishedAt": "2026-11-29T10:35:20Z",
@@ -14810,7 +14701,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "jSi2RhE_fdOXXVqCeiLjK3htEoM",
+      "etag": "U5AdUbh0iMJ14w-emq82IQM3Q8c",
       "id": "mi2mWO8qZ-Q",
       "snippet": {
         "publishedAt": "2026-11-29T10:27:59Z",
@@ -14879,7 +14770,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MSHKCkX2bn6YQaMutkF51JGlE6A",
+      "etag": "R_1Wo-n7Wc3wkFG8JksNT-lb4ZY",
       "id": "KY7RsUFq8ts",
       "snippet": {
         "publishedAt": "2026-11-28T22:47:28Z",
@@ -16908,7 +16799,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "LY__nySSAXDbc0z81QiHOPNBqMI",
+      "etag": "L-lL47Rn5g9TnL5cwgSAJSyxQLk",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -16970,7 +16861,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "200",
+        "viewCount": "201",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -17804,21 +17695,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T18:43:07.741Z"
+      "updatedAt": "2026-12-31T00:04:54.422Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T18:43:07.741Z"
+      "updatedAt": "2026-12-31T00:04:54.422Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2026-12-30T18:43:07.741Z"
+      "updatedAt": "2026-12-31T00:04:54.422Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2026-12-30T18:43:07.741Z",
-    "evaluatedAt": "2026-12-30T18:43:09.667Z"
+    "observedAt": "2026-12-31T00:04:54.422Z",
+    "evaluatedAt": "2026-12-31T00:04:56.238Z"
   }
 }

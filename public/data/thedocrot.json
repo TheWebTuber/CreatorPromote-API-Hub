@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2027-01-01T09:45:57.608Z",
+  "updatedAt": "2027-01-01T17:46:33.345Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "Nq3FRst6cYXSZ3q_LQmy4tfBeFQ",
+    "etag": "XbKTjeh7CYfAIPTqZzx4WA2TDG8",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1252417",
+      "viewCount": "1252563",
       "subscriberCount": "758",
       "hiddenSubscriberCount": false,
-      "videoCount": "3181"
+      "videoCount": "3184"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,147 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "QEnYR2wv_p4SEtPNMLeLtokPWhI",
+      "etag": "Nc4lTzMUHAFsS7-X2mEj6WzfaiY",
+      "id": "kGs0pOppgq8",
+      "snippet": {
+        "publishedAt": "2027-01-01T10:05:45Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "A VERY GOOD SAVE FROM KAHN!?! #efootball #foryou #gaming #shorts #reels #entertainment #football",
+        "description": "Sometimes you have to just give him credit!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "A VERY GOOD SAVE FROM KAHN!?! #efootball #foryou #gaming #shorts #reels #entertainment #football",
+          "description": "Sometimes you have to just give him credit!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT24S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "749",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "idb-L-F7nrF5ioSrd2vKQwsvR8U",
+      "id": "8dvtYVIgda4",
+      "snippet": {
+        "publishedAt": "2027-01-01T09:54:03Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "LEAVE ME BE BILLY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+        "description": "Well he did in the end!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "LEAVE ME BE BILLY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+          "description": "Well he did in the end!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT44S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "46",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "zPXGUJdXSSsKbQbRK4r_MA6QjlY",
       "id": "jgFqng_ws8M",
       "snippet": {
         "publishedAt": "2027-01-01T06:43:40Z",
@@ -151,7 +291,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pYecQxlCSY5PRXwOTQmpjQgxfY4",
+      "etag": "1UO115j7atkTdLfz4NKtxq5CulE",
       "id": "13tn43tH3MQ",
       "snippet": {
         "publishedAt": "2027-01-01T00:15:27Z",
@@ -213,15 +353,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "4",
-        "likeCount": "0",
+        "viewCount": "10",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ZXkpXBkX-mDzZXhXUYt9UvJvQZc",
+      "etag": "mPNTtW4875_Jmfmrxms3xym85Y8",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -299,10 +439,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "32",
+        "viewCount": "33",
         "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "4"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-31T18:54:57Z",
@@ -313,7 +453,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Etr4AiuGr22T31FV3VAqSAtEAOA",
+      "etag": "S74BKdH7lCN7O0i3S5esC7eo7tk",
       "id": "Mzz5nTnrni0",
       "snippet": {
         "publishedAt": "2026-12-31T10:29:01Z",
@@ -375,7 +515,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "786",
+        "viewCount": "759",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -383,7 +523,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rsVw1p-aAPQ62EPPgIg16F0O30E",
+      "etag": "xpYYVFImEo13drEbiOSfGywbylg",
       "id": "fIZq7eptFOs",
       "snippet": {
         "publishedAt": "2026-12-31T10:25:51Z",
@@ -445,7 +585,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "45",
+        "viewCount": "67",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -453,7 +593,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Zyw9W4VOIro_OgDiEU7X1pUcuPE",
+      "etag": "W3uvzKmx125tDnFZ0VlP4j-BK1Y",
       "id": "XQS3xQYQa3Y",
       "snippet": {
         "publishedAt": "2026-12-31T09:24:30Z",
@@ -515,15 +655,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "7",
+        "viewCount": "8",
         "likeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "WEjnsnMLrrKUXOISp8vf-Hb7Ojo",
+      "etag": "iYs6bE3xzypmEEKKTS1Cp35xlzk",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -601,7 +741,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "49",
+        "viewCount": "53",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -615,7 +755,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Cm-GN-4kYIu3iKooUawNhHQQT8A",
+      "etag": "PRtklbx0o5hCJ5EYGmCgbRQ81eA",
       "id": "xqqFzBdh6FI",
       "snippet": {
         "publishedAt": "2026-12-30T11:55:45Z",
@@ -677,10 +817,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "805",
-        "likeCount": "11",
+        "viewCount": "855",
+        "likeCount": "12",
         "favoriteCount": "0",
-        "commentCount": "3"
+        "commentCount": "4"
       }
     },
     {
@@ -825,7 +965,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "P40a5V3t2-KtS2yzqFQ-pafO2mA",
+      "etag": "_CVU1bzLXCvEShT8QXOq3ib6yGw",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -901,7 +1041,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "76",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1053,7 +1193,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "eqSIH6uzFKG8BL6NaNF4a7EsISw",
+      "etag": "Qbu1x8QrQQFR8f-sRYpObfqbLeY",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -1128,7 +1268,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "175",
+        "viewCount": "176",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1786,7 +1926,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZWVY2ULNQ70UvsjO0apuZie0flo",
+      "etag": "-7qix2r88ObXheJ6cckqSpXuuaQ",
       "id": "D6R7L_fiwK4",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:18Z",
@@ -1847,7 +1987,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "957",
+        "viewCount": "958",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -4432,170 +4572,12 @@
         "favoriteCount": "0",
         "commentCount": "0"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "OkfnlckmTS1bn_05weaHan6CR9U",
-      "id": "BGJlqKcWy1A",
-      "snippet": {
-        "publishedAt": "2026-12-15T22:49:40Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "I NEED TO GET SZCZESNY!?! | eFootball",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/BGJlqKcWy1A/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/BGJlqKcWy1A/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/BGJlqKcWy1A/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/BGJlqKcWy1A/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#EFOOTBALL",
-          "#ENTERTAINMENT",
-          "#FOOTBALL",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#PS5Live",
-          "#SOCCER",
-          "PlayStation 5",
-          "Sony Interactive Entertainment",
-          "eFootball™"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "I NEED TO GET SZCZESNY!?! | eFootball",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT2H53M10S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "158",
-        "likeCount": "3",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-15T19:04:16Z",
-        "actualEndTime": "2026-12-15T21:57:25Z",
-        "scheduledStartTime": "2026-12-15T19:04:01Z",
-        "scheduledEndTime": "2026-12-15T22:06:08Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "0tNaz3a-gik11-letdPBJYEEOko",
-      "id": "niLtSyHd7XU",
-      "snippet": {
-        "publishedAt": "2026-12-15T10:36:03Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "FAKE CROSS WORKED!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-        "description": "I'm very surprised!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/niLtSyHd7XU/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/niLtSyHd7XU/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/niLtSyHd7XU/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/niLtSyHd7XU/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/niLtSyHd7XU/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "FAKE CROSS WORKED!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-          "description": "I'm very surprised!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT28S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "719",
-        "likeCount": "6",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "ZXkpXBkX-mDzZXhXUYt9UvJvQZc",
+      "etag": "mPNTtW4875_Jmfmrxms3xym85Y8",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -4673,10 +4655,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "32",
+        "viewCount": "33",
         "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "4"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-31T18:54:57Z",
@@ -4687,7 +4669,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "QEnYR2wv_p4SEtPNMLeLtokPWhI",
+      "etag": "zPXGUJdXSSsKbQbRK4r_MA6QjlY",
       "id": "jgFqng_ws8M",
       "snippet": {
         "publishedAt": "2027-01-01T06:43:40Z",
@@ -4777,7 +4759,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "WEjnsnMLrrKUXOISp8vf-Hb7Ojo",
+      "etag": "iYs6bE3xzypmEEKKTS1Cp35xlzk",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -4855,7 +4837,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "49",
+        "viewCount": "53",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4869,7 +4851,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "P40a5V3t2-KtS2yzqFQ-pafO2mA",
+      "etag": "_CVU1bzLXCvEShT8QXOq3ib6yGw",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -4945,7 +4927,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "76",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4959,7 +4941,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "eqSIH6uzFKG8BL6NaNF4a7EsISw",
+      "etag": "Qbu1x8QrQQFR8f-sRYpObfqbLeY",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -5034,7 +5016,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "175",
+        "viewCount": "176",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5143,6 +5125,40 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "kGs0pOppgq8",
+      "title": "A VERY GOOD SAVE FROM KAHN!?! #efootball #foryou #gaming #shorts #reels #entertainment #football",
+      "label": "YouTube",
+      "publishedAt": "2027-01-01T10:05:45Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT24S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/kGs0pOppgq8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kGs0pOppgq8",
+      "views": "749",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "8dvtYVIgda4",
+      "title": "LEAVE ME BE BILLY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+      "label": "YouTube",
+      "publishedAt": "2027-01-01T09:54:03Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT44S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/8dvtYVIgda4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8dvtYVIgda4",
+      "views": "46",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "jgFqng_ws8M",
       "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
       "label": "YouTube",
@@ -5172,7 +5188,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/13tn43tH3MQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=13tn43tH3MQ",
-      "views": "4",
+      "views": "10",
       "live": false,
       "wasLive": false
     },
@@ -5189,7 +5205,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/yCJXRnmvo20/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yCJXRnmvo20",
-      "views": "32",
+      "views": "33",
       "live": false,
       "wasLive": true
     },
@@ -5206,7 +5222,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/Mzz5nTnrni0/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Mzz5nTnrni0",
-      "views": "786",
+      "views": "759",
       "live": false,
       "wasLive": false
     },
@@ -5223,7 +5239,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/fIZq7eptFOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fIZq7eptFOs",
-      "views": "45",
+      "views": "67",
       "live": false,
       "wasLive": false
     },
@@ -5240,7 +5256,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/XQS3xQYQa3Y/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=XQS3xQYQa3Y",
-      "views": "7",
+      "views": "8",
       "live": false,
       "wasLive": false
     },
@@ -5257,7 +5273,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "49",
+      "views": "53",
       "live": false,
       "wasLive": true
     },
@@ -5274,7 +5290,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/xqqFzBdh6FI/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=xqqFzBdh6FI",
-      "views": "805",
+      "views": "855",
       "live": false,
       "wasLive": false
     },
@@ -5325,7 +5341,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "72",
+      "views": "76",
       "live": false,
       "wasLive": true
     },
@@ -5376,7 +5392,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "175",
+      "views": "176",
       "live": false,
       "wasLive": true
     },
@@ -5546,7 +5562,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/D6R7L_fiwK4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=D6R7L_fiwK4",
-      "views": "957",
+      "views": "958",
       "live": false,
       "wasLive": false
     },
@@ -6127,40 +6143,6 @@
       "views": "646",
       "live": false,
       "wasLive": false
-    },
-    {
-      "id": "BGJlqKcWy1A",
-      "title": "I NEED TO GET SZCZESNY!?! | eFootball",
-      "label": "YouTube",
-      "publishedAt": "2026-12-15T22:49:40Z",
-      "startedAt": "2026-12-15T19:04:16Z",
-      "endedAt": "2026-12-15T21:57:25Z",
-      "scheduledAt": "2026-12-15T19:04:01Z",
-      "duration": "PT2H53M10S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/BGJlqKcWy1A/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=BGJlqKcWy1A",
-      "views": "158",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "niLtSyHd7XU",
-      "title": "FAKE CROSS WORKED!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
-      "label": "YouTube",
-      "publishedAt": "2026-12-15T10:36:03Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT28S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/niLtSyHd7XU/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=niLtSyHd7XU",
-      "views": "719",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -6177,7 +6159,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/yCJXRnmvo20/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yCJXRnmvo20",
-      "views": "32",
+      "views": "33",
       "live": false,
       "wasLive": true
     },
@@ -6211,7 +6193,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "49",
+      "views": "53",
       "live": false,
       "wasLive": true
     },
@@ -6228,7 +6210,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "72",
+      "views": "76",
       "live": false,
       "wasLive": true
     },
@@ -6245,7 +6227,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "175",
+      "views": "176",
       "live": false,
       "wasLive": true
     },
@@ -6281,7 +6263,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/yCJXRnmvo20/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yCJXRnmvo20",
-      "views": "32",
+      "views": "33",
       "live": false,
       "wasLive": true
     },
@@ -6315,7 +6297,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "49",
+      "views": "53",
       "live": false,
       "wasLive": true
     },
@@ -6332,7 +6314,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "72",
+      "views": "76",
       "live": false,
       "wasLive": true
     },
@@ -6349,7 +6331,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "175",
+      "views": "176",
       "live": false,
       "wasLive": true
     },
@@ -6374,8 +6356,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2027-01-01T09:45:57.608Z",
-    "expiresAt": "2027-01-01T10:30:57.608Z",
+    "checkedAt": "2027-01-01T17:46:33.345Z",
+    "expiresAt": "2027-01-01T18:31:33.345Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6386,7 +6368,147 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "QEnYR2wv_p4SEtPNMLeLtokPWhI",
+      "etag": "Nc4lTzMUHAFsS7-X2mEj6WzfaiY",
+      "id": "kGs0pOppgq8",
+      "snippet": {
+        "publishedAt": "2027-01-01T10:05:45Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "A VERY GOOD SAVE FROM KAHN!?! #efootball #foryou #gaming #shorts #reels #entertainment #football",
+        "description": "Sometimes you have to just give him credit!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/kGs0pOppgq8/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "A VERY GOOD SAVE FROM KAHN!?! #efootball #foryou #gaming #shorts #reels #entertainment #football",
+          "description": "Sometimes you have to just give him credit!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT24S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "749",
+        "likeCount": "3",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "idb-L-F7nrF5ioSrd2vKQwsvR8U",
+      "id": "8dvtYVIgda4",
+      "snippet": {
+        "publishedAt": "2027-01-01T09:54:03Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "LEAVE ME BE BILLY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+        "description": "Well he did in the end!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/8dvtYVIgda4/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "LEAVE ME BE BILLY!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short #reel",
+          "description": "Well he did in the end!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT44S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "46",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "zPXGUJdXSSsKbQbRK4r_MA6QjlY",
       "id": "jgFqng_ws8M",
       "snippet": {
         "publishedAt": "2027-01-01T06:43:40Z",
@@ -6476,7 +6598,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "pYecQxlCSY5PRXwOTQmpjQgxfY4",
+      "etag": "1UO115j7atkTdLfz4NKtxq5CulE",
       "id": "13tn43tH3MQ",
       "snippet": {
         "publishedAt": "2027-01-01T00:15:27Z",
@@ -6538,15 +6660,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "4",
-        "likeCount": "0",
+        "viewCount": "10",
+        "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "ZXkpXBkX-mDzZXhXUYt9UvJvQZc",
+      "etag": "mPNTtW4875_Jmfmrxms3xym85Y8",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -6624,10 +6746,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "32",
+        "viewCount": "33",
         "likeCount": "3",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "4"
       },
       "liveStreamingDetails": {
         "actualStartTime": "2026-12-31T18:54:57Z",
@@ -6638,7 +6760,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Etr4AiuGr22T31FV3VAqSAtEAOA",
+      "etag": "S74BKdH7lCN7O0i3S5esC7eo7tk",
       "id": "Mzz5nTnrni0",
       "snippet": {
         "publishedAt": "2026-12-31T10:29:01Z",
@@ -6700,7 +6822,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "786",
+        "viewCount": "759",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6708,7 +6830,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rsVw1p-aAPQ62EPPgIg16F0O30E",
+      "etag": "xpYYVFImEo13drEbiOSfGywbylg",
       "id": "fIZq7eptFOs",
       "snippet": {
         "publishedAt": "2026-12-31T10:25:51Z",
@@ -6770,7 +6892,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "45",
+        "viewCount": "67",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6778,7 +6900,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Zyw9W4VOIro_OgDiEU7X1pUcuPE",
+      "etag": "W3uvzKmx125tDnFZ0VlP4j-BK1Y",
       "id": "XQS3xQYQa3Y",
       "snippet": {
         "publishedAt": "2026-12-31T09:24:30Z",
@@ -6840,15 +6962,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "7",
+        "viewCount": "8",
         "likeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "1"
+        "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "WEjnsnMLrrKUXOISp8vf-Hb7Ojo",
+      "etag": "iYs6bE3xzypmEEKKTS1Cp35xlzk",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -6926,7 +7048,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "49",
+        "viewCount": "53",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6940,7 +7062,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "Cm-GN-4kYIu3iKooUawNhHQQT8A",
+      "etag": "PRtklbx0o5hCJ5EYGmCgbRQ81eA",
       "id": "xqqFzBdh6FI",
       "snippet": {
         "publishedAt": "2026-12-30T11:55:45Z",
@@ -7002,10 +7124,10 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "805",
-        "likeCount": "11",
+        "viewCount": "855",
+        "likeCount": "12",
         "favoriteCount": "0",
-        "commentCount": "3"
+        "commentCount": "4"
       }
     },
     {
@@ -7150,7 +7272,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "P40a5V3t2-KtS2yzqFQ-pafO2mA",
+      "etag": "_CVU1bzLXCvEShT8QXOq3ib6yGw",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -7226,7 +7348,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "72",
+        "viewCount": "76",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7378,7 +7500,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "eqSIH6uzFKG8BL6NaNF4a7EsISw",
+      "etag": "Qbu1x8QrQQFR8f-sRYpObfqbLeY",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -7453,7 +7575,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "175",
+        "viewCount": "176",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -8111,7 +8233,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZWVY2ULNQ70UvsjO0apuZie0flo",
+      "etag": "-7qix2r88ObXheJ6cckqSpXuuaQ",
       "id": "D6R7L_fiwK4",
       "snippet": {
         "publishedAt": "2026-12-25T08:00:18Z",
@@ -8172,7 +8294,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "957",
+        "viewCount": "958",
         "likeCount": "7",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -17260,7 +17382,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "M1FHUVTAdXKPp_qpSawp8ZlCMJ4",
+      "etag": "0RlpGjTGFnftGiKugV1LGLTama0",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -17321,7 +17443,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "202",
+        "viewCount": "203",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -17554,144 +17676,6 @@
         "scheduledStartTime": "2026-11-19T19:54:25Z",
         "scheduledEndTime": "2026-11-19T22:16:32Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "rwz8jHv9171yex61FuL7Re2OWAY",
-      "id": "niX2Ed_LY5Q",
-      "snippet": {
-        "publishedAt": "2026-11-19T11:39:14Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "MY HARDEST WWE FIGHT IN HISTORY!?! | WWE2K26",
-        "description": "What is good my people, it's your boy thedocrot and this time we are back with a WWE2K26 video!\n\nThis time it is a fight on my faction which took me FOREVER to win! \n\nAs you will be able to tell the quality isn't great as it was clipped from a stream but it felt like a moment that was worthy of its own video!\n\nLet me know if you want to see more WWE2K26 content, I have been trying to stream it once a week recently but if you would like to see any other content on it then comment down below!\n\nFor now though it has been your boy thedocrot, I hope you have an amazing day or an amazing evening and I shall see you all in the next one!\n\nLove and Peace my people!\n\n\n\n\n\n\n\n\n\n#wwe #wwe2k26 #wrestling #stephanievaquer #funny #wwefan #wrestler #wrestlinggame",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/niX2Ed_LY5Q/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/niX2Ed_LY5Q/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/niX2Ed_LY5Q/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/niX2Ed_LY5Q/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/niX2Ed_LY5Q/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "MY HARDEST WWE FIGHT IN HISTORY!?! | WWE2K26",
-          "description": "What is good my people, it's your boy thedocrot and this time we are back with a WWE2K26 video!\n\nThis time it is a fight on my faction which took me FOREVER to win! \n\nAs you will be able to tell the quality isn't great as it was clipped from a stream but it felt like a moment that was worthy of its own video!\n\nLet me know if you want to see more WWE2K26 content, I have been trying to stream it once a week recently but if you would like to see any other content on it then comment down below!\n\nFor now though it has been your boy thedocrot, I hope you have an amazing day or an amazing evening and I shall see you all in the next one!\n\nLove and Peace my people!\n\n\n\n\n\n\n\n\n\n#wwe #wwe2k26 #wrestling #stephanievaquer #funny #wwefan #wrestler #wrestlinggame"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT21M4S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "50",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "4"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "yDdbpsK22lQoqK44NTLwav5Byt8",
-      "id": "YZOQWsawfrw",
-      "snippet": {
-        "publishedAt": "2026-11-19T10:08:50Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "WHY DO THEY GET THE LUCK!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-        "description": "Anybody else feel like this?",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/YZOQWsawfrw/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/YZOQWsawfrw/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/YZOQWsawfrw/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/YZOQWsawfrw/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/YZOQWsawfrw/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "WHY DO THEY GET THE LUCK!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-          "description": "Anybody else feel like this?"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT39S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "139",
-        "likeCount": "0",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -17700,21 +17684,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T09:45:57.608Z"
+      "updatedAt": "2027-01-01T17:46:33.345Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T09:45:57.608Z"
+      "updatedAt": "2027-01-01T17:46:33.345Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T09:45:57.608Z"
+      "updatedAt": "2027-01-01T17:46:33.345Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2027-01-01T09:45:57.608Z",
-    "evaluatedAt": "2027-01-01T09:45:59.442Z"
+    "observedAt": "2027-01-01T17:46:33.345Z",
+    "evaluatedAt": "2027-01-01T17:46:35.143Z"
   }
 }

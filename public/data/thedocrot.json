@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2027-01-01T02:09:54.379Z",
+  "updatedAt": "2027-01-01T09:45:57.608Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "koeblY1Y5SiU6TY49wg5eUpnPWE",
+    "etag": "Nq3FRst6cYXSZ3q_LQmy4tfBeFQ",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,7 +42,7 @@
       }
     },
     "statistics": {
-      "viewCount": "1251483",
+      "viewCount": "1252417",
       "subscriberCount": "758",
       "hiddenSubscriberCount": false,
       "videoCount": "3181"
@@ -61,7 +61,97 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "Rx2z7OCJjeOsa3erujUukgSmo8c",
+      "etag": "QEnYR2wv_p4SEtPNMLeLtokPWhI",
+      "id": "jgFqng_ws8M",
+      "snippet": {
+        "publishedAt": "2027-01-01T06:43:40Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT1H10M59S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "26",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-31T17:28:32Z",
+        "actualEndTime": "2026-12-31T18:39:27Z",
+        "scheduledStartTime": "2026-12-31T17:28:16Z",
+        "scheduledEndTime": "2026-12-31T18:50:24Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "pYecQxlCSY5PRXwOTQmpjQgxfY4",
       "id": "13tn43tH3MQ",
       "snippet": {
         "publishedAt": "2027-01-01T00:15:27Z",
@@ -123,7 +213,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "4",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -131,7 +221,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZVAP8lbwavqhvZTuCpf1B6xYuz8",
+      "etag": "ZXkpXBkX-mDzZXhXUYt9UvJvQZc",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -223,97 +313,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "O8SkfhnsiBnaWCyK8YuJu-nufe8",
-      "id": "jgFqng_ws8M",
-      "snippet": {
-        "publishedAt": "2026-12-31T17:28:18Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/default.jpg?v=6b3690dd",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg?v=6b3690dd",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/hqdefault.jpg?v=6b3690dd",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/sddefault.jpg?v=6b3690dd",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/maxresdefault.jpg?v=6b3690dd",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H10M55S",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "25",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-31T17:28:32Z",
-        "actualEndTime": "2026-12-31T18:39:27Z",
-        "scheduledStartTime": "2026-12-31T17:28:16Z",
-        "scheduledEndTime": "2026-12-31T18:50:24Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "uc3z9MQXH_TsffngMLJctmSYmmk",
+      "etag": "Etr4AiuGr22T31FV3VAqSAtEAOA",
       "id": "Mzz5nTnrni0",
       "snippet": {
         "publishedAt": "2026-12-31T10:29:01Z",
@@ -383,7 +383,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6ub4HeFLTyF5ZlgN38T_ZDLWYVc",
+      "etag": "rsVw1p-aAPQ62EPPgIg16F0O30E",
       "id": "fIZq7eptFOs",
       "snippet": {
         "publishedAt": "2026-12-31T10:25:51Z",
@@ -445,7 +445,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "16",
+        "viewCount": "45",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -453,7 +453,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "CIwl9m24gf2OaAUJwbGV2Zg2q-M",
+      "etag": "Zyw9W4VOIro_OgDiEU7X1pUcuPE",
       "id": "XQS3xQYQa3Y",
       "snippet": {
         "publishedAt": "2026-12-31T09:24:30Z",
@@ -515,15 +515,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "IFx46XTkLbuktp2CD-emvf0pixQ",
+      "etag": "WEjnsnMLrrKUXOISp8vf-Hb7Ojo",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -601,7 +601,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "42",
+        "viewCount": "49",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -685,7 +685,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MWfPgU7LOx0y7znfASPeRR3jg4g",
+      "etag": "uO7Wvi469C-O9T9Fa5-hWQdVFpM",
       "id": "IIJ67skY1SQ",
       "snippet": {
         "publishedAt": "2026-12-30T11:51:34Z",
@@ -747,7 +747,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "185",
+        "viewCount": "194",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -1053,7 +1053,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "d9P1kAGWsjg69qfJEj4n5x9s9pc",
+      "etag": "eqSIH6uzFKG8BL6NaNF4a7EsISw",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -1128,7 +1128,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "173",
+        "viewCount": "175",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4595,7 +4595,7 @@
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "ZVAP8lbwavqhvZTuCpf1B6xYuz8",
+      "etag": "ZXkpXBkX-mDzZXhXUYt9UvJvQZc",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -4687,36 +4687,36 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "O8SkfhnsiBnaWCyK8YuJu-nufe8",
+      "etag": "QEnYR2wv_p4SEtPNMLeLtokPWhI",
       "id": "jgFqng_ws8M",
       "snippet": {
-        "publishedAt": "2026-12-31T17:28:18Z",
+        "publishedAt": "2027-01-01T06:43:40Z",
         "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
         "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
         "description": "GOOD VIBES!!! :)",
         "thumbnails": {
           "default": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/default.jpg?v=6b3690dd",
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/default.jpg",
             "width": 120,
             "height": 90
           },
           "medium": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg?v=6b3690dd",
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg",
             "width": 320,
             "height": 180
           },
           "high": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/hqdefault.jpg?v=6b3690dd",
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/hqdefault.jpg",
             "width": 480,
             "height": 360
           },
           "standard": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/sddefault.jpg?v=6b3690dd",
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/sddefault.jpg",
             "width": 640,
             "height": 480
           },
           "maxres": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/maxresdefault.jpg?v=6b3690dd",
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/maxresdefault.jpg",
             "width": 1280,
             "height": 720
           }
@@ -4746,16 +4746,16 @@
         "defaultAudioLanguage": "en-GB"
       },
       "contentDetails": {
-        "duration": "PT1H10M55S",
+        "duration": "PT1H10M59S",
         "dimension": "2d",
-        "definition": "sd",
+        "definition": "hd",
         "caption": "false",
         "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
       },
       "status": {
-        "uploadStatus": "uploaded",
+        "uploadStatus": "processed",
         "privacyStatus": "public",
         "license": "youtube",
         "embeddable": true,
@@ -4763,7 +4763,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "25",
+        "viewCount": "26",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4777,7 +4777,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "IFx46XTkLbuktp2CD-emvf0pixQ",
+      "etag": "WEjnsnMLrrKUXOISp8vf-Hb7Ojo",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -4855,7 +4855,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "42",
+        "viewCount": "49",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4959,7 +4959,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "d9P1kAGWsjg69qfJEj4n5x9s9pc",
+      "etag": "eqSIH6uzFKG8BL6NaNF4a7EsISw",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -5034,7 +5034,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "173",
+        "viewCount": "175",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5143,6 +5143,23 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "jgFqng_ws8M",
+      "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
+      "label": "YouTube",
+      "publishedAt": "2027-01-01T06:43:40Z",
+      "startedAt": "2026-12-31T17:28:32Z",
+      "endedAt": "2026-12-31T18:39:27Z",
+      "scheduledAt": "2026-12-31T17:28:16Z",
+      "duration": "PT1H10M59S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jgFqng_ws8M",
+      "views": "26",
+      "live": false,
+      "wasLive": true
+    },
+    {
       "id": "13tn43tH3MQ",
       "title": "FUMBLING CHANCES!?! | (FC27 PLAYER CAREER EPISODE 14)",
       "label": "YouTube",
@@ -5155,7 +5172,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/13tn43tH3MQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=13tn43tH3MQ",
-      "views": "1",
+      "views": "4",
       "live": false,
       "wasLive": false
     },
@@ -5173,23 +5190,6 @@
       "thumbnail": "https://i.ytimg.com/vi/yCJXRnmvo20/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yCJXRnmvo20",
       "views": "32",
-      "live": false,
-      "wasLive": true
-    },
-    {
-      "id": "jgFqng_ws8M",
-      "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
-      "label": "YouTube",
-      "publishedAt": "2026-12-31T17:28:18Z",
-      "startedAt": "2026-12-31T17:28:32Z",
-      "endedAt": "2026-12-31T18:39:27Z",
-      "scheduledAt": "2026-12-31T17:28:16Z",
-      "duration": "PT1H10M55S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg?v=6b3690dd",
-      "url": "https://www.youtube.com/watch?v=jgFqng_ws8M",
-      "views": "25",
       "live": false,
       "wasLive": true
     },
@@ -5223,7 +5223,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/fIZq7eptFOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fIZq7eptFOs",
-      "views": "16",
+      "views": "45",
       "live": false,
       "wasLive": false
     },
@@ -5240,7 +5240,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/XQS3xQYQa3Y/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=XQS3xQYQa3Y",
-      "views": "5",
+      "views": "7",
       "live": false,
       "wasLive": false
     },
@@ -5257,7 +5257,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "42",
+      "views": "49",
       "live": false,
       "wasLive": true
     },
@@ -5291,7 +5291,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/IIJ67skY1SQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=IIJ67skY1SQ",
-      "views": "185",
+      "views": "194",
       "live": false,
       "wasLive": false
     },
@@ -5376,7 +5376,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "173",
+      "views": "175",
       "live": false,
       "wasLive": true
     },
@@ -6185,16 +6185,16 @@
       "id": "jgFqng_ws8M",
       "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
       "label": "Livestream",
-      "publishedAt": "2026-12-31T17:28:18Z",
+      "publishedAt": "2027-01-01T06:43:40Z",
       "startedAt": "2026-12-31T17:28:32Z",
       "endedAt": "2026-12-31T18:39:27Z",
       "scheduledAt": "2026-12-31T17:28:16Z",
-      "duration": "PT1H10M55S",
+      "duration": "PT1H10M59S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg?v=6b3690dd",
+      "thumbnail": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=jgFqng_ws8M",
-      "views": "25",
+      "views": "26",
       "live": false,
       "wasLive": true
     },
@@ -6211,7 +6211,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "42",
+      "views": "49",
       "live": false,
       "wasLive": true
     },
@@ -6245,7 +6245,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "173",
+      "views": "175",
       "live": false,
       "wasLive": true
     },
@@ -6289,16 +6289,16 @@
       "id": "jgFqng_ws8M",
       "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
       "label": "Replay",
-      "publishedAt": "2026-12-31T17:28:18Z",
+      "publishedAt": "2027-01-01T06:43:40Z",
       "startedAt": "2026-12-31T17:28:32Z",
       "endedAt": "2026-12-31T18:39:27Z",
       "scheduledAt": "2026-12-31T17:28:16Z",
-      "duration": "PT1H10M55S",
+      "duration": "PT1H10M59S",
       "embeddable": true,
       "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg?v=6b3690dd",
+      "thumbnail": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=jgFqng_ws8M",
-      "views": "25",
+      "views": "26",
       "live": false,
       "wasLive": true
     },
@@ -6315,7 +6315,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "42",
+      "views": "49",
       "live": false,
       "wasLive": true
     },
@@ -6349,7 +6349,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/6Zh2yvjjc9c/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=6Zh2yvjjc9c",
-      "views": "173",
+      "views": "175",
       "live": false,
       "wasLive": true
     },
@@ -6374,8 +6374,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2027-01-01T02:09:54.379Z",
-    "expiresAt": "2027-01-01T02:54:54.379Z",
+    "checkedAt": "2027-01-01T09:45:57.608Z",
+    "expiresAt": "2027-01-01T10:30:57.608Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6386,7 +6386,97 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "Rx2z7OCJjeOsa3erujUukgSmo8c",
+      "etag": "QEnYR2wv_p4SEtPNMLeLtokPWhI",
+      "id": "jgFqng_ws8M",
+      "snippet": {
+        "publishedAt": "2027-01-01T06:43:40Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
+        "description": "GOOD VIBES!!! :)",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "tags": [
+          "#DBD",
+          "#DEADBYDAYLIGHT",
+          "#ENTERTAINMENT",
+          "#FORYOU",
+          "#FUNNY",
+          "#GAMING",
+          "#HORROR",
+          "#PS5Live",
+          "#SCARY",
+          "Dead by Daylight",
+          "PlayStation 5",
+          "Sony Interactive Entertainment"
+        ],
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en-GB",
+        "localized": {
+          "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
+          "description": "GOOD VIBES!!! :)"
+        },
+        "defaultAudioLanguage": "en-GB"
+      },
+      "contentDetails": {
+        "duration": "PT1H10M59S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "26",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      "liveStreamingDetails": {
+        "actualStartTime": "2026-12-31T17:28:32Z",
+        "actualEndTime": "2026-12-31T18:39:27Z",
+        "scheduledStartTime": "2026-12-31T17:28:16Z",
+        "scheduledEndTime": "2026-12-31T18:50:24Z"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "pYecQxlCSY5PRXwOTQmpjQgxfY4",
       "id": "13tn43tH3MQ",
       "snippet": {
         "publishedAt": "2027-01-01T00:15:27Z",
@@ -6448,7 +6538,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "1",
+        "viewCount": "4",
         "likeCount": "0",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6456,7 +6546,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "ZVAP8lbwavqhvZTuCpf1B6xYuz8",
+      "etag": "ZXkpXBkX-mDzZXhXUYt9UvJvQZc",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -6548,97 +6638,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "O8SkfhnsiBnaWCyK8YuJu-nufe8",
-      "id": "jgFqng_ws8M",
-      "snippet": {
-        "publishedAt": "2026-12-31T17:28:18Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
-        "description": "GOOD VIBES!!! :)",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/default.jpg?v=6b3690dd",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/mqdefault.jpg?v=6b3690dd",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/hqdefault.jpg?v=6b3690dd",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/sddefault.jpg?v=6b3690dd",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/jgFqng_ws8M/maxresdefault.jpg?v=6b3690dd",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "tags": [
-          "#DBD",
-          "#DEADBYDAYLIGHT",
-          "#ENTERTAINMENT",
-          "#FORYOU",
-          "#FUNNY",
-          "#GAMING",
-          "#HORROR",
-          "#PS5Live",
-          "#SCARY",
-          "Dead by Daylight",
-          "PlayStation 5",
-          "Sony Interactive Entertainment"
-        ],
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en-GB",
-        "localized": {
-          "title": "IT'S ALMOST THE NEW YEAR!?! | Dead By Daylight",
-          "description": "GOOD VIBES!!! :)"
-        },
-        "defaultAudioLanguage": "en-GB"
-      },
-      "contentDetails": {
-        "duration": "PT1H10M55S",
-        "dimension": "2d",
-        "definition": "sd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "uploaded",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "25",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      },
-      "liveStreamingDetails": {
-        "actualStartTime": "2026-12-31T17:28:32Z",
-        "actualEndTime": "2026-12-31T18:39:27Z",
-        "scheduledStartTime": "2026-12-31T17:28:16Z",
-        "scheduledEndTime": "2026-12-31T18:50:24Z"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "uc3z9MQXH_TsffngMLJctmSYmmk",
+      "etag": "Etr4AiuGr22T31FV3VAqSAtEAOA",
       "id": "Mzz5nTnrni0",
       "snippet": {
         "publishedAt": "2026-12-31T10:29:01Z",
@@ -6708,7 +6708,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "6ub4HeFLTyF5ZlgN38T_ZDLWYVc",
+      "etag": "rsVw1p-aAPQ62EPPgIg16F0O30E",
       "id": "fIZq7eptFOs",
       "snippet": {
         "publishedAt": "2026-12-31T10:25:51Z",
@@ -6770,7 +6770,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "16",
+        "viewCount": "45",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6778,7 +6778,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "CIwl9m24gf2OaAUJwbGV2Zg2q-M",
+      "etag": "Zyw9W4VOIro_OgDiEU7X1pUcuPE",
       "id": "XQS3xQYQa3Y",
       "snippet": {
         "publishedAt": "2026-12-31T09:24:30Z",
@@ -6840,15 +6840,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "5",
+        "viewCount": "7",
         "likeCount": "0",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "1"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "IFx46XTkLbuktp2CD-emvf0pixQ",
+      "etag": "WEjnsnMLrrKUXOISp8vf-Hb7Ojo",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -6926,7 +6926,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "42",
+        "viewCount": "49",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7010,7 +7010,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "MWfPgU7LOx0y7znfASPeRR3jg4g",
+      "etag": "uO7Wvi469C-O9T9Fa5-hWQdVFpM",
       "id": "IIJ67skY1SQ",
       "snippet": {
         "publishedAt": "2026-12-30T11:51:34Z",
@@ -7072,7 +7072,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "185",
+        "viewCount": "194",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -7378,7 +7378,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "d9P1kAGWsjg69qfJEj4n5x9s9pc",
+      "etag": "eqSIH6uzFKG8BL6NaNF4a7EsISw",
       "id": "6Zh2yvjjc9c",
       "snippet": {
         "publishedAt": "2026-12-28T22:19:22Z",
@@ -7453,7 +7453,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "173",
+        "viewCount": "175",
         "likeCount": "5",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17260,7 +17260,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "FrDzQQuDsOJTiYl5pwqLhQx7EXA",
+      "etag": "M1FHUVTAdXKPp_qpSawp8ZlCMJ4",
       "id": "3hftChStS6w",
       "snippet": {
         "publishedAt": "2026-11-20T11:14:49Z",
@@ -17321,7 +17321,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "201",
+        "viewCount": "202",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -17700,21 +17700,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T02:09:54.379Z"
+      "updatedAt": "2027-01-01T09:45:57.608Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T02:09:54.379Z"
+      "updatedAt": "2027-01-01T09:45:57.608Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T02:09:54.379Z"
+      "updatedAt": "2027-01-01T09:45:57.608Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2027-01-01T02:09:54.379Z",
-    "evaluatedAt": "2027-01-01T02:09:56.383Z"
+    "observedAt": "2027-01-01T09:45:57.608Z",
+    "evaluatedAt": "2027-01-01T09:45:59.442Z"
   }
 }

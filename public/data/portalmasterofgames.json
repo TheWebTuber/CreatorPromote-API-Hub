@@ -2,7 +2,7 @@
   "version": 1,
   "slug": "portalmasterofgames",
   "label": "Portal Master Of Games",
-  "updatedAt": "2027-01-01T17:46:43.030Z",
+  "updatedAt": "2027-01-01T22:55:27.212Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
@@ -1327,8 +1327,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2027-01-01T17:46:43.030Z",
-    "expiresAt": "2027-01-01T18:31:43.030Z",
+    "checkedAt": "2027-01-01T22:55:27.212Z",
+    "expiresAt": "2027-01-01T23:40:27.212Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -8838,21 +8838,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T17:46:43.030Z"
+      "updatedAt": "2027-01-01T22:55:27.212Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T17:46:43.030Z"
+      "updatedAt": "2027-01-01T22:55:27.212Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2027-01-01T17:46:43.030Z"
+      "updatedAt": "2027-01-01T22:55:27.212Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2027-01-01T17:46:43.030Z",
-    "evaluatedAt": "2027-01-01T17:46:44.021Z"
+    "observedAt": "2027-01-01T22:55:27.212Z",
+    "evaluatedAt": "2027-01-01T22:55:28.024Z"
   }
 }

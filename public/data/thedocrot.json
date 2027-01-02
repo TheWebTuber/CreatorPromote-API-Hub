@@ -2,11 +2,11 @@
   "version": 1,
   "slug": "thedocrot",
   "label": "TheDocRot",
-  "updatedAt": "2027-01-02T03:29:28.312Z",
+  "updatedAt": "2027-01-02T10:51:27.766Z",
   "source": "YouTube Data API v3 via GitHub Actions",
   "channel": {
     "kind": "youtube#channel",
-    "etag": "B39A0hKW8vabWBOzrP3dWiXFWw0",
+    "etag": "0e5qQgE3tgYDWDGdUaF8gw-WgD4",
     "id": "UCiXeV-jUw_yCqScuZGopvVQ",
     "snippet": {
       "title": "the docrot",
@@ -42,10 +42,10 @@
       }
     },
     "statistics": {
-      "viewCount": "1252563",
-      "subscriberCount": "760",
+      "viewCount": "1253553",
+      "subscriberCount": "761",
       "hiddenSubscriberCount": false,
-      "videoCount": "3185"
+      "videoCount": "3187"
     },
     "brandingSettings": {
       "channel": {
@@ -61,7 +61,147 @@
   "uploads": [
     {
       "kind": "youtube#video",
-      "etag": "QTIOZRDy-j8x7wvAikWwSPPcQG0",
+      "etag": "EHWTBSOW0DfDztRJJSVqVVEjd2Q",
+      "id": "iEv022ANfnw",
+      "snippet": {
+        "publishedAt": "2027-01-02T09:59:48Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "1 ON 1 IS SCARY!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+        "description": "But composure is important!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "1 ON 1 IS SCARY!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+          "description": "But composure is important!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT52S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "16",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "uLuMZy6x2PvM4KBpJP64_5Bf0SY",
+      "id": "lofplyzhaIo",
+      "snippet": {
+        "publishedAt": "2027-01-02T09:45:43Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "HE SAID THAT WITH SO MUCH GUSTO!?! #dbd #foryou #gaming #shorts #reels #entertainment #short #reel",
+        "description": "YOU CAN'T HIDE FOREVER!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "HE SAID THAT WITH SO MUCH GUSTO!?! #dbd #foryou #gaming #shorts #reels #entertainment #short #reel",
+          "description": "YOU CAN'T HIDE FOREVER!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "34",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "GVcXvJB0HmuGUz4oRzxuzo9luPY",
       "id": "dp6xR-50o28",
       "snippet": {
         "publishedAt": "2027-01-01T22:27:12Z",
@@ -136,7 +276,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "158",
+        "viewCount": "160",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -150,7 +290,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "HQRbyipab6TsAkKjmGG_y1RC2ck",
+      "etag": "hOrMpYuRfXWtiRkBIH1h_UHTNRA",
       "id": "kGs0pOppgq8",
       "snippet": {
         "publishedAt": "2027-01-01T10:05:45Z",
@@ -212,7 +352,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "760",
+        "viewCount": "762",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -220,7 +360,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rEzEC7QxSAVbqJc0RrPli40ETks",
+      "etag": "hheTEY7pP4fOLG8kuiP1lhxzxwY",
       "id": "8dvtYVIgda4",
       "snippet": {
         "publishedAt": "2027-01-01T09:54:03Z",
@@ -282,7 +422,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "114",
+        "viewCount": "233",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -380,7 +520,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "dJ8sQ2njRhLdJEFJrmzJ5co5D7U",
+      "etag": "kJql3AdvhnzTBc9oUYfaOic7DoQ",
       "id": "13tn43tH3MQ",
       "snippet": {
         "publishedAt": "2027-01-01T00:15:27Z",
@@ -441,15 +581,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "20",
+        "viewCount": "25",
         "likeCount": "1",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "hSk8VaJGToyUkRHsO0zDmSEZf-U",
+      "etag": "uwDeMUVn0ExUNfcN73TNb5H2ITQ",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -527,8 +667,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "41",
-        "likeCount": "3",
+        "viewCount": "47",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "6"
       },
@@ -611,7 +751,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NMD_Q0aZw8Gam3dU4ZJr7LD1uIc",
+      "etag": "iSnyPB6TqGWX_KJkM4isFQySRCE",
       "id": "fIZq7eptFOs",
       "snippet": {
         "publishedAt": "2026-12-31T10:25:51Z",
@@ -673,7 +813,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "80",
+        "viewCount": "84",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -751,7 +891,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "aGgNPIBSLu2z2CgxHqxPdjaUQOw",
+      "etag": "2OxAINmxmEfHlKfK8qgsYgKdNR4",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -829,7 +969,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "57",
+        "viewCount": "61",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -1050,7 +1190,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8d651C8_UbqUXESmh5aVy2hC_94",
+      "etag": "NWxjj7tlXGArgnro-A5DCklGvJA",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -1126,7 +1266,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "78",
+        "viewCount": "79",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4450,150 +4590,12 @@
         "scheduledStartTime": "2026-12-16T20:15:23Z",
         "scheduledEndTime": "2026-12-16T22:37:30Z"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "n16fLk_kE5pWgRuZPdnW5cg0QV0",
-      "id": "rhp0KZ_y-dU",
-      "snippet": {
-        "publishedAt": "2026-12-16T10:19:30Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "WHO'S UP NEXT TO ADEPT!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-        "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/rhp0KZ_y-dU/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/rhp0KZ_y-dU/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/rhp0KZ_y-dU/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/rhp0KZ_y-dU/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/rhp0KZ_y-dU/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "WHO'S UP NEXT TO ADEPT!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-          "description": "Alright my people, Welcome to some more STREAM HIGHLIGHTS!!!\n\nAs usual, I choose a stream that I feel I can get highlights from and turn them into a video! \n\nThis gives people a chance to see the best parts of streams, if they are unable to watch the whole thing.\n\nEqually, as you may have noticed, I use the individual clips from stream highlights in my shorts. This again gives a chance for people to see what my streams can be like.\n\nLet me know if you enjoyed or if there are any streams in particular that you want to see highlights from!\n\nAnyways I hope you all have an amazing day!\n\nLove and Peace my people!\n\n\n\n\n\n#dbd #deadbydaylight #foryou #gaming #entertainment #horror #scary #funny #funnymoments #livestream #highlights"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT32M16S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "6",
-        "likeCount": "2",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "o1V-RZi4dabz9TEZPsjAhOQYJoU",
-      "id": "wWi8VXByrag",
-      "snippet": {
-        "publishedAt": "2026-12-16T09:57:49Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "ANOTHER CHIP!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short #reel",
-        "description": "They stopped the celebration...",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/wWi8VXByrag/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/wWi8VXByrag/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/wWi8VXByrag/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/wWi8VXByrag/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/wWi8VXByrag/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "ANOTHER CHIP!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short #reel",
-          "description": "They stopped the celebration..."
-        }
-      },
-      "contentDetails": {
-        "duration": "PT30S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "114",
-        "likeCount": "1",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "replays": [
     {
       "kind": "youtube#video",
-      "etag": "QTIOZRDy-j8x7wvAikWwSPPcQG0",
+      "etag": "GVcXvJB0HmuGUz4oRzxuzo9luPY",
       "id": "dp6xR-50o28",
       "snippet": {
         "publishedAt": "2027-01-01T22:27:12Z",
@@ -4668,7 +4670,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "158",
+        "viewCount": "160",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4682,7 +4684,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "hSk8VaJGToyUkRHsO0zDmSEZf-U",
+      "etag": "uwDeMUVn0ExUNfcN73TNb5H2ITQ",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -4760,8 +4762,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "41",
-        "likeCount": "3",
+        "viewCount": "47",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "6"
       },
@@ -4864,7 +4866,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "aGgNPIBSLu2z2CgxHqxPdjaUQOw",
+      "etag": "2OxAINmxmEfHlKfK8qgsYgKdNR4",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -4942,7 +4944,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "57",
+        "viewCount": "61",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -4956,7 +4958,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8d651C8_UbqUXESmh5aVy2hC_94",
+      "etag": "NWxjj7tlXGArgnro-A5DCklGvJA",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -5032,7 +5034,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "78",
+        "viewCount": "79",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -5138,6 +5140,40 @@
   "liveChecked": false,
   "latestVideos": [
     {
+      "id": "iEv022ANfnw",
+      "title": "1 ON 1 IS SCARY!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+      "label": "YouTube",
+      "publishedAt": "2027-01-02T09:59:48Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT52S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/iEv022ANfnw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iEv022ANfnw",
+      "views": "16",
+      "live": false,
+      "wasLive": false
+    },
+    {
+      "id": "lofplyzhaIo",
+      "title": "HE SAID THAT WITH SO MUCH GUSTO!?! #dbd #foryou #gaming #shorts #reels #entertainment #short #reel",
+      "label": "YouTube",
+      "publishedAt": "2027-01-02T09:45:43Z",
+      "startedAt": null,
+      "endedAt": null,
+      "scheduledAt": null,
+      "duration": "PT21S",
+      "embeddable": true,
+      "upcoming": false,
+      "thumbnail": "https://i.ytimg.com/vi/lofplyzhaIo/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lofplyzhaIo",
+      "views": "34",
+      "live": false,
+      "wasLive": false
+    },
+    {
       "id": "dp6xR-50o28",
       "title": "WHAT POSITION DO I NEED!?! | eFootball",
       "label": "YouTube",
@@ -5150,7 +5186,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dp6xR-50o28/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dp6xR-50o28",
-      "views": "158",
+      "views": "160",
       "live": false,
       "wasLive": true
     },
@@ -5167,7 +5203,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/kGs0pOppgq8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=kGs0pOppgq8",
-      "views": "760",
+      "views": "762",
       "live": false,
       "wasLive": false
     },
@@ -5184,7 +5220,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/8dvtYVIgda4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8dvtYVIgda4",
-      "views": "114",
+      "views": "233",
       "live": false,
       "wasLive": false
     },
@@ -5218,7 +5254,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/13tn43tH3MQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=13tn43tH3MQ",
-      "views": "20",
+      "views": "25",
       "live": false,
       "wasLive": false
     },
@@ -5235,7 +5271,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/yCJXRnmvo20/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yCJXRnmvo20",
-      "views": "41",
+      "views": "47",
       "live": false,
       "wasLive": true
     },
@@ -5269,7 +5305,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/fIZq7eptFOs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fIZq7eptFOs",
-      "views": "80",
+      "views": "84",
       "live": false,
       "wasLive": false
     },
@@ -5303,7 +5339,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "57",
+      "views": "61",
       "live": false,
       "wasLive": true
     },
@@ -5371,7 +5407,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "78",
+      "views": "79",
       "live": false,
       "wasLive": true
     },
@@ -6122,40 +6158,6 @@
       "views": "27",
       "live": false,
       "wasLive": true
-    },
-    {
-      "id": "rhp0KZ_y-dU",
-      "title": "WHO'S UP NEXT TO ADEPT!?! | (DEAD BY DAYLIGHT STREAM HIGHLIGHTS)",
-      "label": "YouTube",
-      "publishedAt": "2026-12-16T10:19:30Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT32M16S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/rhp0KZ_y-dU/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=rhp0KZ_y-dU",
-      "views": "6",
-      "live": false,
-      "wasLive": false
-    },
-    {
-      "id": "wWi8VXByrag",
-      "title": "ANOTHER CHIP!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer #short #reel",
-      "label": "YouTube",
-      "publishedAt": "2026-12-16T09:57:49Z",
-      "startedAt": null,
-      "endedAt": null,
-      "scheduledAt": null,
-      "duration": "PT30S",
-      "embeddable": true,
-      "upcoming": false,
-      "thumbnail": "https://i.ytimg.com/vi/wWi8VXByrag/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=wWi8VXByrag",
-      "views": "114",
-      "live": false,
-      "wasLive": false
     }
   ],
   "latestLivestreams": [
@@ -6172,7 +6174,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dp6xR-50o28/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dp6xR-50o28",
-      "views": "158",
+      "views": "160",
       "live": false,
       "wasLive": true
     },
@@ -6189,7 +6191,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/yCJXRnmvo20/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yCJXRnmvo20",
-      "views": "41",
+      "views": "47",
       "live": false,
       "wasLive": true
     },
@@ -6223,7 +6225,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "57",
+      "views": "61",
       "live": false,
       "wasLive": true
     },
@@ -6240,7 +6242,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "78",
+      "views": "79",
       "live": false,
       "wasLive": true
     },
@@ -6276,7 +6278,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/dp6xR-50o28/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=dp6xR-50o28",
-      "views": "158",
+      "views": "160",
       "live": false,
       "wasLive": true
     },
@@ -6293,7 +6295,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/yCJXRnmvo20/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yCJXRnmvo20",
-      "views": "41",
+      "views": "47",
       "live": false,
       "wasLive": true
     },
@@ -6327,7 +6329,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/U10AoQlGYHg/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=U10AoQlGYHg",
-      "views": "57",
+      "views": "61",
       "live": false,
       "wasLive": true
     },
@@ -6344,7 +6346,7 @@
       "upcoming": false,
       "thumbnail": "https://i.ytimg.com/vi/-gdJlw6B3Bw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-gdJlw6B3Bw",
-      "views": "78",
+      "views": "79",
       "live": false,
       "wasLive": true
     },
@@ -6369,8 +6371,8 @@
   "liveStatus": {
     "status": "unknown",
     "video": null,
-    "checkedAt": "2027-01-02T03:29:28.312Z",
-    "expiresAt": "2027-01-02T04:14:28.312Z",
+    "checkedAt": "2027-01-02T10:51:27.766Z",
+    "expiresAt": "2027-01-02T11:36:27.766Z",
     "method": "recent_uploads",
     "note": "Not detected does not prove offline; observations expire after 45 minutes."
   },
@@ -6381,7 +6383,147 @@
   "catalog": [
     {
       "kind": "youtube#video",
-      "etag": "QTIOZRDy-j8x7wvAikWwSPPcQG0",
+      "etag": "EHWTBSOW0DfDztRJJSVqVVEjd2Q",
+      "id": "iEv022ANfnw",
+      "snippet": {
+        "publishedAt": "2027-01-02T09:59:48Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "1 ON 1 IS SCARY!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+        "description": "But composure is important!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/iEv022ANfnw/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "1 ON 1 IS SCARY!?! #efootball #foryou #gaming #shorts #reels #entertainment #football #soccer #short",
+          "description": "But composure is important!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT52S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "16",
+        "likeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "uLuMZy6x2PvM4KBpJP64_5Bf0SY",
+      "id": "lofplyzhaIo",
+      "snippet": {
+        "publishedAt": "2027-01-02T09:45:43Z",
+        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
+        "title": "HE SAID THAT WITH SO MUCH GUSTO!?! #dbd #foryou #gaming #shorts #reels #entertainment #short #reel",
+        "description": "YOU CAN'T HIDE FOREVER!",
+        "thumbnails": {
+          "default": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/default.jpg",
+            "width": 120,
+            "height": 90
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/mqdefault.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/hqdefault.jpg",
+            "width": 480,
+            "height": 360
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/sddefault.jpg",
+            "width": 640,
+            "height": 480
+          },
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/lofplyzhaIo/maxresdefault.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        },
+        "channelTitle": "the docrot",
+        "categoryId": "20",
+        "liveBroadcastContent": "none",
+        "defaultLanguage": "en",
+        "localized": {
+          "title": "HE SAID THAT WITH SO MUCH GUSTO!?! #dbd #foryou #gaming #shorts #reels #entertainment #short #reel",
+          "description": "YOU CAN'T HIDE FOREVER!"
+        },
+        "defaultAudioLanguage": "en"
+      },
+      "contentDetails": {
+        "duration": "PT21S",
+        "dimension": "2d",
+        "definition": "hd",
+        "caption": "false",
+        "licensedContent": false,
+        "contentRating": {},
+        "projection": "rectangular"
+      },
+      "status": {
+        "uploadStatus": "processed",
+        "privacyStatus": "public",
+        "license": "youtube",
+        "embeddable": true,
+        "publicStatsViewable": true,
+        "madeForKids": false
+      },
+      "statistics": {
+        "viewCount": "34",
+        "likeCount": "1",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "etag": "GVcXvJB0HmuGUz4oRzxuzo9luPY",
       "id": "dp6xR-50o28",
       "snippet": {
         "publishedAt": "2027-01-01T22:27:12Z",
@@ -6456,7 +6598,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "158",
+        "viewCount": "160",
         "likeCount": "6",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6470,7 +6612,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "HQRbyipab6TsAkKjmGG_y1RC2ck",
+      "etag": "hOrMpYuRfXWtiRkBIH1h_UHTNRA",
       "id": "kGs0pOppgq8",
       "snippet": {
         "publishedAt": "2027-01-01T10:05:45Z",
@@ -6532,7 +6674,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "760",
+        "viewCount": "762",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "2"
@@ -6540,7 +6682,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "rEzEC7QxSAVbqJc0RrPli40ETks",
+      "etag": "hheTEY7pP4fOLG8kuiP1lhxzxwY",
       "id": "8dvtYVIgda4",
       "snippet": {
         "publishedAt": "2027-01-01T09:54:03Z",
@@ -6602,7 +6744,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "114",
+        "viewCount": "233",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -6700,7 +6842,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "dJ8sQ2njRhLdJEFJrmzJ5co5D7U",
+      "etag": "kJql3AdvhnzTBc9oUYfaOic7DoQ",
       "id": "13tn43tH3MQ",
       "snippet": {
         "publishedAt": "2027-01-01T00:15:27Z",
@@ -6761,15 +6903,15 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "20",
+        "viewCount": "25",
         "likeCount": "1",
         "favoriteCount": "0",
-        "commentCount": "0"
+        "commentCount": "2"
       }
     },
     {
       "kind": "youtube#video",
-      "etag": "hSk8VaJGToyUkRHsO0zDmSEZf-U",
+      "etag": "uwDeMUVn0ExUNfcN73TNb5H2ITQ",
       "id": "yCJXRnmvo20",
       "snippet": {
         "publishedAt": "2026-12-31T22:36:36Z",
@@ -6847,8 +6989,8 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "41",
-        "likeCount": "3",
+        "viewCount": "47",
+        "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "6"
       },
@@ -6931,7 +7073,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "NMD_Q0aZw8Gam3dU4ZJr7LD1uIc",
+      "etag": "iSnyPB6TqGWX_KJkM4isFQySRCE",
       "id": "fIZq7eptFOs",
       "snippet": {
         "publishedAt": "2026-12-31T10:25:51Z",
@@ -6993,7 +7135,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "80",
+        "viewCount": "84",
         "likeCount": "1",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7071,7 +7213,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "aGgNPIBSLu2z2CgxHqxPdjaUQOw",
+      "etag": "2OxAINmxmEfHlKfK8qgsYgKdNR4",
       "id": "U10AoQlGYHg",
       "snippet": {
         "publishedAt": "2026-12-30T23:53:50Z",
@@ -7149,7 +7291,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "57",
+        "viewCount": "61",
         "likeCount": "3",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -7370,7 +7512,7 @@
     },
     {
       "kind": "youtube#video",
-      "etag": "8d651C8_UbqUXESmh5aVy2hC_94",
+      "etag": "NWxjj7tlXGArgnro-A5DCklGvJA",
       "id": "-gdJlw6B3Bw",
       "snippet": {
         "publishedAt": "2026-12-29T23:20:56Z",
@@ -7446,7 +7588,7 @@
         "madeForKids": false
       },
       "statistics": {
-        "viewCount": "78",
+        "viewCount": "79",
         "likeCount": "4",
         "favoriteCount": "0",
         "commentCount": "0"
@@ -17546,144 +17688,6 @@
         "favoriteCount": "0",
         "commentCount": "2"
       }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "uoBDAbvKbQ7hS97U6yZDOKJwSnk",
-      "id": "wWzn4Jk2iKg",
-      "snippet": {
-        "publishedAt": "2026-11-20T10:17:59Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "THAT WAS A LOCK IN MOMENT!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-        "description": "And it was needed!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/wWzn4Jk2iKg/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "THAT WAS A LOCK IN MOMENT!?! #fc27 #foryou #gaming #shorts #reels #entertainment #football #soccer",
-          "description": "And it was needed!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT29S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "630",
-        "likeCount": "8",
-        "favoriteCount": "0",
-        "commentCount": "2"
-      }
-    },
-    {
-      "kind": "youtube#video",
-      "etag": "iMPpuq1wAsesly9Hpf8XJp9gm_o",
-      "id": "tUWe9lWSARQ",
-      "snippet": {
-        "publishedAt": "2026-11-20T10:14:49Z",
-        "channelId": "UCiXeV-jUw_yCqScuZGopvVQ",
-        "title": "THE ZOMBIE SCARED ME!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-        "description": "They were just chilling there!",
-        "thumbnails": {
-          "default": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/default.jpg",
-            "width": 120,
-            "height": 90
-          },
-          "medium": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/mqdefault.jpg",
-            "width": 320,
-            "height": 180
-          },
-          "high": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/hqdefault.jpg",
-            "width": 480,
-            "height": 360
-          },
-          "standard": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/sddefault.jpg",
-            "width": 640,
-            "height": 480
-          },
-          "maxres": {
-            "url": "https://i.ytimg.com/vi/tUWe9lWSARQ/maxresdefault.jpg",
-            "width": 1280,
-            "height": 720
-          }
-        },
-        "channelTitle": "the docrot",
-        "categoryId": "20",
-        "liveBroadcastContent": "none",
-        "defaultLanguage": "en",
-        "localized": {
-          "title": "THE ZOMBIE SCARED ME!?! #dbd #foryou #gaming #shorts #reels #entertainment #deadbydaylight #short",
-          "description": "They were just chilling there!"
-        }
-      },
-      "contentDetails": {
-        "duration": "PT21S",
-        "dimension": "2d",
-        "definition": "hd",
-        "caption": "false",
-        "licensedContent": false,
-        "contentRating": {},
-        "projection": "rectangular"
-      },
-      "status": {
-        "uploadStatus": "processed",
-        "privacyStatus": "public",
-        "license": "youtube",
-        "embeddable": true,
-        "publicStatsViewable": true,
-        "madeForKids": false
-      },
-      "statistics": {
-        "viewCount": "665",
-        "likeCount": "5",
-        "favoriteCount": "0",
-        "commentCount": "0"
-      }
     }
   ],
   "playlists": [],
@@ -17692,21 +17696,21 @@
   "sections": {
     "channel": {
       "status": "fresh",
-      "updatedAt": "2027-01-02T03:29:28.312Z"
+      "updatedAt": "2027-01-02T10:51:27.766Z"
     },
     "videos": {
       "status": "fresh",
-      "updatedAt": "2027-01-02T03:29:28.312Z"
+      "updatedAt": "2027-01-02T10:51:27.766Z"
     },
     "collabs": {
       "status": "fresh",
-      "updatedAt": "2027-01-02T03:29:28.312Z"
+      "updatedAt": "2027-01-02T10:51:27.766Z"
     }
   },
   "issues": [],
   "freshness": {
     "liveFresh": true,
-    "observedAt": "2027-01-02T03:29:28.312Z",
-    "evaluatedAt": "2027-01-02T03:29:31.206Z"
+    "observedAt": "2027-01-02T10:51:27.766Z",
+    "evaluatedAt": "2027-01-02T10:51:30.418Z"
   }
 }
